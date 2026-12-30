@@ -10,7 +10,7 @@ Vhoďte trochu krmiva k levému okraji plochy. Nejbližší rybka se otočí jak
 
 [![Nasypte do lesního potoka trochu krmiva a sledujte, jak se za ním otočí hejno neonek červených.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ Minutová ukázka · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Galerie akvárií](GALLERY.cs.md) · [Živé tapety v HD](WALLPAPERS.cs.md)
+**[▶ Minutová ukázka · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Galerie akvárií (EN) ↗](https://cyberaquarium.app/gallery/) · [Živé tapety v HD](WALLPAPERS.cs.md)
 
 ## Jak krmit rybky na živé tapetě ve Windows
 
@@ -20,9 +20,11 @@ Vhoďte trochu krmiva k levému okraji plochy. Nejbližší rybka se otočí jak
 
 ## Jak osázet kořen ve sladkovodním akváriu
 
-| [▶ Černá voda · 0:24 (EN)](https://cyberaquarium.app/?scene=blackwater#hero) | [▶ Zahradní potok · 0:46 (EN)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+Klikněte na obrázek a v oficiální galerii vyberte stejné číslo pro přehrání videa.
+
+| [12 · Černá voda · 0:24 (EN)](https://cyberaquarium.app/gallery/#:~:text=Blackwater) | [22 · Zahradní potok · 0:46 (EN)](https://cyberaquarium.app/gallery/#:~:text=Courtyard%20Creek) |
 | :--- | :--- |
-| [![Skaláry nad světlým pískem v jantarové vodě](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/?scene=blackwater#hero) | [![Hejno proplouvá pod větví](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+| [![Skaláry nad světlým pískem v jantarové vodě](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/gallery/#:~:text=Blackwater) | [![Hejno proplouvá pod větví](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/gallery/#:~:text=Courtyard%20Creek) |
 
 Ve videu **Černá voda** si všimněte světlého písku pod skalárami. Zastavte **Zahradní potok** v čase 0:15 a vyberte si oblouk kořene. Při sázení rostlin v čase 0:21 ho nechte volný, abyste viděli ryby vyplouvat zpod větve.
 
@@ -35,17 +37,17 @@ Ve **Scape Studio** umístěte hlavní kámen do levé třetiny akvária. Menš�
 
 ## Od lesa chaluh po otevřené moře
 
-| [▶ Les zlatých chaluh · 0:24 (EN)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [▶ Modrá hlubina · 0:28 (EN)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+| [02 · Les zlatých chaluh · 0:24 (EN)](https://cyberaquarium.app/gallery/#:~:text=Golden%20Kelp) | [20 · Modrá hlubina · 0:28 (EN)](https://cyberaquarium.app/gallery/#:~:text=Deep%20Blue) |
 | :--- | :--- |
-| [![Sluneční paprsky mezi chaluhami a pruhované ryby](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [![Hejno stříbřitých ryb mění směr](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+| [![Sluneční paprsky mezi chaluhami a pruhované ryby](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/gallery/#:~:text=Golden%20Kelp) | [![Hejno stříbřitých ryb mění směr](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/gallery/#:~:text=Deep%20Blue) |
 
 V projektu **Habitat** vyberte scénu a upravte světlo, proud i prostor pro plavání. Mezi chaluhami prosvítá slunce. Ve videu **Modrá hlubina** zůstává střed tmavý. Od 0:18 sledujte, jak při obratu proběhne hejnem 128 ryb stříbrný záblesk.
 
 ## Průplav mezi korály pro bodloky
 
-| [▶ Prosluněný útes · 0:24 (EN)](https://cyberaquarium.app/?scene=reef#hero) | [▶ Korálová zátoka · 0:41 (EN)](https://cyberaquarium.app/?scene=coraltank#scape) |
+| [09 · Prosluněný útes · 0:24 (EN)](https://cyberaquarium.app/gallery/#:~:text=Sunlit%20Reef) | [21 · Korálová zátoka · 0:41 (EN)](https://cyberaquarium.app/gallery/#:~:text=Coral%20Bay) |
 | :--- | :--- |
-| [![Bodlok žlutý nad útesem](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/?scene=reef#hero) | [![Průplav mezi dvěma ostrůvky ze živých kamenů](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/?scene=coraltank#scape) |
+| [![Bodlok žlutý nad útesem](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/gallery/#:~:text=Sunlit%20Reef) | [![Průplav mezi dvěma ostrůvky ze živých kamenů](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/gallery/#:~:text=Coral%20Bay) |
 
 Najděte bodloka žlutého ve videu **Prosluněný útes**. Pro vlastní útes založte projekt **Aquarium**. Stejně jako v čase 0:15 ve videu **Korálová zátoka** rozdělte živé kameny do dvou skupin. Korály umístěte na vnější okraje a od 0:33 sledujte rybu v průplavu.
 
@@ -53,11 +55,11 @@ Najděte bodloka žlutého ve videu **Prosluněný útes**. Pro vlastní útes z
 
 Rybky dál plavou. Krmit je můžete kdykoli, když chcete pozorovat jejich reakci. Žádný denní rozvrh nemusíte dodržovat.
 
-## [Galerie akvárií →](GALLERY.cs.md)
+## [Galerie akvárií (EN) ↗](https://cyberaquarium.app/gallery/)
 
-| [▶ Autumn Maples (EN)](https://cyberaquarium.app/?scene=maple#scape) | [▶ Sunken City (EN)](https://cyberaquarium.app/?scene=ruins#scape) |
+| [18 · Autumn Maples (EN)](https://cyberaquarium.app/gallery/#:~:text=Autumn%20Maples) | [19 · Sunken City (EN)](https://cyberaquarium.app/gallery/#:~:text=Sunken%20City) |
 | :--- | :--- |
-| [![Autumn Maples · Kapři koi](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/?scene=maple#scape) | [![Sunken City · Tropické útesové ryby](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/?scene=ruins#scape) |
+| [![Autumn Maples · Kapři koi](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/gallery/#:~:text=Autumn%20Maples) | [![Sunken City · Tropické útesové ryby](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/gallery/#:~:text=Sunken%20City) |
 | Kapři koi | Tropické útesové ryby |
 
 [Galerie akvárií · 12](GALLERY.cs.md)　·　[Celá galerie (EN)](https://cyberaquarium.app/gallery/)

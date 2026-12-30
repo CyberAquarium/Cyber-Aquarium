@@ -10,7 +10,7 @@
 
 [![โรยอาหารลงในลำธารกลางป่า แล้วดูฝูงปลาคาร์ดินัลเตตราหันกลับมาว่ายเข้าหาอาหาร](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ ดูวิดีโอ 60 วินาที · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [แกลเลอรีตู้ปลา](GALLERY.th.md) · [วอลเปเปอร์เคลื่อนไหวแบบ HD](WALLPAPERS.th.md)
+**[▶ ดูวิดีโอ 60 วินาที · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [แกลเลอรีตู้ปลา (EN) ↗](https://cyberaquarium.app/gallery/) · [วอลเปเปอร์เคลื่อนไหวแบบ HD](WALLPAPERS.th.md)
 
 ## วิธีให้อาหารปลาบนวอลเปเปอร์ Windows
 
@@ -20,9 +20,11 @@
 
 ## จัดตู้ไม้น้ำด้วยขอนไม้และพืชน้ำ
 
-| [▶ ธารน้ำสีชา · 0:24 (EN)](https://cyberaquarium.app/?scene=blackwater#hero) | [▶ ลำธารในสวน · 0:46 (EN)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+แตะภาพเพื่อเปิดแกลเลอรีบนเว็บไซต์ทางการ แล้วเลือกผลงานหมายเลขเดียวกันเพื่อเล่นวิดีโอ
+
+| [12 · ธารน้ำสีชา · 0:24 (EN)](https://cyberaquarium.app/gallery/#:~:text=Blackwater) | [22 · ลำธารในสวน · 0:46 (EN)](https://cyberaquarium.app/gallery/#:~:text=Courtyard%20Creek) |
 | :--- | :--- |
-| [![ปลาเทวดาเหนือทรายสีอ่อนในน้ำสีอำพัน](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/?scene=blackwater#hero) | [![ฝูงปลาว่ายลอดกิ่งไม้](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+| [![ปลาเทวดาเหนือทรายสีอ่อนในน้ำสีอำพัน](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/gallery/#:~:text=Blackwater) | [![ฝูงปลาว่ายลอดกิ่งไม้](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/gallery/#:~:text=Courtyard%20Creek) |
 
 ในวิดีโอ **ธารน้ำสีชา** ลองมองตามแนวทรายสีอ่อนใต้ฝูงปลาเทวดา หยุด **ลำธารในสวน** ที่ 0:15 แล้วเลือกส่วนโค้งของขอนไม้ที่ชอบ เมื่อเริ่มปลูกไม้น้ำที่ 0:21 ให้เว้นส่วนนั้นไว้ จะได้เห็นปลาว่ายออกมาจากใต้กิ่งไม้
 
@@ -35,17 +37,17 @@
 
 ## จากป่าเคลป์สู่ทะเลเปิด
 
-| [▶ ป่าเคลป์สีทอง · 0:24 (EN)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [▶ ทะเลสีน้ำเงินลึก · 0:28 (EN)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+| [02 · ป่าเคลป์สีทอง · 0:24 (EN)](https://cyberaquarium.app/gallery/#:~:text=Golden%20Kelp) | [20 · ทะเลสีน้ำเงินลึก · 0:28 (EN)](https://cyberaquarium.app/gallery/#:~:text=Deep%20Blue) |
 | :--- | :--- |
-| [![แสงแดดส่องผ่านป่าเคลป์ลงมาที่ปลาลายทาง](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [![ฝูงปลาสีเงินเลี้ยวพร้อมกันใต้ผิวน้ำ](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+| [![แสงแดดส่องผ่านป่าเคลป์ลงมาที่ปลาลายทาง](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/gallery/#:~:text=Golden%20Kelp) | [![ฝูงปลาสีเงินเลี้ยวพร้อมกันใต้ผิวน้ำ](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/gallery/#:~:text=Deep%20Blue) |
 
 สร้างโปรเจกต์ **Habitat** เลือกฉากแล้วปรับแสง กระแสน้ำ และพื้นที่ว่ายน้ำ แสงแดดลอดผ่านใบเคลป์ลงมา ส่วนตรงกลางของฉาก **ทะเลสีน้ำเงินลึก** จะมืดกว่า ลองดูตั้งแต่ 0:18 ว่าแสงสีเงินไล่ไปตามฝูงปลา 128 ตัวอย่างไรเมื่อพวกมันเลี้ยวพร้อมกัน
 
 ## เว้นช่องให้ปลาว่ายผ่านแนวปะการังในตู้ทะเล
 
-| [▶ แนวปะการังกลางแดด · 0:24 (EN)](https://cyberaquarium.app/?scene=reef#hero) | [▶ อ่าวปะการัง · 0:41 (EN)](https://cyberaquarium.app/?scene=coraltank#scape) |
+| [09 · แนวปะการังกลางแดด · 0:24 (EN)](https://cyberaquarium.app/gallery/#:~:text=Sunlit%20Reef) | [21 · อ่าวปะการัง · 0:41 (EN)](https://cyberaquarium.app/gallery/#:~:text=Coral%20Bay) |
 | :--- | :--- |
-| [![ปลาขี้ตังเบ็ดเหลืองเหนือแนวปะการัง](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/?scene=reef#hero) | [![ทางทรายระหว่างเกาะหินเป็นสองเกาะ](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/?scene=coraltank#scape) |
+| [![ปลาขี้ตังเบ็ดเหลืองเหนือแนวปะการัง](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/gallery/#:~:text=Sunlit%20Reef) | [![ทางทรายระหว่างเกาะหินเป็นสองเกาะ](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/gallery/#:~:text=Coral%20Bay) |
 
 ลองหาปลาขี้ตังเบ็ดเหลืองใน **แนวปะการังกลางแดด** หากอยากวางปะการังเอง ให้สร้างโปรเจกต์ **Aquarium** จัดหินเป็นสองกลุ่มตามวิดีโอ **อ่าวปะการัง** ที่ 0:15 วางปะการังไว้ริมด้านนอก แล้วมองตามปลาที่ว่ายลอดช่องกลางตั้งแต่ 0:33
 
@@ -53,11 +55,11 @@
 
 เลือก **Export scape** แล้วเปิด **Workshop → My scapes** ดูตัวอย่างก่อนกด **Apply to this tank** จากนั้นเพิ่มปลาจากคอลเลกชันของคุณ
 
-## [แกลเลอรีตู้ปลา →](GALLERY.th.md)
+## [แกลเลอรีตู้ปลา (EN) ↗](https://cyberaquarium.app/gallery/)
 
-| [▶ Autumn Maples (EN)](https://cyberaquarium.app/?scene=maple#scape) | [▶ Sunken City (EN)](https://cyberaquarium.app/?scene=ruins#scape) |
+| [18 · Autumn Maples (EN)](https://cyberaquarium.app/gallery/#:~:text=Autumn%20Maples) | [19 · Sunken City (EN)](https://cyberaquarium.app/gallery/#:~:text=Sunken%20City) |
 | :--- | :--- |
-| [![Autumn Maples · ปลาคาร์ป](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/?scene=maple#scape) | [![Sunken City · ปลาทะเลเขตร้อน](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/?scene=ruins#scape) |
+| [![Autumn Maples · ปลาคาร์ป](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/gallery/#:~:text=Autumn%20Maples) | [![Sunken City · ปลาทะเลเขตร้อน](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/gallery/#:~:text=Sunken%20City) |
 | ปลาคาร์ป | ปลาทะเลเขตร้อน |
 
 [แกลเลอรีตู้ปลา · 12](GALLERY.th.md)　·　[ดูแกลเลอรีทั้งหมด (EN)](https://cyberaquarium.app/gallery/)

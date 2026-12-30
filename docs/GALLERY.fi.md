@@ -1,43 +1,43 @@
 [← Cyber Aquarium](README.fi.md) · [Elävät HD-taustakuvat](WALLPAPERS.fi.md) · [Kaikki kielet](../LANGUAGES.md)
 
-# Akvaariogalleria
+# [Akvaariogalleria (EN) ↗](https://cyberaquarium.app/gallery/)
 
-Seuraa koikarppia vaahteroiden alla tai kalaparvea kivikaaren läpi. Avaa 3D-esittely sivustolla valitsemalla kuva. Osa kameran liikkeistä ja kalojen reiteistä on suunniteltu etukäteen.
+Seuraa koikarppia vaahteroiden alla tai kalaparvea kivikaaren läpi. Avaa virallinen galleria klikkaamalla kuvaa ja toista video valitsemalla sama numero. Osa kameran liikkeistä ja kalojen reiteistä on suunniteltu etukäteen.
 
 ## Pinnan alla
 
-| [▶ Autumn Maples (EN)](https://cyberaquarium.app/?scene=maple#scape) | [▶ Sunken City (EN)](https://cyberaquarium.app/?scene=ruins#scape) |
+| [18 · Autumn Maples (EN)](https://cyberaquarium.app/gallery/#:~:text=Autumn%20Maples) | [19 · Sunken City (EN)](https://cyberaquarium.app/gallery/#:~:text=Sunken%20City) |
 | :--- | :--- |
-| [![Autumn Maples · Koikarppeja](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/?scene=maple#scape) | [![Sunken City · Trooppisia riuttakaloja](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/?scene=ruins#scape) |
+| [![Autumn Maples · Koikarppeja](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/gallery/#:~:text=Autumn%20Maples) | [![Sunken City · Trooppisia riuttakaloja](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/gallery/#:~:text=Sunken%20City) |
 | Koikarppeja | Trooppisia riuttakaloja |
 
-| [▶ Flooded Amazon (EN)](https://cyberaquarium.app/community/posts/d5006ba5-652a-5a4e-8a28-48acc22a4a82/) | [▶ Lotus Dream (EN)](https://cyberaquarium.app/community/posts/e121b7cf-538d-519f-8570-7587051571b6/) |
+| [13 · Flooded Amazon (EN)](https://cyberaquarium.app/gallery/#:~:text=Flooded%20Amazon) | [06 · Lotus Dream (EN)](https://cyberaquarium.app/gallery/#:~:text=Lotus%20Dream) |
 | :--- | :--- |
-| [![Flooded Amazon · Arapaima](https://media.cyberaquarium.app/v20261228/small/amazon.webp)](https://cyberaquarium.app/community/posts/d5006ba5-652a-5a4e-8a28-48acc22a4a82/) | [![Lotus Dream · Tiikeribarbeja](https://media.cyberaquarium.app/v20261228/small/lotus.webp)](https://cyberaquarium.app/community/posts/e121b7cf-538d-519f-8570-7587051571b6/) |
+| [![Flooded Amazon · Arapaima](https://media.cyberaquarium.app/v20261228/small/amazon.webp)](https://cyberaquarium.app/gallery/#:~:text=Flooded%20Amazon) | [![Lotus Dream · Tiikeribarbeja](https://media.cyberaquarium.app/v20261228/small/lotus.webp)](https://cyberaquarium.app/gallery/#:~:text=Lotus%20Dream) |
 | Arapaima | Tiikeribarbeja |
 
 ## Akvaariot päivänvalossa
 
-| [▶ Fire on Snow (EN)](https://cyberaquarium.app/?scene=betta#hero) | [▶ Garden Ranchu (EN)](https://cyberaquarium.app/?scene=ranchu#hero) |
+| [08 · Fire on Snow (EN)](https://cyberaquarium.app/gallery/#:~:text=Fire%20on%20Snow) | [14 · Garden Ranchu (EN)](https://cyberaquarium.app/gallery/#:~:text=Garden%20Ranchu) |
 | :--- | :--- |
-| [![Fire on Snow · Punakultainen taistelukala](https://media.cyberaquarium.app/v20261228/small/betta-gallery.webp)](https://cyberaquarium.app/?scene=betta#hero) | [![Garden Ranchu · Ranchu-kultakaloja](https://media.cyberaquarium.app/v20261228/small/ranchu-gallery.webp)](https://cyberaquarium.app/?scene=ranchu#hero) |
+| [![Fire on Snow · Punakultainen taistelukala](https://media.cyberaquarium.app/v20261228/small/betta-gallery.webp)](https://cyberaquarium.app/gallery/#:~:text=Fire%20on%20Snow) | [![Garden Ranchu · Ranchu-kultakaloja](https://media.cyberaquarium.app/v20261228/small/ranchu-gallery.webp)](https://cyberaquarium.app/gallery/#:~:text=Garden%20Ranchu) |
 | Punakultainen taistelukala | Ranchu-kultakaloja |
 
-| [▶ Koi Courtyard (EN)](https://cyberaquarium.app/community/posts/754e496b-1a43-518a-aee1-341e8abbed2f/) | [▶ Pine Rapids (EN)](https://cyberaquarium.app/?scene=build#scape) |
+| [01 · Koi Courtyard (EN)](https://cyberaquarium.app/gallery/#:~:text=Koi%20Courtyard) | [17 · Pine Rapids (EN)](https://cyberaquarium.app/gallery/#:~:text=Pine%20Rapids) |
 | :--- | :--- |
-| [![Koi Courtyard · Viisi koikarppia](https://media.cyberaquarium.app/v20261228/small/lotusgate2.webp)](https://cyberaquarium.app/community/posts/754e496b-1a43-518a-aee1-341e8abbed2f/) | [![Pine Rapids · Denisoninbarbien parvi](https://media.cyberaquarium.app/v20261228/small/woodland-gallery.webp)](https://cyberaquarium.app/?scene=build#scape) |
+| [![Koi Courtyard · Viisi koikarppia](https://media.cyberaquarium.app/v20261228/small/lotusgate2.webp)](https://cyberaquarium.app/gallery/#:~:text=Koi%20Courtyard) | [![Pine Rapids · Denisoninbarbien parvi](https://media.cyberaquarium.app/v20261228/small/woodland-gallery.webp)](https://cyberaquarium.app/gallery/#:~:text=Pine%20Rapids) |
 | Viisi koikarppia | Denisoninbarbien parvi |
 
 ## Auringonlaskusta kaupungin valoihin
 
-| [▶ Sunset Discus (EN)](https://cyberaquarium.app/community/posts/028da45a-7e1f-5b26-b769-692b0873facc/) | [▶ Golden Arowana (EN)](https://cyberaquarium.app/?scene=hero#hero) |
+| [03 · Sunset Discus (EN)](https://cyberaquarium.app/gallery/#:~:text=Sunset%20Discus) | [07 · Golden Arowana (EN)](https://cyberaquarium.app/gallery/#:~:text=Golden%20Arowana) |
 | :--- | :--- |
-| [![Sunset Discus · Kiekkokaloja viidessä värissä](https://media.cyberaquarium.app/v20261228/small/laguna2.webp)](https://cyberaquarium.app/community/posts/028da45a-7e1f-5b26-b769-692b0873facc/) | [![Golden Arowana · Kultainen arowana](https://media.cyberaquarium.app/v20261228/small/blackgold-gallery.webp)](https://cyberaquarium.app/?scene=hero#hero) |
+| [![Sunset Discus · Kiekkokaloja viidessä värissä](https://media.cyberaquarium.app/v20261228/small/laguna2.webp)](https://cyberaquarium.app/gallery/#:~:text=Sunset%20Discus) | [![Golden Arowana · Kultainen arowana](https://media.cyberaquarium.app/v20261228/small/blackgold-gallery.webp)](https://cyberaquarium.app/gallery/#:~:text=Golden%20Arowana) |
 | Kiekkokaloja viidessä värissä | Kultainen arowana |
 
-| [▶ Starlit Tetras (EN)](https://cyberaquarium.app/community/posts/a967d07c-ee97-5098-8dc1-7054fc73261a/) | [▶ Shanghai Reef (EN)](https://cyberaquarium.app/community/posts/59cbcfac-cfb9-5c95-b35a-7f262603727d/) |
+| [16 · Starlit Tetras (EN)](https://cyberaquarium.app/gallery/#:~:text=Starlit%20Tetras) | [05 · Shanghai Reef (EN)](https://cyberaquarium.app/gallery/#:~:text=Shanghai%20Reef) |
 | :--- | :--- |
-| [![Starlit Tetras · 20 kardinaalitetraa](https://media.cyberaquarium.app/v20261228/small/stargaze2.webp)](https://cyberaquarium.app/community/posts/a967d07c-ee97-5098-8dc1-7054fc73261a/) | [![Shanghai Reef · Vuokkokaloja ja välskärikaloja](https://media.cyberaquarium.app/v20261228/small/bund2.webp)](https://cyberaquarium.app/community/posts/59cbcfac-cfb9-5c95-b35a-7f262603727d/) |
+| [![Starlit Tetras · 20 kardinaalitetraa](https://media.cyberaquarium.app/v20261228/small/stargaze2.webp)](https://cyberaquarium.app/gallery/#:~:text=Starlit%20Tetras) | [![Shanghai Reef · Vuokkokaloja ja välskärikaloja](https://media.cyberaquarium.app/v20261228/small/bund2.webp)](https://cyberaquarium.app/gallery/#:~:text=Shanghai%20Reef) |
 | 20 kardinaalitetraa | Vuokkokaloja ja välskärikaloja |
 
 ---

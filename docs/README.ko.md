@@ -10,7 +10,7 @@
 
 [![숲속 개울에 먹이를 뿌리면 카디널테트라 무리가 방향을 틀어 다가와요.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ 60초 소개 영상 · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [수조 갤러리](GALLERY.ko.md) · [고화질 라이브 배경화면](WALLPAPERS.ko.md)
+**[▶ 60초 소개 영상 · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [수조 갤러리 ↗](https://cyberaquarium.app/ko/gallery/) · [고화질 라이브 배경화면](WALLPAPERS.ko.md)
 
 ## Windows 바탕 화면에서 물고기에게 먹이 주기
 
@@ -20,9 +20,11 @@
 
 ## 유목의 곡선을 살리는 수초 어항
 
-| [▶ 남미 흑수 · 0:24](https://cyberaquarium.app/ko/?scene=blackwater#hero) | [▶ 뜰 안의 개울 · 0:46](https://cyberaquarium.app/ko/?scene=plantedtank#scape) |
+이미지를 누르면 공식 갤러리가 열립니다. 같은 번호의 작품을 선택해 영상을 재생하세요.
+
+| [12 · 남미 흑수 · 0:24](https://cyberaquarium.app/ko/gallery/#:~:text=%EB%82%A8%EB%AF%B8%20%ED%9D%91%EC%88%98) | [22 · 뜰 안의 개울 · 0:46](https://cyberaquarium.app/ko/gallery/#:~:text=%EB%9C%B0%20%EC%95%88%EC%9D%98%20%EA%B0%9C%EC%9A%B8) |
 | :--- | :--- |
-| [![호박빛 물속 밝은 모래 위를 헤엄치는 엔젤피시](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/ko/?scene=blackwater#hero) | [![유목 가지 아래로 빠져나오는 물고기 떼](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/ko/?scene=plantedtank#scape) |
+| [![호박빛 물속 밝은 모래 위를 헤엄치는 엔젤피시](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/ko/gallery/#:~:text=%EB%82%A8%EB%AF%B8%20%ED%9D%91%EC%88%98) | [![유목 가지 아래로 빠져나오는 물고기 떼](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/ko/gallery/#:~:text=%EB%9C%B0%20%EC%95%88%EC%9D%98%20%EA%B0%9C%EC%9A%B8) |
 
 ‘남미 흑수’에서 엔젤피시 아래로 난 밝은 모랫길을 따라가 보세요. 수초를 심고 싶다면 ‘뜰 안의 개울’을 0:15에 멈춰 유목에서 가장 마음에 드는 굽이를 골라 보세요. 0:21부터 수초를 심을 때 그 자리를 비워 두면 가지 아래로 빠져나오는 물고기가 잘 보입니다.
 
@@ -35,17 +37,17 @@
 
 ## 해조 숲과 깊고 푸른 바다의 빛
 
-| [▶ 황금 해조 숲 · 0:24 (EN)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [▶ 푸른 대수조 · 0:28](https://cyberaquarium.app/ko/?scene=bluewindow#scape) |
+| [02 · 황금 해조 숲 · 0:24](https://cyberaquarium.app/ko/gallery/#:~:text=%ED%99%A9%EA%B8%88%20%ED%95%B4%EC%A1%B0%20%EC%88%B2) | [20 · 푸른 대수조 · 0:28](https://cyberaquarium.app/ko/gallery/#:~:text=%ED%91%B8%EB%A5%B8%20%EB%8C%80%EC%88%98%EC%A1%B0) |
 | :--- | :--- |
-| [![해조 숲 사이로 비치는 햇살과 깃대돔](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [![푸른 수면 아래서 방향을 바꾸는 전갱이 떼](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/ko/?scene=bluewindow#scape) |
+| [![해조 숲 사이로 비치는 햇살과 깃대돔](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/ko/gallery/#:~:text=%ED%99%A9%EA%B8%88%20%ED%95%B4%EC%A1%B0%20%EC%88%B2) | [![푸른 수면 아래서 방향을 바꾸는 전갱이 떼](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/ko/gallery/#:~:text=%ED%91%B8%EB%A5%B8%20%EB%8C%80%EC%88%98%EC%A1%B0) |
 
 ‘수중 세계’ 프로젝트에서 장면을 고르고 조명과 물살, 물고기가 헤엄칠 범위를 조절하세요. 해조 숲에는 잎 사이로 햇살이 비치고, ‘푸른 대수조’는 가운데가 어둡습니다. 0:18부터 전갱이 128마리가 방향을 틀 때 은빛이 무리 끝까지 번지는 모습을 따라가 보세요.
 
 ## 옐로탱이 지나다닐 길을 남긴 산호 수조
 
-| [▶ 얕은 산호초 · 0:24](https://cyberaquarium.app/ko/?scene=reef#hero) | [▶ 산호 만 · 0:41](https://cyberaquarium.app/ko/?scene=coraltank#scape) |
+| [09 · 얕은 산호초 · 0:24](https://cyberaquarium.app/ko/gallery/#:~:text=%EC%96%95%EC%9D%80%20%EC%82%B0%ED%98%B8%EC%B4%88) | [21 · 산호 만 · 0:41](https://cyberaquarium.app/ko/gallery/#:~:text=%EC%82%B0%ED%98%B8%20%EB%A7%8C) |
 | :--- | :--- |
-| [![산호초 위를 가로지르는 옐로탱](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/ko/?scene=reef#hero) | [![두 무리의 라이브록 사이로 난 모랫길](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/ko/?scene=coraltank#scape) |
+| [![산호초 위를 가로지르는 옐로탱](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/ko/gallery/#:~:text=%EC%96%95%EC%9D%80%20%EC%82%B0%ED%98%B8%EC%B4%88) | [![두 무리의 라이브록 사이로 난 모랫길](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/ko/gallery/#:~:text=%EC%82%B0%ED%98%B8%20%EB%A7%8C) |
 
 ‘얕은 산호초’에서 옐로탱을 찾아보세요. 직접 산호를 놓으려면 ‘수조’ 프로젝트를 만드세요. ‘산호 만’의 0:15에서 라이브록을 두 무리로 쌓고 바깥쪽에 산호를 놓습니다. 가운데 모랫길을 비워 둔 뒤 0:33부터 물고기가 두 바위 사이를 지나는 모습을 확인하세요.
 
@@ -64,11 +66,11 @@
 
 **부상성 사료**는 수면에 뜨고 **완만 침강 사료**는 천천히 가라앉습니다. **조류 웨이퍼**는 바닥에 금방 닿습니다. 작은 물고기가 많다면 **작은 물고기용 미세 사료**로 여러 알을 한 번에 뿌려 보세요.
 
-## [수조 갤러리 →](GALLERY.ko.md)
+## [수조 갤러리 ↗](https://cyberaquarium.app/ko/gallery/)
 
-| [▶ 단풍 계곡](https://cyberaquarium.app/ko/?scene=maple#scape) | [▶ 가라앉은 도시](https://cyberaquarium.app/ko/?scene=ruins#scape) |
+| [18 · 단풍 계곡](https://cyberaquarium.app/ko/gallery/#:~:text=%EB%8B%A8%ED%92%8D%20%EA%B3%84%EA%B3%A1) | [19 · 가라앉은 도시](https://cyberaquarium.app/ko/gallery/#:~:text=%EA%B0%80%EB%9D%BC%EC%95%89%EC%9D%80%20%EB%8F%84%EC%8B%9C) |
 | :--- | :--- |
-| [![단풍 계곡 · 비단잉어](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/ko/?scene=maple#scape) | [![가라앉은 도시 · 열대 해수어](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/ko/?scene=ruins#scape) |
+| [![단풍 계곡 · 비단잉어](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/ko/gallery/#:~:text=%EB%8B%A8%ED%92%8D%20%EA%B3%84%EA%B3%A1) | [![가라앉은 도시 · 열대 해수어](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/ko/gallery/#:~:text=%EA%B0%80%EB%9D%BC%EC%95%89%EC%9D%80%20%EB%8F%84%EC%8B%9C) |
 | 비단잉어 | 열대 해수어 |
 
 [수조 갤러리 · 12](GALLERY.ko.md)　·　[공식 갤러리 전체 보기](https://cyberaquarium.app/ko/gallery/)

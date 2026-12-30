@@ -10,7 +10,7 @@ Masaüstünün sol köşesine biraz yem bırakın. Önce en yakındaki balık d�
 
 [![Orman deresine biraz yem serpin ve kardinal tetraların dönüp yeme doğru yüzmesini izleyin.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ 60 saniyelik tanıtım · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Akvaryum galerisi](GALLERY.tr.md) · [HD canlı duvar kâğıtları](WALLPAPERS.tr.md)
+**[▶ 60 saniyelik tanıtım · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Akvaryum galerisi ↗](https://cyberaquarium.app/tr/gallery/) · [HD canlı duvar kâğıtları](WALLPAPERS.tr.md)
 
 ## Windows masaüstündeki balıklar nasıl beslenir?
 
@@ -20,9 +20,11 @@ Masaüstünün sol köşesine biraz yem bırakın. Önce en yakındaki balık d�
 
 ## Tatlı su akvaryumunda kökün çevresine bitki dikmek
 
-| [▶ Kara sular · 0:24](https://cyberaquarium.app/tr/?scene=blackwater#hero) | [▶ Avludaki dere · 0:46](https://cyberaquarium.app/tr/?scene=plantedtank#scape) |
+Görsele tıklayın, ardından videoyu izlemek için resmî galeride aynı numaralı çalışmayı seçin.
+
+| [12 · Kara sular · 0:24](https://cyberaquarium.app/tr/gallery/#:~:text=Kara%20sular) | [22 · Avludaki dere · 0:46](https://cyberaquarium.app/tr/gallery/#:~:text=Avludaki%20dere) |
 | :--- | :--- |
-| [![Kehribar renkli suda açık kumun üzerinde yüzen melek balıkları](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/tr/?scene=blackwater#hero) | [![Bir dalın altından geçen balık sürüsü](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/tr/?scene=plantedtank#scape) |
+| [![Kehribar renkli suda açık kumun üzerinde yüzen melek balıkları](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/tr/gallery/#:~:text=Kara%20sular) | [![Bir dalın altından geçen balık sürüsü](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/tr/gallery/#:~:text=Avludaki%20dere) |
 
 **Kara sular** videosunda melek balıklarının altındaki açık renkli kumu izleyin. **Avludaki dere** videosunu 0:15’te durdurup kökün bir kıvrımını seçin. 0:21’de bitkileri dikerken o kıvrımı açık bırakın. Böylece dalın altından çıkan balıkları görebilirsiniz.
 
@@ -35,17 +37,17 @@ Masaüstünün sol köşesine biraz yem bırakın. Önce en yakındaki balık d�
 
 ## Yosun ormanından açık denize
 
-| [▶ Yosun ormanı · 0:24 (EN)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [▶ Derin mavi · 0:28](https://cyberaquarium.app/tr/?scene=bluewindow#scape) |
+| [02 · Yosun ormanı · 0:24](https://cyberaquarium.app/tr/gallery/#:~:text=Yosun%20orman%C4%B1) | [20 · Derin mavi · 0:28](https://cyberaquarium.app/tr/gallery/#:~:text=Derin%20mavi) |
 | :--- | :--- |
-| [![Yosunların arasına süzülen ışıkta yüzen balıklar](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [![Yön değiştiren gümüş renkli balık sürüsü](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/tr/?scene=bluewindow#scape) |
+| [![Yosunların arasına süzülen ışıkta yüzen balıklar](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/tr/gallery/#:~:text=Yosun%20orman%C4%B1) | [![Yön değiştiren gümüş renkli balık sürüsü](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/tr/gallery/#:~:text=Derin%20mavi) |
 
 **Habitat** projesinde sahneyi seçip ışığı, akıntıyı ve yüzme alanını ayarlayın. Ormanda güneş yosunların arasından süzülür. **Derin mavi** sahnesinin ortası karanlık kalır. 0:18’den itibaren 128 balık birlikte dönerken gümüş parıltının sürü boyunca nasıl yayıldığını izleyin.
 
 ## Mercan akvaryumunda balıklara geçit açmak
 
-| [▶ Güneşli resif · 0:24](https://cyberaquarium.app/tr/?scene=reef#hero) | [▶ Mercan koyu · 0:41](https://cyberaquarium.app/tr/?scene=coraltank#scape) |
+| [09 · Güneşli resif · 0:24](https://cyberaquarium.app/tr/gallery/#:~:text=G%C3%BCne%C5%9Fli%20resif) | [21 · Mercan koyu · 0:41](https://cyberaquarium.app/tr/gallery/#:~:text=Mercan%20koyu) |
 | :--- | :--- |
-| [![Resifin üzerinde sarı cerrah balığı](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/tr/?scene=reef#hero) | [![Canlı kayalardan oluşan iki adanın arasındaki kumlu geçit](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/tr/?scene=coraltank#scape) |
+| [![Resifin üzerinde sarı cerrah balığı](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/tr/gallery/#:~:text=G%C3%BCne%C5%9Fli%20resif) | [![Canlı kayalardan oluşan iki adanın arasındaki kumlu geçit](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/tr/gallery/#:~:text=Mercan%20koyu) |
 
 **Güneşli resif** videosunda sarı cerrah balığını bulun. Mercanları kendiniz yerleştirmek için bir **Aquarium** projesi açın. **Mercan koyu** videosunda 0:15’te olduğu gibi canlı kayaları iki gruba ayırın. Mercanları dış kenarlara dizin ve 0:33’ten itibaren ortadaki geçitten geçen bir balığı izleyin.
 
@@ -53,11 +55,11 @@ Masaüstünün sol köşesine biraz yem bırakın. Önce en yakındaki balık d�
 
 **Export scape** seçeneğine tıklayın ve **Workshop → My scapes** bölümünü açın. Önizlemeyi kontrol edip **Apply to this tank** seçeneğine tıklayın. Sonra koleksiyonunuzdan balık ekleyin.
 
-## [Akvaryum galerisi →](GALLERY.tr.md)
+## [Akvaryum galerisi ↗](https://cyberaquarium.app/tr/gallery/)
 
-| [▶ Sonbahar akçaağaçları](https://cyberaquarium.app/tr/?scene=maple#scape) | [▶ Batık şehir](https://cyberaquarium.app/tr/?scene=ruins#scape) |
+| [18 · Sonbahar akçaağaçları](https://cyberaquarium.app/tr/gallery/#:~:text=Sonbahar%20ak%C3%A7aa%C4%9Fa%C3%A7lar%C4%B1) | [19 · Batık şehir](https://cyberaquarium.app/tr/gallery/#:~:text=Bat%C4%B1k%20%C5%9Fehir) |
 | :--- | :--- |
-| [![Sonbahar akçaağaçları · Koi](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/tr/?scene=maple#scape) | [![Batık şehir · Tropikal resif balıkları](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/tr/?scene=ruins#scape) |
+| [![Sonbahar akçaağaçları · Koi](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/tr/gallery/#:~:text=Sonbahar%20ak%C3%A7aa%C4%9Fa%C3%A7lar%C4%B1) | [![Batık şehir · Tropikal resif balıkları](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/tr/gallery/#:~:text=Bat%C4%B1k%20%C5%9Fehir) |
 | Koi | Tropikal resif balıkları |
 
 [Akvaryum galerisi · 12](GALLERY.tr.md)　·　[Galerinin tamamı](https://cyberaquarium.app/tr/gallery/)

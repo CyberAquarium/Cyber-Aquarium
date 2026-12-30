@@ -10,7 +10,7 @@ En plein travail, gardez un petit aquarium à côté de vos notes. Quand vous li
 
 [![Laissez tomber un peu de nourriture dans le ruisseau forestier et regardez les tétras cardinaux se retourner pour la saisir.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ Vidéo de 60 s · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Galerie d’aquariums](GALLERY.fr-CA.md) · [Fonds d’écran animés HD](WALLPAPERS.fr-CA.md)
+**[▶ Vidéo de 60 s · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Galerie d’aquariums (FR) ↗](https://cyberaquarium.app/fr/gallery/) · [Fonds d’écran animés HD](WALLPAPERS.fr-CA.md)
 
 ## Comment garder l’aquarium visible pendant qu’on travaille ?
 
@@ -20,9 +20,11 @@ En plein travail, gardez un petit aquarium à côté de vos notes. Quand vous li
 
 ## Aménager un aquarium d’eau douce autour d’une souche
 
-| [▶ Eaux noires · 0:24 (FR)](https://cyberaquarium.app/fr/?scene=blackwater#hero) | [▶ Ruisseau du jardin · 0:46 (FR)](https://cyberaquarium.app/fr/?scene=plantedtank#scape) |
+Cliquez sur une image, puis sélectionnez le même numéro dans la galerie officielle pour visionner la vidéo.
+
+| [12 · Eaux noires · 0:24 (FR)](https://cyberaquarium.app/fr/gallery/#:~:text=Eaux%20noires) | [22 · Ruisseau du jardin · 0:46 (FR)](https://cyberaquarium.app/fr/gallery/#:~:text=Ruisseau%20du%20jardin) |
 | :--- | :--- |
-| [![Des scalaires sur fond de sable pâle dans une eau ambrée](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/fr/?scene=blackwater#hero) | [![Des poissons sous une branche entourée de plantes](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/fr/?scene=plantedtank#scape) |
+| [![Des scalaires sur fond de sable pâle dans une eau ambrée](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/fr/gallery/#:~:text=Eaux%20noires) | [![Des poissons sous une branche entourée de plantes](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/fr/gallery/#:~:text=Ruisseau%20du%20jardin) |
 
 Dans **Eaux noires**, suivez le ruban de sable pâle sous les scalaires. Mettez **Ruisseau du jardin** sur pause à 0:15 et choisissez une courbe de la souche. Quand vous ajoutez les plantes à 0:21, laissez cette partie à découvert pour voir les poissons passer sous la branche.
 
@@ -35,17 +37,17 @@ Dans le **Studio de décor**, regroupez les roches près des côtés. Gardez le 
 
 ## La lumière sous les algues et en pleine eau
 
-| [▶ Forêt d’algues · 0:24 (EN)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [▶ Grand Bleu · 0:28 (FR)](https://cyberaquarium.app/fr/?scene=bluewindow#scape) |
+| [02 · Forêt d’algues · 0:24 (FR)](https://cyberaquarium.app/fr/gallery/#:~:text=For%C3%AAt%20d%E2%80%99algues) | [20 · Grand Bleu · 0:28 (FR)](https://cyberaquarium.app/fr/gallery/#:~:text=Grand%20Bleu) |
 | :--- | :--- |
-| [![Des idoles des Maures dans une forêt d’algues éclairée par le soleil](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [![Des carangues argentées qui changent de cap](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/fr/?scene=bluewindow#scape) |
+| [![Des idoles des Maures dans une forêt d’algues éclairée par le soleil](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/fr/gallery/#:~:text=For%C3%AAt%20d%E2%80%99algues) | [![Des carangues argentées qui changent de cap](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/fr/gallery/#:~:text=Grand%20Bleu) |
 
 Choisissez une scène dans un projet **Habitat**, puis ajustez l’éclairage, le courant et l’espace de nage. Le soleil perce la forêt d’algues. Dans **Grand Bleu**, le centre est plus sombre. À partir de 0:18, suivez le reflet argenté qui traverse le banc de 128 carangues à chaque virage.
 
 ## Un aquarium récifal traversé par un chenal
 
-| [▶ Récif ensoleillé · 0:24 (FR)](https://cyberaquarium.app/fr/?scene=reef#hero) | [▶ Baie de corail · 0:41 (FR)](https://cyberaquarium.app/fr/?scene=coraltank#scape) |
+| [09 · Récif ensoleillé · 0:24 (FR)](https://cyberaquarium.app/fr/gallery/#:~:text=R%C3%A9cif%20ensoleill%C3%A9) | [21 · Baie de corail · 0:41 (FR)](https://cyberaquarium.app/fr/gallery/#:~:text=Baie%20de%20corail) |
 | :--- | :--- |
-| [![Un poisson-chirurgien jaune au-dessus du récif](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/fr/?scene=reef#hero) | [![Deux îlots de pierres vivantes et un passage de sable](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/fr/?scene=coraltank#scape) |
+| [![Un poisson-chirurgien jaune au-dessus du récif](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/fr/gallery/#:~:text=R%C3%A9cif%20ensoleill%C3%A9) | [![Deux îlots de pierres vivantes et un passage de sable](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/fr/gallery/#:~:text=Baie%20de%20corail) |
 
 Cherchez le poisson-chirurgien jaune dans **Récif ensoleillé**. Pour aménager votre propre récif, ouvrez un projet **Aquarium**. À 0:15 dans **Baie de corail**, les pierres vivantes forment deux îlots. Gardez les coraux sur les bords extérieurs. À 0:33, suivez un poisson qui emprunte le chenal.
 
@@ -53,11 +55,11 @@ Cherchez le poisson-chirurgien jaune dans **Récif ensoleillé**. Pour aménager
 
 Vous pouvez les nourrir quand ça vous tente. Ils continuent de nager pendant votre absence. Pour retrouver plus de détails à votre retour, passez en mode **Plein écran**.
 
-## [Galerie d’aquariums →](GALLERY.fr-CA.md)
+## [Galerie d’aquariums (FR) ↗](https://cyberaquarium.app/fr/gallery/)
 
-| [▶ Érables d’automne (FR)](https://cyberaquarium.app/fr/?scene=maple#scape) | [▶ Cité engloutie (FR)](https://cyberaquarium.app/fr/?scene=ruins#scape) |
+| [18 · Érables d’automne (FR)](https://cyberaquarium.app/fr/gallery/#:~:text=%C3%89rables%20d%E2%80%99automne) | [19 · Cité engloutie (FR)](https://cyberaquarium.app/fr/gallery/#:~:text=Cit%C3%A9%20engloutie) |
 | :--- | :--- |
-| [![Érables d’automne · Carpes koï](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/fr/?scene=maple#scape) | [![Cité engloutie · Poissons tropicaux de récif](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/fr/?scene=ruins#scape) |
+| [![Érables d’automne · Carpes koï](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/fr/gallery/#:~:text=%C3%89rables%20d%E2%80%99automne) | [![Cité engloutie · Poissons tropicaux de récif](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/fr/gallery/#:~:text=Cit%C3%A9%20engloutie) |
 | Carpes koï | Poissons tropicaux de récif |
 
 [Galerie d’aquariums · 12](GALLERY.fr-CA.md)　·　[Voir toute la galerie (FR)](https://cyberaquarium.app/fr/gallery/)

@@ -10,7 +10,7 @@ Taburkan sedikit pakan di sudut kiri desktop. Ikan terdekat akan berbalik lebih 
 
 [![Taburkan sedikit pakan ke aliran sungai di hutan dan lihat kawanan tetra kardinal berbalik mendekatinya.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ Tonton video 60 detik · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Galeri akuarium](GALLERY.id.md) · [Wallpaper hidup HD](WALLPAPERS.id.md)
+**[▶ Tonton video 60 detik · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Galeri akuarium (EN) ↗](https://cyberaquarium.app/gallery/) · [Wallpaper hidup HD](WALLPAPERS.id.md)
 
 ## Cara memberi makan ikan di wallpaper Windows
 
@@ -20,9 +20,11 @@ Taburkan sedikit pakan di sudut kiri desktop. Ikan terdekat akan berbalik lebih 
 
 ## Menanam di sekitar kayu apung dalam akuarium air tawar
 
-| [▶ Air hitam · 0:24 (EN)](https://cyberaquarium.app/?scene=blackwater#hero) | [▶ Aliran di taman · 0:46 (EN)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+Klik gambar, lalu pilih nomor yang sama di galeri resmi untuk memutar video.
+
+| [12 · Air hitam · 0:24 (EN)](https://cyberaquarium.app/gallery/#:~:text=Blackwater) | [22 · Aliran di taman · 0:46 (EN)](https://cyberaquarium.app/gallery/#:~:text=Courtyard%20Creek) |
 | :--- | :--- |
-| [![Ikan manfish di atas pasir terang dalam air berwarna madu](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/?scene=blackwater#hero) | [![Sekawanan ikan lewat di bawah cabang kayu](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+| [![Ikan manfish di atas pasir terang dalam air berwarna madu](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/gallery/#:~:text=Blackwater) | [![Sekawanan ikan lewat di bawah cabang kayu](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/gallery/#:~:text=Courtyard%20Creek) |
 
 Di **Air hitam**, ikuti garis pasir terang di bawah ikan manfish. Jeda **Aliran di taman** pada 0:15 dan pilih lekukan kayu yang paling menarik. Saat mulai menanam pada 0:21, biarkan lekukan itu terlihat agar ikan yang keluar dari bawah cabang mudah diikuti.
 
@@ -35,17 +37,17 @@ Di **Scape Studio**, letakkan batu terbesar di sepertiga kiri akuarium. Geser ke
 
 ## Dari hutan kelp ke laut lepas
 
-| [▶ Hutan kelp keemasan · 0:24 (EN)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [▶ Biru samudra · 0:28 (EN)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+| [02 · Hutan kelp keemasan · 0:24 (EN)](https://cyberaquarium.app/gallery/#:~:text=Golden%20Kelp) | [20 · Biru samudra · 0:28 (EN)](https://cyberaquarium.app/gallery/#:~:text=Deep%20Blue) |
 | :--- | :--- |
-| [![Ikan bergaris di antara kelp yang diterangi matahari](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [![Kawanan ikan keperakan berbelok di bawah permukaan air](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+| [![Ikan bergaris di antara kelp yang diterangi matahari](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/gallery/#:~:text=Golden%20Kelp) | [![Kawanan ikan keperakan berbelok di bawah permukaan air](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/gallery/#:~:text=Deep%20Blue) |
 
 Di proyek **Habitat**, pilih pemandangan lalu atur cahaya, arus, dan ruang berenang. Cahaya matahari menembus sela daun kelp. Di **Biru samudra**, bagian tengah tetap gelap. Mulai 0:18, ikuti kilau perak yang merambat saat 128 ikan berbelok bersama.
 
 ## Akuarium laut dengan jalur renang di antara karang
 
-| [▶ Terumbu bermandikan cahaya · 0:24 (EN)](https://cyberaquarium.app/?scene=reef#hero) | [▶ Teluk karang · 0:41 (EN)](https://cyberaquarium.app/?scene=coraltank#scape) |
+| [09 · Terumbu bermandikan cahaya · 0:24 (EN)](https://cyberaquarium.app/gallery/#:~:text=Sunlit%20Reef) | [21 · Teluk karang · 0:41 (EN)](https://cyberaquarium.app/gallery/#:~:text=Coral%20Bay) |
 | :--- | :--- |
-| [![Ikan botana kuning di atas terumbu](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/?scene=reef#hero) | [![Jalur pasir di antara dua pulau batu hidup](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/?scene=coraltank#scape) |
+| [![Ikan botana kuning di atas terumbu](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/gallery/#:~:text=Sunlit%20Reef) | [![Jalur pasir di antara dua pulau batu hidup](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/gallery/#:~:text=Coral%20Bay) |
 
 Cari ikan botana kuning di **Terumbu bermandikan cahaya**. Untuk menata karang sendiri, buat proyek **Aquarium**. Susun batu hidup menjadi dua kelompok seperti pada 0:15 di **Teluk karang**. Letakkan karang di sisi luar dan ikuti seekor ikan yang melewati celah di tengah mulai 0:33.
 
@@ -53,11 +55,11 @@ Cari ikan botana kuning di **Terumbu bermandikan cahaya**. Untuk menata karang s
 
 Klik **Export scape**, lalu buka **Workshop → My scapes**. Periksa pratinjau, pilih **Apply to this tank**, lalu tambahkan ikan dari koleksi Anda.
 
-## [Galeri akuarium →](GALLERY.id.md)
+## [Galeri akuarium (EN) ↗](https://cyberaquarium.app/gallery/)
 
-| [▶ Autumn Maples (EN)](https://cyberaquarium.app/?scene=maple#scape) | [▶ Sunken City (EN)](https://cyberaquarium.app/?scene=ruins#scape) |
+| [18 · Autumn Maples (EN)](https://cyberaquarium.app/gallery/#:~:text=Autumn%20Maples) | [19 · Sunken City (EN)](https://cyberaquarium.app/gallery/#:~:text=Sunken%20City) |
 | :--- | :--- |
-| [![Autumn Maples · Ikan koi](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/?scene=maple#scape) | [![Sunken City · Ikan karang tropis](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/?scene=ruins#scape) |
+| [![Autumn Maples · Ikan koi](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/gallery/#:~:text=Autumn%20Maples) | [![Sunken City · Ikan karang tropis](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/gallery/#:~:text=Sunken%20City) |
 | Ikan koi | Ikan karang tropis |
 
 [Galeri akuarium · 12](GALLERY.id.md)　·　[Lihat seluruh galeri (EN)](https://cyberaquarium.app/gallery/)

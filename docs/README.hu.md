@@ -10,7 +10,7 @@ Szórj egy kevés eleséget az asztal bal szélére. A legközelebbi hal fordul 
 
 [![Szórj egy kis eleséget az erdei patakba, és figyeld, ahogy a vörös neonhalak megfordulnak és felé úsznak.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ Egyperces bemutató · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Akváriumgaléria](GALLERY.hu.md) · [HD élő háttérképek](WALLPAPERS.hu.md)
+**[▶ Egyperces bemutató · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Akváriumgaléria (EN) ↗](https://cyberaquarium.app/gallery/) · [HD élő háttérképek](WALLPAPERS.hu.md)
 
 ## Hogyan etetheted a halakat a Windows asztalán?
 
@@ -20,9 +20,11 @@ Szórj egy kevés eleséget az asztal bal szélére. A legközelebbi hal fordul 
 
 ## Növények a faág körül az édesvízi akváriumban
 
-| [▶ Fekete víz · 0:24 (EN)](https://cyberaquarium.app/?scene=blackwater#hero) | [▶ Kerti patak · 0:46 (EN)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+Kattints a képre, majd a videó lejátszásához válaszd ki az azonos sorszámú jelenetet a hivatalos galériában.
+
+| [12 · Fekete víz · 0:24 (EN)](https://cyberaquarium.app/gallery/#:~:text=Blackwater) | [22 · Kerti patak · 0:46 (EN)](https://cyberaquarium.app/gallery/#:~:text=Courtyard%20Creek) |
 | :--- | :--- |
-| [![Vitorláshalak a világos homok fölött borostyánszínű vízben](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/?scene=blackwater#hero) | [![Egy raj úszik át a faág alatt](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+| [![Vitorláshalak a világos homok fölött borostyánszínű vízben](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/gallery/#:~:text=Blackwater) | [![Egy raj úszik át a faág alatt](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/gallery/#:~:text=Courtyard%20Creek) |
 
 A **Fekete víz** felvételén figyeld meg a világos homoksávot a vitorláshalak alatt. Állítsd meg a **Kerti patak** videóját 0:15-nél, és válassz ki egy ívet a faágon. Amikor 0:21-nél ültetni kezdesz, hagyd szabadon az ívet, hogy lásd az ág alól előúszó halakat.
 
@@ -35,17 +37,17 @@ A **Scape Studio** felületén tedd a legnagyobb követ az akvárium bal harmad�
 
 ## A moszaterdőtől a nyílt tengerig
 
-| [▶ Aranyló moszaterdő · 0:24 (EN)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [▶ Mélykék · 0:28 (EN)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+| [02 · Aranyló moszaterdő · 0:24 (EN)](https://cyberaquarium.app/gallery/#:~:text=Golden%20Kelp) | [20 · Mélykék · 0:28 (EN)](https://cyberaquarium.app/gallery/#:~:text=Deep%20Blue) |
 | :--- | :--- |
-| [![A napfény átvilágít a moszatok között úszó halakra](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [![Ezüstös halraj fordul a vízfelszín alatt](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+| [![A napfény átvilágít a moszatok között úszó halakra](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/gallery/#:~:text=Golden%20Kelp) | [![Ezüstös halraj fordul a vízfelszín alatt](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/gallery/#:~:text=Deep%20Blue) |
 
 A **Habitat** projektben válassz helyszínt, majd állítsd be a fényt, az áramlást és az úszóteret. A moszatok között átszűrődik a napfény. A **Mélykék** közepén sötét marad a víz. 0:18-tól figyeld, ahogy forduláskor ezüstös fény fut végig a 128 halból álló rajon.
 
 ## Átjáró a korallok között a doktorhalaknak
 
-| [▶ Napsütötte zátony · 0:24 (EN)](https://cyberaquarium.app/?scene=reef#hero) | [▶ Korallöböl · 0:41 (EN)](https://cyberaquarium.app/?scene=coraltank#scape) |
+| [09 · Napsütötte zátony · 0:24 (EN)](https://cyberaquarium.app/gallery/#:~:text=Sunlit%20Reef) | [21 · Korallöböl · 0:41 (EN)](https://cyberaquarium.app/gallery/#:~:text=Coral%20Bay) |
 | :--- | :--- |
-| [![Sárga doktorhal a zátony fölött](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/?scene=reef#hero) | [![Homokos sáv két élőköves sziget között](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/?scene=coraltank#scape) |
+| [![Sárga doktorhal a zátony fölött](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/gallery/#:~:text=Sunlit%20Reef) | [![Homokos sáv két élőköves sziget között](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/gallery/#:~:text=Coral%20Bay) |
 
 Keresd meg a sárga doktorhalat a **Napsütötte zátony** képein. Saját zátonyhoz hozz létre egy **Aquarium** projektet. A **Korallöböl** videójában 0:15-nél két csoportba kerülnek az élőkövek. A korallokat tedd a külső szélekre, és 0:33-tól kövess egy halat a két sziget között.
 
@@ -53,11 +55,11 @@ Keresd meg a sárga doktorhalat a **Napsütötte zátony** képein. Saját záto
 
 Válaszd az **Export scape** parancsot, majd nyisd meg a **Workshop → My scapes** menüt. Ellenőrizd az előnézetet, kattints az **Apply to this tank** gombra, és add hozzá a halaidat.
 
-## [Akváriumgaléria →](GALLERY.hu.md)
+## [Akváriumgaléria (EN) ↗](https://cyberaquarium.app/gallery/)
 
-| [▶ Autumn Maples (EN)](https://cyberaquarium.app/?scene=maple#scape) | [▶ Sunken City (EN)](https://cyberaquarium.app/?scene=ruins#scape) |
+| [18 · Autumn Maples (EN)](https://cyberaquarium.app/gallery/#:~:text=Autumn%20Maples) | [19 · Sunken City (EN)](https://cyberaquarium.app/gallery/#:~:text=Sunken%20City) |
 | :--- | :--- |
-| [![Autumn Maples · Koiponty](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/?scene=maple#scape) | [![Sunken City · Trópusi szirti halak](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/?scene=ruins#scape) |
+| [![Autumn Maples · Koiponty](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/gallery/#:~:text=Autumn%20Maples) | [![Sunken City · Trópusi szirti halak](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/gallery/#:~:text=Sunken%20City) |
 | Koiponty | Trópusi szirti halak |
 
 [Akváriumgaléria · 12](GALLERY.hu.md)　·　[Teljes galéria (EN)](https://cyberaquarium.app/gallery/)

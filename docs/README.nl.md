@@ -10,7 +10,7 @@ Strooi wat voer links op je bureaublad. De dichtstbijzijnde vis keert als eerste
 
 [![Strooi wat voer in de bosbeek en kijk hoe de kardinaaltetra’s omkeren en eropaf zwemmen.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ Bekijk de video van 60 seconden · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Aquariumgalerij](GALLERY.nl.md) · [Bewegende HD-achtergronden](WALLPAPERS.nl.md)
+**[▶ Bekijk de video van 60 seconden · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Aquariumgalerij (EN) ↗](https://cyberaquarium.app/gallery/) · [Bewegende HD-achtergronden](WALLPAPERS.nl.md)
 
 ## Zo voer je de vissen op je Windows-bureaublad
 
@@ -20,9 +20,11 @@ Strooi wat voer links op je bureaublad. De dichtstbijzijnde vis keert als eerste
 
 ## Een zoetwateraquarium met planten rond kienhout
 
-| [▶ Zwartwater · 0:24 (EN)](https://cyberaquarium.app/?scene=blackwater#hero) | [▶ Tuinbeek · 0:46 (EN)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+Klik op een afbeelding en kies in de officiële galerij hetzelfde nummer om de video af te spelen.
+
+| [12 · Zwartwater · 0:24 (EN)](https://cyberaquarium.app/gallery/#:~:text=Blackwater) | [22 · Tuinbeek · 0:46 (EN)](https://cyberaquarium.app/gallery/#:~:text=Courtyard%20Creek) |
 | :--- | :--- |
-| [![Maanvissen boven licht zand in amberkleurig water](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/?scene=blackwater#hero) | [![Een school vissen zwemt onder een tak door](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+| [![Maanvissen boven licht zand in amberkleurig water](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/gallery/#:~:text=Blackwater) | [![Een school vissen zwemt onder een tak door](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/gallery/#:~:text=Courtyard%20Creek) |
 
 Volg in **Zwartwater** de lichte zandstrook onder de maanvissen. Zet **Tuinbeek** stil op 0:15 en zoek een mooie bocht in het hout. Laat die bij het planten vanaf 0:21 vrij. Zo zie je de vissen onder de tak vandaan komen.
 
@@ -35,17 +37,17 @@ Zet in **Scape Studio** de grootste steen links van het midden en een lager groe
 
 ## Van het kelpwoud naar de open zee
 
-| [▶ Gouden kelpwoud · 0:24 (EN)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [▶ Diepblauw · 0:28 (EN)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+| [02 · Gouden kelpwoud · 0:24 (EN)](https://cyberaquarium.app/gallery/#:~:text=Golden%20Kelp) | [20 · Diepblauw · 0:28 (EN)](https://cyberaquarium.app/gallery/#:~:text=Deep%20Blue) |
 | :--- | :--- |
-| [![Wimpelvissen in de lichtbundels tussen de kelpbladeren](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [![Een school zilverkleurige vissen keert onder het oppervlak](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+| [![Wimpelvissen in de lichtbundels tussen de kelpbladeren](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/gallery/#:~:text=Golden%20Kelp) | [![Een school zilverkleurige vissen keert onder het oppervlak](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/gallery/#:~:text=Deep%20Blue) |
 
 Kies in een **Habitat**-project een omgeving en stel licht, stroming en zwemruimte in. In het kelpwoud valt de zon tussen de bladeren door. In **Diepblauw** blijft het midden donker. Kijk vanaf 0:18 hoe een zilveren flits door de school van 128 vissen trekt wanneer ze keren.
 
 ## Een doorgang voor doktersvissen in een rifaquarium
 
-| [▶ Zonovergoten rif · 0:24 (EN)](https://cyberaquarium.app/?scene=reef#hero) | [▶ Koraalbaai · 0:41 (EN)](https://cyberaquarium.app/?scene=coraltank#scape) |
+| [09 · Zonovergoten rif · 0:24 (EN)](https://cyberaquarium.app/gallery/#:~:text=Sunlit%20Reef) | [21 · Koraalbaai · 0:41 (EN)](https://cyberaquarium.app/gallery/#:~:text=Coral%20Bay) |
 | :--- | :--- |
-| [![Een gele doktersvis boven het rif](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/?scene=reef#hero) | [![Een strook zand tussen twee eilanden van levend steen](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/?scene=coraltank#scape) |
+| [![Een gele doktersvis boven het rif](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/gallery/#:~:text=Sunlit%20Reef) | [![Een strook zand tussen twee eilanden van levend steen](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/gallery/#:~:text=Coral%20Bay) |
 
 Zoek in **Zonovergoten rif** de gele doktersvis. Maak een **Aquarium**-project om zelf koraal te plaatsen. Verdeel het levend steen zoals op 0:15 in **Koraalbaai** over twee eilanden. Zet het koraal aan de buitenranden en volg vanaf 0:33 een vis door de doorgang.
 
@@ -53,11 +55,11 @@ Zoek in **Zonovergoten rif** de gele doktersvis. Maak een **Aquarium**-project o
 
 Kies **Export scape** en open **Workshop → My scapes**. Bekijk het voorbeeld en klik op **Apply to this tank**. Voeg daarna de vissen uit je eigen verzameling toe.
 
-## [Aquariumgalerij →](GALLERY.nl.md)
+## [Aquariumgalerij (EN) ↗](https://cyberaquarium.app/gallery/)
 
-| [▶ Autumn Maples (EN)](https://cyberaquarium.app/?scene=maple#scape) | [▶ Sunken City (EN)](https://cyberaquarium.app/?scene=ruins#scape) |
+| [18 · Autumn Maples (EN)](https://cyberaquarium.app/gallery/#:~:text=Autumn%20Maples) | [19 · Sunken City (EN)](https://cyberaquarium.app/gallery/#:~:text=Sunken%20City) |
 | :--- | :--- |
-| [![Autumn Maples · Koi](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/?scene=maple#scape) | [![Sunken City · Tropische rifvissen](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/?scene=ruins#scape) |
+| [![Autumn Maples · Koi](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/gallery/#:~:text=Autumn%20Maples) | [![Sunken City · Tropische rifvissen](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/gallery/#:~:text=Sunken%20City) |
 | Koi | Tropische rifvissen |
 
 [Aquariumgalerij · 12](GALLERY.nl.md)　·　[De volledige galerij (EN)](https://cyberaquarium.app/gallery/)

@@ -12,7 +12,7 @@
 
 [![انثر قليلًا من الطعام في جدول الغابة وراقب أسماك تترا الكاردينال وهي تستدير وتتجه نحوه.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ شاهد العرض في دقيقة · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [معرض أحواض الأسماك](GALLERY.ar.md) · [خلفيات متحركة عالية الدقة](WALLPAPERS.ar.md)
+**[▶ شاهد العرض في دقيقة · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [معرض أحواض الأسماك (EN) ↗](https://cyberaquarium.app/gallery/) · [خلفيات متحركة عالية الدقة](WALLPAPERS.ar.md)
 
 ## كيف تطعم الأسماك على سطح مكتب Windows؟
 
@@ -22,9 +22,11 @@
 
 ## زراعة النباتات حول جذع في حوض مياه عذبة
 
-| [▶ المياه السوداء · 0:24 (EN)](https://cyberaquarium.app/?scene=blackwater#hero) | [▶ جدول الحديقة · 0:46 (EN)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+اضغط على الصورة، ثم اختر العمل الذي يحمل الرقم نفسه في المعرض الرسمي لمشاهدة الفيديو.
+
+| [12 · المياه السوداء · 0:24 (EN)](https://cyberaquarium.app/gallery/#:~:text=Blackwater) | [22 · جدول الحديقة · 0:46 (EN)](https://cyberaquarium.app/gallery/#:~:text=Courtyard%20Creek) |
 | :--- | :--- |
-| [![أسماك الملاك فوق رمل فاتح في مياه كهرمانية](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/?scene=blackwater#hero) | [![سرب من الأسماك يمر تحت غصن](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+| [![أسماك الملاك فوق رمل فاتح في مياه كهرمانية](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/gallery/#:~:text=Blackwater) | [![سرب من الأسماك يمر تحت غصن](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/gallery/#:~:text=Courtyard%20Creek) |
 
 تتبّع شريط الرمل الفاتح تحت أسماك الملاك في «المياه السوداء». أوقف فيديو «جدول الحديقة» عند 0:15 واختر انحناءة في الغصن. عند بدء الزراعة في 0:21 اتركها مكشوفة لترى الأسماك وهي تخرج من تحت الغصن.
 
@@ -37,17 +39,17 @@
 
 ## من غابة عشب البحر إلى عرض المحيط
 
-| [▶ غابة عشب البحر الذهبي · 0:24 (EN)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [▶ الأزرق العميق · 0:28 (EN)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+| [02 · غابة عشب البحر الذهبي · 0:24 (EN)](https://cyberaquarium.app/gallery/#:~:text=Golden%20Kelp) | [20 · الأزرق العميق · 0:28 (EN)](https://cyberaquarium.app/gallery/#:~:text=Deep%20Blue) |
 | :--- | :--- |
-| [![أشعة الشمس تتخلل الأعشاب البحرية بين الأسماك المخططة](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [![سرب فضي يغيّر اتجاهه تحت سطح الماء](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+| [![أشعة الشمس تتخلل الأعشاب البحرية بين الأسماك المخططة](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/gallery/#:~:text=Golden%20Kelp) | [![سرب فضي يغيّر اتجاهه تحت سطح الماء](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/gallery/#:~:text=Deep%20Blue) |
 
 في مشروع **Habitat** اختر المشهد واضبط الإضاءة والتيار ومساحة السباحة. تتسلل أشعة الشمس بين أوراق عشب البحر، بينما يبقى وسط مشهد «الأزرق العميق» داكنًا. من 0:18 راقب اللمعة الفضية التي تسري بين أسماك السرب البالغ عددها 128 حين تغيّر اتجاهها.
 
 ## ممر لأسماك الجراح بين الشعاب المرجانية
 
-| [▶ شعاب تحت الشمس · 0:24 (EN)](https://cyberaquarium.app/?scene=reef#hero) | [▶ خليج المرجان · 0:41 (EN)](https://cyberaquarium.app/?scene=coraltank#scape) |
+| [09 · شعاب تحت الشمس · 0:24 (EN)](https://cyberaquarium.app/gallery/#:~:text=Sunlit%20Reef) | [21 · خليج المرجان · 0:41 (EN)](https://cyberaquarium.app/gallery/#:~:text=Coral%20Bay) |
 | :--- | :--- |
-| [![سمكة جراح صفراء فوق الشعاب](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/?scene=reef#hero) | [![ممر رملي بين جزيرتين من الصخور الحية](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/?scene=coraltank#scape) |
+| [![سمكة جراح صفراء فوق الشعاب](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/gallery/#:~:text=Sunlit%20Reef) | [![ممر رملي بين جزيرتين من الصخور الحية](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/gallery/#:~:text=Coral%20Bay) |
 
 ابحث عن سمكة الجراح الصفراء في «شعاب تحت الشمس». لوضع المرجان بنفسك، أنشئ مشروع **Aquarium**. وزّع الصخور الحية على مجموعتين كما في «خليج المرجان» عند 0:15. ضع المرجان على الأطراف الخارجية ثم تتبّع سمكة وهي تعبر الممر الرملي عند 0:33.
 
@@ -55,11 +57,11 @@
 
 اختر **Export scape** ثم افتح **Workshop** وانتقل إلى **My scapes**. عاين التصميم واضغط على **Apply to this tank** ثم أضف الأسماك من مجموعتك.
 
-## [معرض أحواض الأسماك →](GALLERY.ar.md)
+## [معرض أحواض الأسماك (EN) ↗](https://cyberaquarium.app/gallery/)
 
-| [▶ Autumn Maples (EN)](https://cyberaquarium.app/?scene=maple#scape) | [▶ Sunken City (EN)](https://cyberaquarium.app/?scene=ruins#scape) |
+| [18 · Autumn Maples (EN)](https://cyberaquarium.app/gallery/#:~:text=Autumn%20Maples) | [19 · Sunken City (EN)](https://cyberaquarium.app/gallery/#:~:text=Sunken%20City) |
 | :--- | :--- |
-| [![Autumn Maples · أسماك كوي](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/?scene=maple#scape) | [![Sunken City · أسماك الشعاب الاستوائية](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/?scene=ruins#scape) |
+| [![Autumn Maples · أسماك كوي](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/gallery/#:~:text=Autumn%20Maples) | [![Sunken City · أسماك الشعاب الاستوائية](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/gallery/#:~:text=Sunken%20City) |
 | أسماك كوي | أسماك الشعاب الاستوائية |
 
 [معرض أحواض الأسماك · 12](GALLERY.ar.md)　·　[المعرض الكامل (EN)](https://cyberaquarium.app/gallery/)

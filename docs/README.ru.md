@@ -10,7 +10,7 @@
 
 [![Бросьте немного корма в лесной ручей и посмотрите, как красные неоны развернутся и поплывут к нему.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ Посмотреть ролик за минуту · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Галерея аквариумов](GALLERY.ru.md) · [Живые обои в HD](WALLPAPERS.ru.md)
+**[▶ Посмотреть ролик за минуту · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Галерея аквариумов ↗](https://cyberaquarium.app/ru/gallery/) · [Живые обои в HD](WALLPAPERS.ru.md)
 
 ## Как кормить рыбок на живых обоях Windows
 
@@ -20,9 +20,11 @@
 
 ## Как посадить растения вокруг коряги в пресноводном аквариуме
 
-| [▶ Чёрные воды · 0:24](https://cyberaquarium.app/ru/?scene=blackwater#hero) | [▶ Ручей во дворе · 0:46](https://cyberaquarium.app/ru/?scene=plantedtank#scape) |
+Нажмите на изображение, затем выберите в галерее на сайте работу с тем же номером, чтобы посмотреть видео.
+
+| [12 · Чёрные воды · 0:24](https://cyberaquarium.app/ru/gallery/#:~:text=%D0%A7%D1%91%D1%80%D0%BD%D1%8B%D0%B5%20%D0%B2%D0%BE%D0%B4%D1%8B) | [22 · Ручей во дворе · 0:46](https://cyberaquarium.app/ru/gallery/#:~:text=%D0%A0%D1%83%D1%87%D0%B5%D0%B9%20%D0%B2%D0%BE%20%D0%B4%D0%B2%D0%BE%D1%80%D0%B5) |
 | :--- | :--- |
-| [![Скалярии над светлым песком в янтарной воде](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/ru/?scene=blackwater#hero) | [![Стайка рыб проплывает под веткой](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/ru/?scene=plantedtank#scape) |
+| [![Скалярии над светлым песком в янтарной воде](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/ru/gallery/#:~:text=%D0%A7%D1%91%D1%80%D0%BD%D1%8B%D0%B5%20%D0%B2%D0%BE%D0%B4%D1%8B) | [![Стайка рыб проплывает под веткой](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/ru/gallery/#:~:text=%D0%A0%D1%83%D1%87%D0%B5%D0%B9%20%D0%B2%D0%BE%20%D0%B4%D0%B2%D0%BE%D1%80%D0%B5) |
 
 В ролике «Чёрные воды» проследите за полосой светлого песка под скаляриями. Остановите «Ручей во дворе» на 0:15 и выберите самый красивый изгиб коряги. Когда на 0:21 начнёте сажать растения, оставьте его открытым. Так будет видно, как рыбки выплывают из-под ветки.
 
@@ -35,17 +37,17 @@
 
 ## Подводные миры от леса водорослей до открытого моря
 
-| [▶ Лес водорослей · 0:24 (EN)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [▶ Глубокая синева · 0:28](https://cyberaquarium.app/ru/?scene=bluewindow#scape) |
+| [02 · Лес водорослей · 0:24](https://cyberaquarium.app/ru/gallery/#:~:text=%D0%9B%D0%B5%D1%81%20%D0%B2%D0%BE%D0%B4%D0%BE%D1%80%D0%BE%D1%81%D0%BB%D0%B5%D0%B9) | [20 · Глубокая синева · 0:28](https://cyberaquarium.app/ru/gallery/#:~:text=%D0%93%D0%BB%D1%83%D0%B1%D0%BE%D0%BA%D0%B0%D1%8F%20%D1%81%D0%B8%D0%BD%D0%B5%D0%B2%D0%B0) |
 | :--- | :--- |
-| [![Солнечные лучи и мавританские идолы среди водорослей](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [![Косяк серебристых рыб меняет направление](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/ru/?scene=bluewindow#scape) |
+| [![Солнечные лучи и мавританские идолы среди водорослей](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/ru/gallery/#:~:text=%D0%9B%D0%B5%D1%81%20%D0%B2%D0%BE%D0%B4%D0%BE%D1%80%D0%BE%D1%81%D0%BB%D0%B5%D0%B9) | [![Косяк серебристых рыб меняет направление](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/ru/gallery/#:~:text=%D0%93%D0%BB%D1%83%D0%B1%D0%BE%D0%BA%D0%B0%D1%8F%20%D1%81%D0%B8%D0%BD%D0%B5%D0%B2%D0%B0) |
 
 В проекте **Habitat** выберите пейзаж и настройте свет, течение и зону плавания. В лесу лучи пробиваются сквозь водоросли. В «Глубокой синеве» середина остаётся тёмной. С 0:18 следите за серебристой вспышкой, которая при повороте пробегает по косяку из 128 рыб.
 
 ## Морской аквариум с проходом между рифами
 
-| [▶ Коралловый риф · 0:24](https://cyberaquarium.app/ru/?scene=reef#hero) | [▶ Бухта кораллов · 0:41](https://cyberaquarium.app/ru/?scene=coraltank#scape) |
+| [09 · Коралловый риф · 0:24](https://cyberaquarium.app/ru/gallery/#:~:text=%D0%9A%D0%BE%D1%80%D0%B0%D0%BB%D0%BB%D0%BE%D0%B2%D1%8B%D0%B9%20%D1%80%D0%B8%D1%84) | [21 · Бухта кораллов · 0:41](https://cyberaquarium.app/ru/gallery/#:~:text=%D0%91%D1%83%D1%85%D1%82%D0%B0%20%D0%BA%D0%BE%D1%80%D0%B0%D0%BB%D0%BB%D0%BE%D0%B2) |
 | :--- | :--- |
-| [![Жёлтая зебрасома над рифом](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/ru/?scene=reef#hero) | [![Полоса песка между двумя островками из живых камней](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/ru/?scene=coraltank#scape) |
+| [![Жёлтая зебрасома над рифом](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/ru/gallery/#:~:text=%D0%9A%D0%BE%D1%80%D0%B0%D0%BB%D0%BB%D0%BE%D0%B2%D1%8B%D0%B9%20%D1%80%D0%B8%D1%84) | [![Полоса песка между двумя островками из живых камней](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/ru/gallery/#:~:text=%D0%91%D1%83%D1%85%D1%82%D0%B0%20%D0%BA%D0%BE%D1%80%D0%B0%D0%BB%D0%BB%D0%BE%D0%B2) |
 
 Найдите жёлтую зебрасому в «Коралловом рифе». Чтобы расставить кораллы, создайте проект **Aquarium**. На отметке 0:15 в «Бухте кораллов» живые камни образуют два островка. Разместите кораллы по внешним краям и с 0:33 проследите за рыбкой, плывущей между островками.
 
@@ -53,11 +55,11 @@
 
 Нажмите **Export scape**, откройте **Workshop → My scapes** и проверьте результат в окне предпросмотра. Нажмите **Apply to this tank** и добавьте рыбок из своей коллекции.
 
-## [Галерея аквариумов →](GALLERY.ru.md)
+## [Галерея аквариумов ↗](https://cyberaquarium.app/ru/gallery/)
 
-| [▶ Осенние клёны](https://cyberaquarium.app/ru/?scene=maple#scape) | [▶ Затонувший город](https://cyberaquarium.app/ru/?scene=ruins#scape) |
+| [18 · Осенние клёны](https://cyberaquarium.app/ru/gallery/#:~:text=%D0%9E%D1%81%D0%B5%D0%BD%D0%BD%D0%B8%D0%B5%20%D0%BA%D0%BB%D1%91%D0%BD%D1%8B) | [19 · Затонувший город](https://cyberaquarium.app/ru/gallery/#:~:text=%D0%97%D0%B0%D1%82%D0%BE%D0%BD%D1%83%D0%B2%D1%88%D0%B8%D0%B9%20%D0%B3%D0%BE%D1%80%D0%BE%D0%B4) |
 | :--- | :--- |
-| [![Осенние клёны · Карпы кои](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/ru/?scene=maple#scape) | [![Затонувший город · Тропические рифовые рыбы](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/ru/?scene=ruins#scape) |
+| [![Осенние клёны · Карпы кои](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/ru/gallery/#:~:text=%D0%9E%D1%81%D0%B5%D0%BD%D0%BD%D0%B8%D0%B5%20%D0%BA%D0%BB%D1%91%D0%BD%D1%8B) | [![Затонувший город · Тропические рифовые рыбы](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/ru/gallery/#:~:text=%D0%97%D0%B0%D1%82%D0%BE%D0%BD%D1%83%D0%B2%D1%88%D0%B8%D0%B9%20%D0%B3%D0%BE%D1%80%D0%BE%D0%B4) |
 | Карпы кои | Тропические рифовые рыбы |
 
 [Галерея аквариумов · 12](GALLERY.ru.md)　·　[Вся галерея на сайте](https://cyberaquarium.app/ru/gallery/)

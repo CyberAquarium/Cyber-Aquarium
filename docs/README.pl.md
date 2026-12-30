@@ -10,7 +10,7 @@ Wrzuć odrobinę pokarmu przy lewej krawędzi pulpitu. Najpierw zawróci ryba, k
 
 [![Wrzuć odrobinę pokarmu do leśnego potoku i zobacz, jak neony czerwone zawracają i płyną w jego stronę.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ Obejrzyj minutowy film · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Galeria akwariów](GALLERY.pl.md) · [Animowane tapety HD](WALLPAPERS.pl.md)
+**[▶ Obejrzyj minutowy film · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Galeria akwariów ↗](https://cyberaquarium.app/pl/gallery/) · [Animowane tapety HD](WALLPAPERS.pl.md)
 
 ## Jak karmić ryby na animowanej tapecie w Windows?
 
@@ -20,9 +20,11 @@ Wrzuć odrobinę pokarmu przy lewej krawędzi pulpitu. Najpierw zawróci ryba, k
 
 ## Jak posadzić rośliny wokół korzenia w akwarium słodkowodnym
 
-| [▶ Czarne wody · 0:24](https://cyberaquarium.app/pl/?scene=blackwater#hero) | [▶ Strumień w ogrodzie · 0:46](https://cyberaquarium.app/pl/?scene=plantedtank#scape) |
+Kliknij zdjęcie, a następnie wybierz ten sam numer w oficjalnej galerii, aby odtworzyć film.
+
+| [12 · Czarne wody · 0:24](https://cyberaquarium.app/pl/gallery/#:~:text=Czarne%20wody) | [22 · Strumień w ogrodzie · 0:46](https://cyberaquarium.app/pl/gallery/#:~:text=Strumie%C5%84%20w%20ogrodzie) |
 | :--- | :--- |
-| [![Skalary nad jasnym piaskiem w bursztynowej wodzie](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/pl/?scene=blackwater#hero) | [![Ławica przepływa pod gałęzią](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/pl/?scene=plantedtank#scape) |
+| [![Skalary nad jasnym piaskiem w bursztynowej wodzie](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/pl/gallery/#:~:text=Czarne%20wody) | [![Ławica przepływa pod gałęzią](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/pl/gallery/#:~:text=Strumie%C5%84%20w%20ogrodzie) |
 
 W filmie **Czarne wody** spójrz na jasny piasek pod skalarami. Zatrzymaj **Strumień w ogrodzie** w 0:15 i wybierz zakręt korzenia. Przy sadzeniu roślin w 0:21 zostaw go odsłonięty, żeby widzieć ryby wypływające spod gałęzi.
 
@@ -35,17 +37,17 @@ W **Scape Studio** umieść największy kamień w jednej trzeciej szerokości zb
 
 ## Od lasu wodorostów po otwarte morze
 
-| [▶ Las wodorostów · 0:24 (EN)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [▶ Wielki błękit · 0:28](https://cyberaquarium.app/pl/?scene=bluewindow#scape) |
+| [02 · Las wodorostów · 0:24](https://cyberaquarium.app/pl/gallery/#:~:text=Las%20wodorost%C3%B3w) | [20 · Wielki błękit · 0:28](https://cyberaquarium.app/pl/gallery/#:~:text=Wielki%20b%C5%82%C4%99kit) |
 | :--- | :--- |
-| [![Promienie słońca i ryby wśród wodorostów](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [![Ławica srebrzystych ryb zmienia kierunek](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/pl/?scene=bluewindow#scape) |
+| [![Promienie słońca i ryby wśród wodorostów](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/pl/gallery/#:~:text=Las%20wodorost%C3%B3w) | [![Ławica srebrzystych ryb zmienia kierunek](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/pl/gallery/#:~:text=Wielki%20b%C5%82%C4%99kit) |
 
 W projekcie **Habitat** wybierz scenerię, ustaw światło, prąd wody i obszar pływania. W lesie światło przenika przez wodorosty. W filmie **Wielki błękit** środek pozostaje ciemny. Od 0:18 obserwuj srebrny błysk, który przebiega przez ławicę 128 ryb podczas skrętu.
 
 ## Przejście dla pokolców w akwarium rafowym
 
-| [▶ Słoneczna rafa · 0:24](https://cyberaquarium.app/pl/?scene=reef#hero) | [▶ Zatoka korali · 0:41](https://cyberaquarium.app/pl/?scene=coraltank#scape) |
+| [09 · Słoneczna rafa · 0:24](https://cyberaquarium.app/pl/gallery/#:~:text=S%C5%82oneczna%20rafa) | [21 · Zatoka korali · 0:41](https://cyberaquarium.app/pl/gallery/#:~:text=Zatoka%20korali) |
 | :--- | :--- |
-| [![Żółty pokolec nad rafą](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/pl/?scene=reef#hero) | [![Pas piasku między dwiema wyspami z żywej skały](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/pl/?scene=coraltank#scape) |
+| [![Żółty pokolec nad rafą](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/pl/gallery/#:~:text=S%C5%82oneczna%20rafa) | [![Pas piasku między dwiema wyspami z żywej skały](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/pl/gallery/#:~:text=Zatoka%20korali) |
 
 Znajdź żółtego pokolca w filmie **Słoneczna rafa**. Aby rozmieścić koralowce, utwórz projekt **Aquarium**. Ułóż żywą skałę w dwóch grupach jak w 0:15 filmu **Zatoka korali**. Umieść koralowce na zewnętrznych krawędziach i od 0:33 śledź rybę płynącą środkiem.
 
@@ -53,11 +55,11 @@ Znajdź żółtego pokolca w filmie **Słoneczna rafa**. Aby rozmieścić koralo
 
 Wybierz **Export scape**, a następnie **Workshop → My scapes**. Sprawdź podgląd, kliknij **Apply to this tank** i dodaj ryby z własnej kolekcji.
 
-## [Galeria akwariów →](GALLERY.pl.md)
+## [Galeria akwariów ↗](https://cyberaquarium.app/pl/gallery/)
 
-| [▶ Jesienne klony](https://cyberaquarium.app/pl/?scene=maple#scape) | [▶ Zatopione miasto](https://cyberaquarium.app/pl/?scene=ruins#scape) |
+| [18 · Jesienne klony](https://cyberaquarium.app/pl/gallery/#:~:text=Jesienne%20klony) | [19 · Zatopione miasto](https://cyberaquarium.app/pl/gallery/#:~:text=Zatopione%20miasto) |
 | :--- | :--- |
-| [![Jesienne klony · Karpie koi](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/pl/?scene=maple#scape) | [![Zatopione miasto · Tropikalne ryby rafowe](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/pl/?scene=ruins#scape) |
+| [![Jesienne klony · Karpie koi](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/pl/gallery/#:~:text=Jesienne%20klony) | [![Zatopione miasto · Tropikalne ryby rafowe](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/pl/gallery/#:~:text=Zatopione%20miasto) |
 | Karpie koi | Tropikalne ryby rafowe |
 
 [Galeria akwariów · 12](GALLERY.pl.md)　·　[Pełna galeria](https://cyberaquarium.app/pl/gallery/)

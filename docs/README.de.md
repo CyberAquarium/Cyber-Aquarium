@@ -10,7 +10,7 @@ Ein paar Flocken am linken Bildschirmrand genügen und schon dreht der erste Fis
 
 [![Streue etwas Futter in den Waldbach und sieh zu, wie die Roten Neons kehrtmachen und darauf zuschwimmen.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ 60-Sekunden-Video · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Aquariengalerie](GALLERY.de.md) · [HD-Live-Hintergründe](WALLPAPERS.de.md)
+**[▶ 60-Sekunden-Video · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Aquariengalerie ↗](https://cyberaquarium.app/de/gallery/) · [HD-Live-Hintergründe](WALLPAPERS.de.md)
 
 ## So fütterst du die Fische auf dem Windows-Desktop
 
@@ -20,9 +20,11 @@ Ein paar Flocken am linken Bildschirmrand genügen und schon dreht der erste Fis
 
 ## Ein Süßwasseraquarium mit Wurzeln und Pflanzen
 
-| [▶ Schwarzwasser · 0:24](https://cyberaquarium.app/de/?scene=blackwater#hero) | [▶ Gartenbach · 0:46](https://cyberaquarium.app/de/?scene=plantedtank#scape) |
+Klicke auf ein Bild und wähle in der offiziellen Galerie die gleiche Nummer, um das Video abzuspielen.
+
+| [12 · Schwarzwasser · 0:24](https://cyberaquarium.app/de/gallery/#:~:text=Schwarzwasser) | [22 · Gartenbach · 0:46](https://cyberaquarium.app/de/gallery/#:~:text=Gartenbach) |
 | :--- | :--- |
-| [![Skalare über hellem Sand im bernsteinfarbenen Wasser](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/de/?scene=blackwater#hero) | [![Ein Schwarm unter einem bepflanzten Ast](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/de/?scene=plantedtank#scape) |
+| [![Skalare über hellem Sand im bernsteinfarbenen Wasser](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/de/gallery/#:~:text=Schwarzwasser) | [![Ein Schwarm unter einem bepflanzten Ast](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/de/gallery/#:~:text=Gartenbach) |
 
 Folge im **Schwarzwasser** dem hellen Sandstreifen unter den Skalaren. Halte den **Gartenbach** bei 0:15 an und suche dir eine schöne Biegung der Wurzel aus. Lass sie beim Bepflanzen ab 0:21 frei. So siehst du, wie die Fische unter dem Ast hervorkommen.
 
@@ -35,17 +37,17 @@ Folge im **Schwarzwasser** dem hellen Sandstreifen unter den Skalaren. Halte den
 
 ## Unterwasserwelten vom Tangwald bis ins tiefe Blau
 
-| [▶ Goldener Tangwald · 0:24 (EN)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [▶ Tiefblau · 0:28](https://cyberaquarium.app/de/?scene=bluewindow#scape) |
+| [02 · Goldener Tangwald · 0:24](https://cyberaquarium.app/de/gallery/#:~:text=Goldener%20Tangwald) | [20 · Tiefblau · 0:28](https://cyberaquarium.app/de/gallery/#:~:text=Tiefblau) |
 | :--- | :--- |
-| [![Halfterfische im Licht zwischen den Tangblättern](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [![Silbrige Stachelmakrelen beim Richtungswechsel](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/de/?scene=bluewindow#scape) |
+| [![Halfterfische im Licht zwischen den Tangblättern](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/de/gallery/#:~:text=Goldener%20Tangwald) | [![Silbrige Stachelmakrelen beim Richtungswechsel](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/de/gallery/#:~:text=Tiefblau) |
 
 Wähle im Projekttyp **Lebensraum** eine Szene und passe Licht, Strömung und Schwimmbereich an. Im Tangwald bricht das Licht durch die Blätter. In **Tiefblau** bleibt die Mitte dunkel. Ab 0:18 zieht sich ein silberner Schimmer durch den Schwarm, wenn die 128 Stachelmakrelen wenden.
 
 ## Ein Riffaquarium mit Platz für Doktorfische
 
-| [▶ Korallenriff · 0:24](https://cyberaquarium.app/de/?scene=reef#hero) | [▶ Korallenbucht · 0:41](https://cyberaquarium.app/de/?scene=coraltank#scape) |
+| [09 · Korallenriff · 0:24](https://cyberaquarium.app/de/gallery/#:~:text=Korallenriff) | [21 · Korallenbucht · 0:41](https://cyberaquarium.app/de/gallery/#:~:text=Korallenbucht) |
 | :--- | :--- |
-| [![Ein gelber Doktorfisch über dem Riff](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/de/?scene=reef#hero) | [![Ein Sandstreifen zwischen zwei Inseln aus Lebendgestein](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/de/?scene=coraltank#scape) |
+| [![Ein gelber Doktorfisch über dem Riff](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/de/gallery/#:~:text=Korallenriff) | [![Ein Sandstreifen zwischen zwei Inseln aus Lebendgestein](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/de/gallery/#:~:text=Korallenbucht) |
 
 Suche im **Korallenriff** den gelben Doktorfisch. Für ein eigenes Riff legst du ein Projekt vom Typ **Aquarium** an. Verteile das Lebendgestein wie in der **Korallenbucht** bei 0:15 auf zwei Gruppen. Setze die Korallen nach außen und verfolge ab 0:33 einen Fisch durch die freie Mitte.
 
@@ -53,11 +55,11 @@ Suche im **Korallenriff** den gelben Doktorfisch. Für ein eigenes Riff legst du
 
 Wähle **Aquascape exportieren**. Öffne in der Werkstatt **Meine Aquascapes**, prüfe die Vorschau und klicke auf **Auf dieses Becken anwenden**. Fische aus der Vorschau kannst du anschließend aus deiner Sammlung hinzufügen.
 
-## [Aquariengalerie →](GALLERY.de.md)
+## [Aquariengalerie ↗](https://cyberaquarium.app/de/gallery/)
 
-| [▶ Herbstahorn](https://cyberaquarium.app/de/?scene=maple#scape) | [▶ Versunkene Stadt](https://cyberaquarium.app/de/?scene=ruins#scape) |
+| [18 · Herbstahorn](https://cyberaquarium.app/de/gallery/#:~:text=Herbstahorn) | [19 · Versunkene Stadt](https://cyberaquarium.app/de/gallery/#:~:text=Versunkene%20Stadt) |
 | :--- | :--- |
-| [![Herbstahorn · Koi](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/de/?scene=maple#scape) | [![Versunkene Stadt · Tropische Rifffische](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/de/?scene=ruins#scape) |
+| [![Herbstahorn · Koi](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/de/gallery/#:~:text=Herbstahorn) | [![Versunkene Stadt · Tropische Rifffische](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/de/gallery/#:~:text=Versunkene%20Stadt) |
 | Koi | Tropische Rifffische |
 
 [Aquariengalerie · 12](GALLERY.de.md)　·　[Zur vollständigen Galerie](https://cyberaquarium.app/de/gallery/)

@@ -1,43 +1,43 @@
 [← Cyber Aquarium](README.ro.md) · [Imagini de fundal animate HD](WALLPAPERS.ro.md) · [Toate limbile](../LANGUAGES.md)
 
-# Galerie de acvarii
+# [Galerie de acvarii (EN) ↗](https://cyberaquarium.app/gallery/)
 
-Urmărește un koi sub arțari sau un banc de pești care trece pe sub o boltă de piatră. Alege imaginea pentru a vedea scena 3D pe site. Unele mișcări ale camerei și trasee ale peștilor sunt regizate.
+Urmărește un koi sub arțari sau un banc de pești care trece pe sub o boltă de piatră. Apasă pe o imagine, apoi alege același număr în galeria oficială pentru a reda videoclipul. Unele mișcări ale camerei și trasee ale peștilor sunt regizate.
 
 ## Sub apă
 
-| [▶ Autumn Maples (EN)](https://cyberaquarium.app/?scene=maple#scape) | [▶ Sunken City (EN)](https://cyberaquarium.app/?scene=ruins#scape) |
+| [18 · Autumn Maples (EN)](https://cyberaquarium.app/gallery/#:~:text=Autumn%20Maples) | [19 · Sunken City (EN)](https://cyberaquarium.app/gallery/#:~:text=Sunken%20City) |
 | :--- | :--- |
-| [![Autumn Maples · Crapi koi](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/?scene=maple#scape) | [![Sunken City · Pești tropicali de recif](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/?scene=ruins#scape) |
+| [![Autumn Maples · Crapi koi](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/gallery/#:~:text=Autumn%20Maples) | [![Sunken City · Pești tropicali de recif](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/gallery/#:~:text=Sunken%20City) |
 | Crapi koi | Pești tropicali de recif |
 
-| [▶ Flooded Amazon (EN)](https://cyberaquarium.app/community/posts/d5006ba5-652a-5a4e-8a28-48acc22a4a82/) | [▶ Lotus Dream (EN)](https://cyberaquarium.app/community/posts/e121b7cf-538d-519f-8570-7587051571b6/) |
+| [13 · Flooded Amazon (EN)](https://cyberaquarium.app/gallery/#:~:text=Flooded%20Amazon) | [06 · Lotus Dream (EN)](https://cyberaquarium.app/gallery/#:~:text=Lotus%20Dream) |
 | :--- | :--- |
-| [![Flooded Amazon · Arapaima](https://media.cyberaquarium.app/v20261228/small/amazon.webp)](https://cyberaquarium.app/community/posts/d5006ba5-652a-5a4e-8a28-48acc22a4a82/) | [![Lotus Dream · Mreana de Sumatra](https://media.cyberaquarium.app/v20261228/small/lotus.webp)](https://cyberaquarium.app/community/posts/e121b7cf-538d-519f-8570-7587051571b6/) |
+| [![Flooded Amazon · Arapaima](https://media.cyberaquarium.app/v20261228/small/amazon.webp)](https://cyberaquarium.app/gallery/#:~:text=Flooded%20Amazon) | [![Lotus Dream · Mreana de Sumatra](https://media.cyberaquarium.app/v20261228/small/lotus.webp)](https://cyberaquarium.app/gallery/#:~:text=Lotus%20Dream) |
 | Arapaima | Mreana de Sumatra |
 
 ## Acvarii la lumina zilei
 
-| [▶ Fire on Snow (EN)](https://cyberaquarium.app/?scene=betta#hero) | [▶ Garden Ranchu (EN)](https://cyberaquarium.app/?scene=ranchu#hero) |
+| [08 · Fire on Snow (EN)](https://cyberaquarium.app/gallery/#:~:text=Fire%20on%20Snow) | [14 · Garden Ranchu (EN)](https://cyberaquarium.app/gallery/#:~:text=Garden%20Ranchu) |
 | :--- | :--- |
-| [![Fire on Snow · Betta roșu cu auriu](https://media.cyberaquarium.app/v20261228/small/betta-gallery.webp)](https://cyberaquarium.app/?scene=betta#hero) | [![Garden Ranchu · Pești aurii Ranchu](https://media.cyberaquarium.app/v20261228/small/ranchu-gallery.webp)](https://cyberaquarium.app/?scene=ranchu#hero) |
+| [![Fire on Snow · Betta roșu cu auriu](https://media.cyberaquarium.app/v20261228/small/betta-gallery.webp)](https://cyberaquarium.app/gallery/#:~:text=Fire%20on%20Snow) | [![Garden Ranchu · Pești aurii Ranchu](https://media.cyberaquarium.app/v20261228/small/ranchu-gallery.webp)](https://cyberaquarium.app/gallery/#:~:text=Garden%20Ranchu) |
 | Betta roșu cu auriu | Pești aurii Ranchu |
 
-| [▶ Koi Courtyard (EN)](https://cyberaquarium.app/community/posts/754e496b-1a43-518a-aee1-341e8abbed2f/) | [▶ Pine Rapids (EN)](https://cyberaquarium.app/?scene=build#scape) |
+| [01 · Koi Courtyard (EN)](https://cyberaquarium.app/gallery/#:~:text=Koi%20Courtyard) | [17 · Pine Rapids (EN)](https://cyberaquarium.app/gallery/#:~:text=Pine%20Rapids) |
 | :--- | :--- |
-| [![Koi Courtyard · Cinci crapi koi](https://media.cyberaquarium.app/v20261228/small/lotusgate2.webp)](https://cyberaquarium.app/community/posts/754e496b-1a43-518a-aee1-341e8abbed2f/) | [![Pine Rapids · Un banc de pești Denison](https://media.cyberaquarium.app/v20261228/small/woodland-gallery.webp)](https://cyberaquarium.app/?scene=build#scape) |
+| [![Koi Courtyard · Cinci crapi koi](https://media.cyberaquarium.app/v20261228/small/lotusgate2.webp)](https://cyberaquarium.app/gallery/#:~:text=Koi%20Courtyard) | [![Pine Rapids · Un banc de pești Denison](https://media.cyberaquarium.app/v20261228/small/woodland-gallery.webp)](https://cyberaquarium.app/gallery/#:~:text=Pine%20Rapids) |
 | Cinci crapi koi | Un banc de pești Denison |
 
 ## De la apus la luminile orașului
 
-| [▶ Sunset Discus (EN)](https://cyberaquarium.app/community/posts/028da45a-7e1f-5b26-b769-692b0873facc/) | [▶ Golden Arowana (EN)](https://cyberaquarium.app/?scene=hero#hero) |
+| [03 · Sunset Discus (EN)](https://cyberaquarium.app/gallery/#:~:text=Sunset%20Discus) | [07 · Golden Arowana (EN)](https://cyberaquarium.app/gallery/#:~:text=Golden%20Arowana) |
 | :--- | :--- |
-| [![Sunset Discus · Cinci varietăți de discus](https://media.cyberaquarium.app/v20261228/small/laguna2.webp)](https://cyberaquarium.app/community/posts/028da45a-7e1f-5b26-b769-692b0873facc/) | [![Golden Arowana · Arowana aurie](https://media.cyberaquarium.app/v20261228/small/blackgold-gallery.webp)](https://cyberaquarium.app/?scene=hero#hero) |
+| [![Sunset Discus · Cinci varietăți de discus](https://media.cyberaquarium.app/v20261228/small/laguna2.webp)](https://cyberaquarium.app/gallery/#:~:text=Sunset%20Discus) | [![Golden Arowana · Arowana aurie](https://media.cyberaquarium.app/v20261228/small/blackgold-gallery.webp)](https://cyberaquarium.app/gallery/#:~:text=Golden%20Arowana) |
 | Cinci varietăți de discus | Arowana aurie |
 
-| [▶ Starlit Tetras (EN)](https://cyberaquarium.app/community/posts/a967d07c-ee97-5098-8dc1-7054fc73261a/) | [▶ Shanghai Reef (EN)](https://cyberaquarium.app/community/posts/59cbcfac-cfb9-5c95-b35a-7f262603727d/) |
+| [16 · Starlit Tetras (EN)](https://cyberaquarium.app/gallery/#:~:text=Starlit%20Tetras) | [05 · Shanghai Reef (EN)](https://cyberaquarium.app/gallery/#:~:text=Shanghai%20Reef) |
 | :--- | :--- |
-| [![Starlit Tetras · 20 de neoni cardinal](https://media.cyberaquarium.app/v20261228/small/stargaze2.webp)](https://cyberaquarium.app/community/posts/a967d07c-ee97-5098-8dc1-7054fc73261a/) | [![Shanghai Reef · Pești clovn și pești chirurg](https://media.cyberaquarium.app/v20261228/small/bund2.webp)](https://cyberaquarium.app/community/posts/59cbcfac-cfb9-5c95-b35a-7f262603727d/) |
+| [![Starlit Tetras · 20 de neoni cardinal](https://media.cyberaquarium.app/v20261228/small/stargaze2.webp)](https://cyberaquarium.app/gallery/#:~:text=Starlit%20Tetras) | [![Shanghai Reef · Pești clovn și pești chirurg](https://media.cyberaquarium.app/v20261228/small/bund2.webp)](https://cyberaquarium.app/gallery/#:~:text=Shanghai%20Reef) |
 | 20 de neoni cardinal | Pești clovn și pești chirurg |
 
 ---

@@ -10,7 +10,7 @@ Släpp lite foder i ena hörnet av skrivbordet. Fisken närmast maten vänder f�
 
 [![Strö lite foder i skogsbäcken och se hur kardinaltetrorna vänder och simmar mot maten.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ Se filmen på 60 sekunder · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Akvariegalleri](GALLERY.sv.md) · [Levande bakgrunder i HD](WALLPAPERS.sv.md)
+**[▶ Se filmen på 60 sekunder · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Akvariegalleri (EN) ↗](https://cyberaquarium.app/gallery/) · [Levande bakgrunder i HD](WALLPAPERS.sv.md)
 
 ## Så matar du fiskarna på skrivbordet i Windows
 
@@ -20,9 +20,11 @@ Släpp lite foder i ena hörnet av skrivbordet. Fisken närmast maten vänder f�
 
 ## Plantera runt en rot i ett sötvattensakvarium
 
-| [▶ Svartvatten · 0:24 (EN)](https://cyberaquarium.app/?scene=blackwater#hero) | [▶ Trädgårdsbäcken · 0:46 (EN)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+Klicka på en bild och välj samma nummer i det officiella galleriet för att spela upp videon.
+
+| [12 · Svartvatten · 0:24 (EN)](https://cyberaquarium.app/gallery/#:~:text=Blackwater) | [22 · Trädgårdsbäcken · 0:46 (EN)](https://cyberaquarium.app/gallery/#:~:text=Courtyard%20Creek) |
 | :--- | :--- |
-| [![Skalarer över ljus sand i bärnstensfärgat vatten](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/?scene=blackwater#hero) | [![Ett stim simmar under en gren](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+| [![Skalarer över ljus sand i bärnstensfärgat vatten](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/gallery/#:~:text=Blackwater) | [![Ett stim simmar under en gren](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/gallery/#:~:text=Courtyard%20Creek) |
 
 Följ den ljusa sandremsan under skalarerna i **Svartvatten**. Pausa **Trädgårdsbäcken** vid 0:15 och välj ut en böj på roten. Lämna den fri när du planterar vid 0:21 så ser du fiskarna komma fram under grenen.
 
@@ -35,17 +37,17 @@ Placera den största stenen en bit till vänster om mitten i **Scape Studio**. B
 
 ## Från kelpskog till öppet hav
 
-| [▶ Gyllene kelpskog · 0:24 (EN)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [▶ Djupblått · 0:28 (EN)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+| [02 · Gyllene kelpskog · 0:24 (EN)](https://cyberaquarium.app/gallery/#:~:text=Golden%20Kelp) | [20 · Djupblått · 0:28 (EN)](https://cyberaquarium.app/gallery/#:~:text=Deep%20Blue) |
 | :--- | :--- |
-| [![Solstrålar och randiga fiskar mellan kelpbladen](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [![Ett silverglänsande stim vänder under ytan](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+| [![Solstrålar och randiga fiskar mellan kelpbladen](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/gallery/#:~:text=Golden%20Kelp) | [![Ett silverglänsande stim vänder under ytan](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/gallery/#:~:text=Deep%20Blue) |
 
 Välj en miljö i ett **Habitat**-projekt och justera ljus, ström och simutrymme. I kelpskogen silar solen mellan bladen. I **Djupblått** förblir mitten mörk. Från 0:18 kan du följa hur ett silverblänk går genom stimmet när de 128 fiskarna vänder.
 
 ## Ett revakvarium med en passage för kirurgfiskar
 
-| [▶ Solbelyst rev · 0:24 (EN)](https://cyberaquarium.app/?scene=reef#hero) | [▶ Korallviken · 0:41 (EN)](https://cyberaquarium.app/?scene=coraltank#scape) |
+| [09 · Solbelyst rev · 0:24 (EN)](https://cyberaquarium.app/gallery/#:~:text=Sunlit%20Reef) | [21 · Korallviken · 0:41 (EN)](https://cyberaquarium.app/gallery/#:~:text=Coral%20Bay) |
 | :--- | :--- |
-| [![En gul kirurgfisk över revet](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/?scene=reef#hero) | [![En sandremsa mellan två öar av levande sten](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/?scene=coraltank#scape) |
+| [![En gul kirurgfisk över revet](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/gallery/#:~:text=Sunlit%20Reef) | [![En sandremsa mellan två öar av levande sten](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/gallery/#:~:text=Coral%20Bay) |
 
 Leta upp den gula kirurgfisken i **Solbelyst rev**. Skapa ett **Aquarium**-projekt för att placera ut koraller. Bygg två öar av levande sten som vid 0:15 i **Korallviken**. Placera korallerna längs ytterkanterna och följ en fisk genom passagen från 0:33.
 
@@ -53,11 +55,11 @@ Leta upp den gula kirurgfisken i **Solbelyst rev**. Skapa ett **Aquarium**-proje
 
 Fiskarna fortsätter att simma när du är borta. Mata dem när du vill se hur de reagerar. Du behöver inte följa ett schema.
 
-## [Akvariegalleri →](GALLERY.sv.md)
+## [Akvariegalleri (EN) ↗](https://cyberaquarium.app/gallery/)
 
-| [▶ Autumn Maples (EN)](https://cyberaquarium.app/?scene=maple#scape) | [▶ Sunken City (EN)](https://cyberaquarium.app/?scene=ruins#scape) |
+| [18 · Autumn Maples (EN)](https://cyberaquarium.app/gallery/#:~:text=Autumn%20Maples) | [19 · Sunken City (EN)](https://cyberaquarium.app/gallery/#:~:text=Sunken%20City) |
 | :--- | :--- |
-| [![Autumn Maples · Koi](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/?scene=maple#scape) | [![Sunken City · Tropiska revfiskar](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/?scene=ruins#scape) |
+| [![Autumn Maples · Koi](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/gallery/#:~:text=Autumn%20Maples) | [![Sunken City · Tropiska revfiskar](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/gallery/#:~:text=Sunken%20City) |
 | Koi | Tropiska revfiskar |
 
 [Akvariegalleri · 12](GALLERY.sv.md)　·　[Hela galleriet (EN)](https://cyberaquarium.app/gallery/)

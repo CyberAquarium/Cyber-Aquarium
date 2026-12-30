@@ -10,7 +10,7 @@ Pudota vähän ruokaa työpöydän vasempaan reunaan. Lähin kala kääntyy ensi
 
 [![Ripottele metsäpuroon hiukan ruokaa ja katso, miten kardinaalitetrojen parvi kääntyy sitä kohti.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ Katso minuutin esittely · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Akvaariogalleria](GALLERY.fi.md) · [Elävät HD-taustakuvat](WALLPAPERS.fi.md)
+**[▶ Katso minuutin esittely · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Akvaariogalleria (EN) ↗](https://cyberaquarium.app/gallery/) · [Elävät HD-taustakuvat](WALLPAPERS.fi.md)
 
 ## Näin ruokit kaloja Windowsin työpöydällä
 
@@ -20,9 +20,11 @@ Pudota vähän ruokaa työpöydän vasempaan reunaan. Lähin kala kääntyy ensi
 
 ## Istuta kasveja juurakon ympärille makean veden akvaariossa
 
-| [▶ Musta vesi · 0:24 (EN)](https://cyberaquarium.app/?scene=blackwater#hero) | [▶ Pihapuro · 0:46 (EN)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+Avaa virallinen galleria klikkaamalla kuvaa ja toista video valitsemalla sama numero.
+
+| [12 · Musta vesi · 0:24 (EN)](https://cyberaquarium.app/gallery/#:~:text=Blackwater) | [22 · Pihapuro · 0:46 (EN)](https://cyberaquarium.app/gallery/#:~:text=Courtyard%20Creek) |
 | :--- | :--- |
-| [![Lehtikaloja vaalean hiekan yllä meripihkan värisessä vedessä](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/?scene=blackwater#hero) | [![Kalaparvi ui oksan alta](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+| [![Lehtikaloja vaalean hiekan yllä meripihkan värisessä vedessä](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/gallery/#:~:text=Blackwater) | [![Kalaparvi ui oksan alta](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/gallery/#:~:text=Courtyard%20Creek) |
 
 Seuraa **Musta vesi** -videolla vaaleaa hiekkakaistaletta lehtikalojen alla. Pysäytä **Pihapuro** kohtaan 0:15 ja valitse juurakosta kaunis kaari. Jätä se näkyviin, kun istutat kasveja kohdassa 0:21. Silloin näet kalojen uivan esiin oksan alta.
 
@@ -35,17 +37,17 @@ Avaa **Scape Studio** ja sijoita suurin kivi keskikohdan vasemmalle puolelle. Te
 
 ## Levämetsästä avomerelle
 
-| [▶ Kultainen levämetsä · 0:24 (EN)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [▶ Syvä sininen · 0:28 (EN)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+| [02 · Kultainen levämetsä · 0:24 (EN)](https://cyberaquarium.app/gallery/#:~:text=Golden%20Kelp) | [20 · Syvä sininen · 0:28 (EN)](https://cyberaquarium.app/gallery/#:~:text=Deep%20Blue) |
 | :--- | :--- |
-| [![Auringonsäteitä ja raidallisia kaloja levien välissä](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [![Hopeinen kalaparvi kääntyy pinnan alla](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+| [![Auringonsäteitä ja raidallisia kaloja levien välissä](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/gallery/#:~:text=Golden%20Kelp) | [![Hopeinen kalaparvi kääntyy pinnan alla](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/gallery/#:~:text=Deep%20Blue) |
 
 Valitse **Habitat**-projektissa maisema ja säädä valoa, virtausta ja uintialuetta. Levämetsässä valo siivilöityy lehtien välistä. **Syvä sininen** -videolla keskiosa jää tummaksi. Kohdasta 0:18 alkaen näet, miten hopeinen välähdys kulkee 128 kalan parven läpi sen kääntyessä.
 
 ## Riutta-akvaario, jossa on tilaa välskärikaloille
 
-| [▶ Aurinkoinen riutta · 0:24 (EN)](https://cyberaquarium.app/?scene=reef#hero) | [▶ Korallilahti · 0:41 (EN)](https://cyberaquarium.app/?scene=coraltank#scape) |
+| [09 · Aurinkoinen riutta · 0:24 (EN)](https://cyberaquarium.app/gallery/#:~:text=Sunlit%20Reef) | [21 · Korallilahti · 0:41 (EN)](https://cyberaquarium.app/gallery/#:~:text=Coral%20Bay) |
 | :--- | :--- |
-| [![Keltavälskäri riutan yllä](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/?scene=reef#hero) | [![Hiekkakaistale kahden elävästä kivestä rakennetun saarekkeen välissä](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/?scene=coraltank#scape) |
+| [![Keltavälskäri riutan yllä](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/gallery/#:~:text=Sunlit%20Reef) | [![Hiekkakaistale kahden elävästä kivestä rakennetun saarekkeen välissä](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/gallery/#:~:text=Coral%20Bay) |
 
 Etsi keltavälskäri videolta **Aurinkoinen riutta**. Luo koralleja varten **Aquarium**-projekti. Rakenna elävästä kivestä kaksi saareketta kuten **Korallilahti**-videon kohdassa 0:15. Sijoita korallit ulkoreunoille ja seuraa kohdasta 0:33 lähtien kalaa, joka ui saarekkeiden välistä.
 
@@ -53,11 +55,11 @@ Etsi keltavälskäri videolta **Aurinkoinen riutta**. Luo koralleja varten **Aqu
 
 Kalat jatkavat uintiaan. Voit ruokkia niitä silloin, kun haluat nähdä niiden reagoivan ruokaan. Päivittäistä ruokinta-aikataulua ei tarvita.
 
-## [Akvaariogalleria →](GALLERY.fi.md)
+## [Akvaariogalleria (EN) ↗](https://cyberaquarium.app/gallery/)
 
-| [▶ Autumn Maples (EN)](https://cyberaquarium.app/?scene=maple#scape) | [▶ Sunken City (EN)](https://cyberaquarium.app/?scene=ruins#scape) |
+| [18 · Autumn Maples (EN)](https://cyberaquarium.app/gallery/#:~:text=Autumn%20Maples) | [19 · Sunken City (EN)](https://cyberaquarium.app/gallery/#:~:text=Sunken%20City) |
 | :--- | :--- |
-| [![Autumn Maples · Koikarppeja](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/?scene=maple#scape) | [![Sunken City · Trooppisia riuttakaloja](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/?scene=ruins#scape) |
+| [![Autumn Maples · Koikarppeja](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/gallery/#:~:text=Autumn%20Maples) | [![Sunken City · Trooppisia riuttakaloja](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/gallery/#:~:text=Sunken%20City) |
 | Koikarppeja | Trooppisia riuttakaloja |
 
 [Akvaariogalleria · 12](GALLERY.fi.md)　·　[Koko galleria (EN)](https://cyberaquarium.app/gallery/)

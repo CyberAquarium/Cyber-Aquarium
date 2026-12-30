@@ -10,7 +10,7 @@ Lascia cadere un pizzico di mangime in un angolo del desktop. Il pesce più vici
 
 [![Spargi un po’ di mangime nel ruscello del bosco e osserva i tetra cardinali fare dietrofront per raggiungerlo.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ Guarda il video di 60 secondi · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Galleria di acquari](GALLERY.it.md) · [Sfondi animati in HD](WALLPAPERS.it.md)
+**[▶ Guarda il video di 60 secondi · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Galleria di acquari ↗](https://cyberaquarium.app/it/gallery/) · [Sfondi animati in HD](WALLPAPERS.it.md)
 
 ## Come dare da mangiare ai pesci dello sfondo animato
 
@@ -20,9 +20,11 @@ Lascia cadere un pizzico di mangime in un angolo del desktop. Il pesce più vici
 
 ## Piante e legni in un acquario d’acqua dolce
 
-| [▶ Acque nere · 0:24](https://cyberaquarium.app/it/?scene=blackwater#hero) | [▶ Ruscello in cortile · 0:46](https://cyberaquarium.app/it/?scene=plantedtank#scape) |
+Fai clic su un’immagine e scegli lo stesso numero nella galleria ufficiale per riprodurre il video.
+
+| [12 · Acque nere · 0:24](https://cyberaquarium.app/it/gallery/#:~:text=Acque%20nere) | [22 · Ruscello in cortile · 0:46](https://cyberaquarium.app/it/gallery/#:~:text=Ruscello%20in%20cortile) |
 | :--- | :--- |
-| [![Scalari sulla sabbia chiara in acqua ambrata](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/it/?scene=blackwater#hero) | [![Un banco di pesci passa sotto un ramo](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/it/?scene=plantedtank#scape) |
+| [![Scalari sulla sabbia chiara in acqua ambrata](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/it/gallery/#:~:text=Acque%20nere) | [![Un banco di pesci passa sotto un ramo](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/it/gallery/#:~:text=Ruscello%20in%20cortile) |
 
 In **Acque nere** segui la striscia di sabbia chiara sotto gli scalari. Ferma **Ruscello in cortile** a 0:15 e scegli una curva del legno. A 0:21, quando sistemi le piante, lasciala scoperta per vedere i pesci sbucare da sotto il ramo.
 
@@ -35,17 +37,17 @@ In **Scape Studio** disponi due gruppi di rocce di altezze diverse. Sposta il pi
 
 ## Dalla foresta di alghe al mare aperto
 
-| [▶ Foresta di alghe · 0:24 (EN)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [▶ Blu profondo · 0:28](https://cyberaquarium.app/it/?scene=bluewindow#scape) |
+| [02 · Foresta di alghe · 0:24](https://cyberaquarium.app/it/gallery/#:~:text=Foresta%20di%20alghe) | [20 · Blu profondo · 0:28](https://cyberaquarium.app/it/gallery/#:~:text=Blu%20profondo) |
 | :--- | :--- |
-| [![Idoli moreschi tra le alghe illuminate dal sole](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [![Carangidi argentati in virata sotto la superficie](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/it/?scene=bluewindow#scape) |
+| [![Idoli moreschi tra le alghe illuminate dal sole](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/it/gallery/#:~:text=Foresta%20di%20alghe) | [![Carangidi argentati in virata sotto la superficie](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/it/gallery/#:~:text=Blu%20profondo) |
 
 In un progetto **Habitat** scegli la scena e regola la luce, la corrente e lo spazio per il nuoto. La luce filtra tra le alghe. In **Blu profondo** il centro rimane in ombra. Da 0:18 segui il lampo d’argento che attraversa il banco di 128 carangidi in virata.
 
 ## Un acquario di barriera con un varco per i pesci chirurgo
 
-| [▶ Reef al sole · 0:24](https://cyberaquarium.app/it/?scene=reef#hero) | [▶ Baia dei coralli · 0:41](https://cyberaquarium.app/it/?scene=coraltank#scape) |
+| [09 · Reef al sole · 0:24](https://cyberaquarium.app/it/gallery/#:~:text=Reef%20al%20sole) | [21 · Baia dei coralli · 0:41](https://cyberaquarium.app/it/gallery/#:~:text=Baia%20dei%20coralli) |
 | :--- | :--- |
-| [![Un pesce chirurgo giallo sopra la barriera](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/it/?scene=reef#hero) | [![Un corridoio di sabbia tra due isole di rocce vive](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/it/?scene=coraltank#scape) |
+| [![Un pesce chirurgo giallo sopra la barriera](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/it/gallery/#:~:text=Reef%20al%20sole) | [![Un corridoio di sabbia tra due isole di rocce vive](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/it/gallery/#:~:text=Baia%20dei%20coralli) |
 
 Cerca il pesce chirurgo giallo in **Reef al sole**. Per disporre i coralli crea un progetto **Aquarium**. Forma due gruppi di rocce vive come a 0:15 in **Baia dei coralli**. Sistema i coralli sui bordi esterni e da 0:33 segui un pesce lungo il varco centrale.
 
@@ -53,11 +55,11 @@ Cerca il pesce chirurgo giallo in **Reef al sole**. Per disporre i coralli crea 
 
 Scegli **Export scape**, apri **Workshop → My scapes** e controlla l’anteprima. Premi **Apply to this tank** e aggiungi i pesci dalla tua collezione. I nomi dei comandi qui indicati sono quelli dell’interfaccia inglese.
 
-## [Galleria di acquari →](GALLERY.it.md)
+## [Galleria di acquari ↗](https://cyberaquarium.app/it/gallery/)
 
-| [▶ Aceri d’autunno](https://cyberaquarium.app/it/?scene=maple#scape) | [▶ Città sommersa](https://cyberaquarium.app/it/?scene=ruins#scape) |
+| [18 · Aceri d’autunno](https://cyberaquarium.app/it/gallery/#:~:text=Aceri%20d%E2%80%99autunno) | [19 · Città sommersa](https://cyberaquarium.app/it/gallery/#:~:text=Citt%C3%A0%20sommersa) |
 | :--- | :--- |
-| [![Aceri d’autunno · Carpe koi](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/it/?scene=maple#scape) | [![Città sommersa · Pesci tropicali di barriera](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/it/?scene=ruins#scape) |
+| [![Aceri d’autunno · Carpe koi](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/it/gallery/#:~:text=Aceri%20d%E2%80%99autunno) | [![Città sommersa · Pesci tropicali di barriera](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/it/gallery/#:~:text=Citt%C3%A0%20sommersa) |
 | Carpe koi | Pesci tropicali di barriera |
 
 [Galleria di acquari · 12](GALLERY.it.md)　·　[Sfoglia la galleria completa](https://cyberaquarium.app/it/gallery/)

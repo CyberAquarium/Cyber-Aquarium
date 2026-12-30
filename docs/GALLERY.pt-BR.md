@@ -1,43 +1,43 @@
 [← Cyber Aquarium](README.pt-BR.md) · [Papéis de parede animados em HD](WALLPAPERS.pt-BR.md) · [Todos os idiomas](../LANGUAGES.md)
 
-# Galeria de aquários
+# [Galeria de aquários ↗](https://cyberaquarium.app/pt/gallery/)
 
-Acompanhe uma carpa entre as folhas de bordo ou um cardume passando por um arco de pedra. Clique na imagem para ver a cena em 3D no site oficial. Alguns movimentos de câmera e trajetos dos peixes foram planejados.
+Acompanhe uma carpa entre as folhas de bordo ou um cardume passando por um arco de pedra. Clique na imagem e escolha o mesmo número na galeria oficial para assistir ao vídeo. Alguns movimentos de câmera e trajetos dos peixes foram planejados.
 
 ## Debaixo d’água
 
-| [▶ Bordos de outono](https://cyberaquarium.app/pt/?scene=maple#scape) | [▶ Cidade submersa](https://cyberaquarium.app/pt/?scene=ruins#scape) |
+| [18 · Bordos de outono](https://cyberaquarium.app/pt/gallery/#:~:text=Bordos%20de%20outono) | [19 · Cidade submersa](https://cyberaquarium.app/pt/gallery/#:~:text=Cidade%20submersa) |
 | :--- | :--- |
-| [![Bordos de outono · Carpas koi](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/pt/?scene=maple#scape) | [![Cidade submersa · Peixes tropicais de recife](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/pt/?scene=ruins#scape) |
+| [![Bordos de outono · Carpas koi](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/pt/gallery/#:~:text=Bordos%20de%20outono) | [![Cidade submersa · Peixes tropicais de recife](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/pt/gallery/#:~:text=Cidade%20submersa) |
 | Carpas koi | Peixes tropicais de recife |
 
-| [▶ Amazônia alagada (EN)](https://cyberaquarium.app/community/posts/d5006ba5-652a-5a4e-8a28-48acc22a4a82/) | [▶ Sonho de lótus (EN)](https://cyberaquarium.app/community/posts/e121b7cf-538d-519f-8570-7587051571b6/) |
+| [13 · Amazônia alagada](https://cyberaquarium.app/pt/gallery/#:~:text=Amaz%C3%B4nia%20alagada) | [06 · Sonho de lótus](https://cyberaquarium.app/pt/gallery/#:~:text=Sonho%20de%20l%C3%B3tus) |
 | :--- | :--- |
-| [![Amazônia alagada · Pirarucu](https://media.cyberaquarium.app/v20261228/small/amazon.webp)](https://cyberaquarium.app/community/posts/d5006ba5-652a-5a4e-8a28-48acc22a4a82/) | [![Sonho de lótus · Barbos-sumatra](https://media.cyberaquarium.app/v20261228/small/lotus.webp)](https://cyberaquarium.app/community/posts/e121b7cf-538d-519f-8570-7587051571b6/) |
+| [![Amazônia alagada · Pirarucu](https://media.cyberaquarium.app/v20261228/small/amazon.webp)](https://cyberaquarium.app/pt/gallery/#:~:text=Amaz%C3%B4nia%20alagada) | [![Sonho de lótus · Barbos-sumatra](https://media.cyberaquarium.app/v20261228/small/lotus.webp)](https://cyberaquarium.app/pt/gallery/#:~:text=Sonho%20de%20l%C3%B3tus) |
 | Pirarucu | Barbos-sumatra |
 
 ## Aquários à luz do dia
 
-| [▶ Fogo na neve](https://cyberaquarium.app/pt/?scene=betta#hero) | [▶ Ranchu no jardim](https://cyberaquarium.app/pt/?scene=ranchu#hero) |
+| [08 · Fogo na neve](https://cyberaquarium.app/pt/gallery/#:~:text=Fogo%20na%20neve) | [14 · Ranchu no jardim](https://cyberaquarium.app/pt/gallery/#:~:text=Ranchu%20no%20jardim) |
 | :--- | :--- |
-| [![Fogo na neve · Betta vermelho e dourado](https://media.cyberaquarium.app/v20261228/small/betta-gallery.webp)](https://cyberaquarium.app/pt/?scene=betta#hero) | [![Ranchu no jardim · Kinguios ranchu](https://media.cyberaquarium.app/v20261228/small/ranchu-gallery.webp)](https://cyberaquarium.app/pt/?scene=ranchu#hero) |
+| [![Fogo na neve · Betta vermelho e dourado](https://media.cyberaquarium.app/v20261228/small/betta-gallery.webp)](https://cyberaquarium.app/pt/gallery/#:~:text=Fogo%20na%20neve) | [![Ranchu no jardim · Kinguios ranchu](https://media.cyberaquarium.app/v20261228/small/ranchu-gallery.webp)](https://cyberaquarium.app/pt/gallery/#:~:text=Ranchu%20no%20jardim) |
 | Betta vermelho e dourado | Kinguios ranchu |
 
-| [▶ Carpas do jardim (EN)](https://cyberaquarium.app/community/posts/754e496b-1a43-518a-aee1-341e8abbed2f/) | [▶ Corredeiras dos pinheiros](https://cyberaquarium.app/pt/?scene=build#scape) |
+| [01 · Carpas do jardim](https://cyberaquarium.app/pt/gallery/#:~:text=Carpas%20do%20jardim) | [17 · Corredeiras dos pinheiros](https://cyberaquarium.app/pt/gallery/#:~:text=Corredeiras%20dos%20pinheiros) |
 | :--- | :--- |
-| [![Carpas do jardim · Cinco carpas koi, incluindo Tancho e Showa](https://media.cyberaquarium.app/v20261228/small/lotusgate2.webp)](https://cyberaquarium.app/community/posts/754e496b-1a43-518a-aee1-341e8abbed2f/) | [![Corredeiras dos pinheiros · Cardume de barbos-denison](https://media.cyberaquarium.app/v20261228/small/woodland-gallery.webp)](https://cyberaquarium.app/pt/?scene=build#scape) |
+| [![Carpas do jardim · Cinco carpas koi, incluindo Tancho e Showa](https://media.cyberaquarium.app/v20261228/small/lotusgate2.webp)](https://cyberaquarium.app/pt/gallery/#:~:text=Carpas%20do%20jardim) | [![Corredeiras dos pinheiros · Cardume de barbos-denison](https://media.cyberaquarium.app/v20261228/small/woodland-gallery.webp)](https://cyberaquarium.app/pt/gallery/#:~:text=Corredeiras%20dos%20pinheiros) |
 | Cinco carpas koi, incluindo Tancho e Showa | Cardume de barbos-denison |
 
 ## Do pôr do sol às luzes da cidade
 
-| [▶ Discos ao entardecer (EN)](https://cyberaquarium.app/community/posts/028da45a-7e1f-5b26-b769-692b0873facc/) | [▶ Aruanã dourado](https://cyberaquarium.app/pt/?scene=hero#hero) |
+| [03 · Discos ao entardecer](https://cyberaquarium.app/pt/gallery/#:~:text=Discos%20ao%20entardecer) | [07 · Aruanã dourado](https://cyberaquarium.app/pt/gallery/#:~:text=Aruan%C3%A3%20dourado) |
 | :--- | :--- |
-| [![Discos ao entardecer · Acarás-disco em cinco padrões de cor](https://media.cyberaquarium.app/v20261228/small/laguna2.webp)](https://cyberaquarium.app/community/posts/028da45a-7e1f-5b26-b769-692b0873facc/) | [![Aruanã dourado · Aruanã dourado](https://media.cyberaquarium.app/v20261228/small/blackgold-gallery.webp)](https://cyberaquarium.app/pt/?scene=hero#hero) |
+| [![Discos ao entardecer · Acarás-disco em cinco padrões de cor](https://media.cyberaquarium.app/v20261228/small/laguna2.webp)](https://cyberaquarium.app/pt/gallery/#:~:text=Discos%20ao%20entardecer) | [![Aruanã dourado · Aruanã dourado](https://media.cyberaquarium.app/v20261228/small/blackgold-gallery.webp)](https://cyberaquarium.app/pt/gallery/#:~:text=Aruan%C3%A3%20dourado) |
 | Acarás-disco em cinco padrões de cor | Aruanã dourado |
 
-| [▶ Tetras sob as estrelas (EN)](https://cyberaquarium.app/community/posts/a967d07c-ee97-5098-8dc1-7054fc73261a/) | [▶ Recife de Xangai (EN)](https://cyberaquarium.app/community/posts/59cbcfac-cfb9-5c95-b35a-7f262603727d/) |
+| [16 · Tetras sob as estrelas](https://cyberaquarium.app/pt/gallery/#:~:text=Tetras%20sob%20as%20estrelas) | [05 · Recife de Xangai](https://cyberaquarium.app/pt/gallery/#:~:text=Recife%20de%20Xangai) |
 | :--- | :--- |
-| [![Tetras sob as estrelas · Um cardume de 20 tetras-cardinais](https://media.cyberaquarium.app/v20261228/small/stargaze2.webp)](https://cyberaquarium.app/community/posts/a967d07c-ee97-5098-8dc1-7054fc73261a/) | [![Recife de Xangai · Seis peixes de recife, incluindo palhaços e cirurgiões](https://media.cyberaquarium.app/v20261228/small/bund2.webp)](https://cyberaquarium.app/community/posts/59cbcfac-cfb9-5c95-b35a-7f262603727d/) |
+| [![Tetras sob as estrelas · Um cardume de 20 tetras-cardinais](https://media.cyberaquarium.app/v20261228/small/stargaze2.webp)](https://cyberaquarium.app/pt/gallery/#:~:text=Tetras%20sob%20as%20estrelas) | [![Recife de Xangai · Seis peixes de recife, incluindo palhaços e cirurgiões](https://media.cyberaquarium.app/v20261228/small/bund2.webp)](https://cyberaquarium.app/pt/gallery/#:~:text=Recife%20de%20Xangai) |
 | Um cardume de 20 tetras-cardinais | Seis peixes de recife, incluindo palhaços e cirurgiões |
 
 ---

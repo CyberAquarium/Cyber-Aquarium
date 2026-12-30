@@ -10,7 +10,7 @@ Cyber Aquarium turns your Windows desktop into a real-time 3D aquarium. Drop a f
 
 [![A school of cardinal tetras turns toward food beneath a moss-covered branch in a forest stream.](assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ Watch the 60-second film · YouTube](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Aquarium gallery](GALLERY.md) · [HD live wallpapers](WALLPAPERS.md)
+**[▶ Watch the 60-second film · YouTube](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Aquarium gallery ↗](https://cyberaquarium.app/gallery/) · [HD live wallpapers](WALLPAPERS.md)
 
 ## How to feed the fish on your desktop
 
@@ -20,9 +20,11 @@ Cyber Aquarium turns your Windows desktop into a real-time 3D aquarium. Drop a f
 
 ## Freshwater aquascaping around driftwood
 
-| [▶ Blackwater · 0:24](https://cyberaquarium.app/?scene=blackwater#hero) | [▶ Courtyard Creek · 0:46](https://cyberaquarium.app/?scene=plantedtank#scape) |
+Select a picture to open the official gallery, then choose the same number to play the video.
+
+| [12 · Blackwater · 0:24](https://cyberaquarium.app/gallery/#:~:text=Blackwater) | [22 · Courtyard Creek · 0:46](https://cyberaquarium.app/gallery/#:~:text=Courtyard%20Creek) |
 | :--- | :--- |
-| [![Angelfish above pale sand in amber water](assets/blackwater-angelfish.webp)](https://cyberaquarium.app/?scene=blackwater#hero) | [![A school passing the tip of a planted branch](assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+| [![Angelfish above pale sand in amber water](assets/blackwater-angelfish.webp)](https://cyberaquarium.app/gallery/#:~:text=Blackwater) | [![A school passing the tip of a planted branch](assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/gallery/#:~:text=Courtyard%20Creek) |
 
 Follow the pale sand under the angelfish in **Blackwater**. For a planted version, pause **Courtyard Creek** at 0:15 and pick out the bend in the driftwood. When the plants go in at 0:21, keep that bend visible so you can see the fish slip under it.
 
@@ -35,17 +37,17 @@ In **Workshop → Scape Studio**, put the largest rock a third of the way across
 
 ## Underwater worlds, from kelp to open water
 
-| [▶ Golden Kelp · 0:24](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [▶ Deep Blue · 0:28](https://cyberaquarium.app/?scene=bluewindow#scape) |
+| [02 · Golden Kelp · 0:24](https://cyberaquarium.app/gallery/#:~:text=Golden%20Kelp) | [20 · Deep Blue · 0:28](https://cyberaquarium.app/gallery/#:~:text=Deep%20Blue) |
 | :--- | :--- |
-| [![Moorish idols under sunbeams in a kelp forest](assets/golden-kelp-forest.webp)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [![Silver jacks turning beneath a bright blue surface](assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+| [![Moorish idols under sunbeams in a kelp forest](assets/golden-kelp-forest.webp)](https://cyberaquarium.app/gallery/#:~:text=Golden%20Kelp) | [![Silver jacks turning beneath a bright blue surface](assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/gallery/#:~:text=Deep%20Blue) |
 
 In a **Habitat** project, choose a scene and adjust the light, current and swimming space. Look for the light between the kelp fronds. In **Deep Blue**, the middle stays dark. At 0:18, watch the flash of silver travel through a school of 128 jacks.
 
 ## A reef tank with a channel for tangs
 
-| [▶ Sunlit Reef · 0:24](https://cyberaquarium.app/?scene=reef#hero) | [▶ Coral Bay · 0:41](https://cyberaquarium.app/?scene=coraltank#scape) |
+| [09 · Sunlit Reef · 0:24](https://cyberaquarium.app/gallery/#:~:text=Sunlit%20Reef) | [21 · Coral Bay · 0:41](https://cyberaquarium.app/gallery/#:~:text=Coral%20Bay) |
 | :--- | :--- |
-| [![A yellow tang above a coral shelf](assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/?scene=reef#hero) | [![Two live-rock islands separated by pale sand](assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/?scene=coraltank#scape) |
+| [![A yellow tang above a coral shelf](assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/gallery/#:~:text=Sunlit%20Reef) | [![Two live-rock islands separated by pale sand](assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/gallery/#:~:text=Coral%20Bay) |
 
 Follow the yellow tang as it clears the reef. To build your own, start an **Aquarium** project. In **Coral Bay**, two groups of live rock go in at 0:15. Add coral along the outer edges and leave the sand between them clear. At 0:33, follow a fish all the way across.
 
@@ -64,11 +66,11 @@ Choose **Export scape**, then open **Workshop → My scapes**, preview your layo
 
 Start with **Floating pellets** near the surface. Switch to **Slow-sinking granules** for a longer chase through midwater. **Algae wafers** settle quickly on the sand. For a large school, try **Micro pellets** to scatter several small pieces at once.
 
-## [Aquarium gallery →](GALLERY.md)
+## [Aquarium gallery ↗](https://cyberaquarium.app/gallery/)
 
-| [▶ Autumn Maples](https://cyberaquarium.app/?scene=maple#scape) | [▶ Sunken City](https://cyberaquarium.app/?scene=ruins#scape) |
+| [18 · Autumn Maples](https://cyberaquarium.app/gallery/#:~:text=Autumn%20Maples) | [19 · Sunken City](https://cyberaquarium.app/gallery/#:~:text=Sunken%20City) |
 | :--- | :--- |
-| [![Autumn Maples · Koi](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/?scene=maple#scape) | [![Sunken City · Tropical reef fish](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/?scene=ruins#scape) |
+| [![Autumn Maples · Koi](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/gallery/#:~:text=Autumn%20Maples) | [![Sunken City · Tropical reef fish](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/gallery/#:~:text=Sunken%20City) |
 | Koi | Tropical reef fish |
 
 [Aquarium gallery · 12](GALLERY.md)　·　[Explore the full gallery](https://cyberaquarium.app/gallery/)

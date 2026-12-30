@@ -10,7 +10,7 @@
 
 [![जंगल की धारा में थोड़ा सा दाना डालें और कार्डिनल टेट्रा मछलियों को मुड़कर उसकी ओर तैरते देखें।](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ एक मिनट का वीडियो देखें · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [एक्वेरियम गैलरी](GALLERY.hi.md) · [एचडी लाइव वॉलपेपर](WALLPAPERS.hi.md)
+**[▶ एक मिनट का वीडियो देखें · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [एक्वेरियम गैलरी (EN) ↗](https://cyberaquarium.app/gallery/) · [एचडी लाइव वॉलपेपर](WALLPAPERS.hi.md)
 
 ## Windows के लाइव वॉलपेपर पर मछलियों को दाना कैसे दें?
 
@@ -20,9 +20,11 @@
 
 ## मीठे पानी के एक्वेरियम में लकड़ी के आसपास पौधे कैसे लगाएँ
 
-| [▶ काला पानी · 0:24 (EN)](https://cyberaquarium.app/?scene=blackwater#hero) | [▶ बगीचे की धारा · 0:46 (EN)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+तस्वीर पर क्लिक करें, फिर वीडियो देखने के लिए आधिकारिक गैलरी में उसी नंबर वाला दृश्य चुनें।
+
+| [12 · काला पानी · 0:24 (EN)](https://cyberaquarium.app/gallery/#:~:text=Blackwater) | [22 · बगीचे की धारा · 0:46 (EN)](https://cyberaquarium.app/gallery/#:~:text=Courtyard%20Creek) |
 | :--- | :--- |
-| [![अंबर रंग के पानी में हल्की रेत के ऊपर एंजेलफ़िश](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/?scene=blackwater#hero) | [![एक डाल के नीचे से गुज़रती मछलियाँ](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+| [![अंबर रंग के पानी में हल्की रेत के ऊपर एंजेलफ़िश](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/gallery/#:~:text=Blackwater) | [![एक डाल के नीचे से गुज़रती मछलियाँ](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/gallery/#:~:text=Courtyard%20Creek) |
 
 ‘काला पानी’ में एंजेलफ़िश के नीचे हल्के रंग की रेत पर नज़र डालें। ‘बगीचे की धारा’ को 0:15 पर रोकें और लकड़ी का कोई सुन्दर मोड़ चुनें। 0:21 पर पौधे लगाते समय उस मोड़ को खुला रखें ताकि डाल के नीचे से निकलती मछलियाँ दिखाई दें।
 
@@ -35,17 +37,17 @@
 
 ## केल्प के जंगल से खुले समुद्र तक
 
-| [▶ सुनहरा केल्प वन · 0:24 (EN)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [▶ गहरा नीला सागर · 0:28 (EN)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+| [02 · सुनहरा केल्प वन · 0:24 (EN)](https://cyberaquarium.app/gallery/#:~:text=Golden%20Kelp) | [20 · गहरा नीला सागर · 0:28 (EN)](https://cyberaquarium.app/gallery/#:~:text=Deep%20Blue) |
 | :--- | :--- |
-| [![केल्प के पत्तों के बीच धूप में तैरती धारीदार मछलियाँ](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [![सतह के नीचे मुड़ता चाँदी सी चमकती मछलियों का झुंड](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+| [![केल्प के पत्तों के बीच धूप में तैरती धारीदार मछलियाँ](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/gallery/#:~:text=Golden%20Kelp) | [![सतह के नीचे मुड़ता चाँदी सी चमकती मछलियों का झुंड](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/gallery/#:~:text=Deep%20Blue) |
 
 **Habitat** प्रोजेक्ट में दृश्य चुनें और रोशनी, पानी का बहाव और तैरने की जगह तय करें। केल्प के पत्तों से धूप छनकर आती है। ‘गहरा नीला सागर’ में बीच का हिस्सा गहरा रहता है। 0:18 से देखें कि जब 128 मछलियाँ एक साथ मुड़ती हैं तो चमक पूरे झुंड में कैसे फैलती है।
 
 ## समुद्री एक्वेरियम में मूंगों के बीच मछलियों के लिए रास्ता
 
-| [▶ धूप में नहाई रीफ़ · 0:24 (EN)](https://cyberaquarium.app/?scene=reef#hero) | [▶ मूंगे की खाड़ी · 0:41 (EN)](https://cyberaquarium.app/?scene=coraltank#scape) |
+| [09 · धूप में नहाई रीफ़ · 0:24 (EN)](https://cyberaquarium.app/gallery/#:~:text=Sunlit%20Reef) | [21 · मूंगे की खाड़ी · 0:41 (EN)](https://cyberaquarium.app/gallery/#:~:text=Coral%20Bay) |
 | :--- | :--- |
-| [![मूंगे के ऊपर तैरती पीली टैंग](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/?scene=reef#hero) | [![लाइव रॉक के दो टापुओं के बीच रेत का रास्ता](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/?scene=coraltank#scape) |
+| [![मूंगे के ऊपर तैरती पीली टैंग](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/gallery/#:~:text=Sunlit%20Reef) | [![लाइव रॉक के दो टापुओं के बीच रेत का रास्ता](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/gallery/#:~:text=Coral%20Bay) |
 
 ‘धूप में नहाई रीफ़’ में पीली टैंग को ढूँढें। अपने मूंगे सजाने के लिए **Aquarium** प्रोजेक्ट बनाएँ। ‘मूंगे की खाड़ी’ में 0:15 पर दिखाए गए तरीके से लाइव रॉक के दो टापू बनाएँ। मूंगे बाहरी किनारों पर रखें और 0:33 से बीच के रास्ते से निकलती किसी एक मछली को देखें।
 
@@ -53,11 +55,11 @@
 
 मछलियाँ तैरती रहेंगी। आप जब चाहें उन्हें दाना देकर उनकी प्रतिक्रिया देख सकते हैं। हर दिन एक तय समय पर दाना देना ज़रूरी नहीं है।
 
-## [एक्वेरियम गैलरी →](GALLERY.hi.md)
+## [एक्वेरियम गैलरी (EN) ↗](https://cyberaquarium.app/gallery/)
 
-| [▶ Autumn Maples (EN)](https://cyberaquarium.app/?scene=maple#scape) | [▶ Sunken City (EN)](https://cyberaquarium.app/?scene=ruins#scape) |
+| [18 · Autumn Maples (EN)](https://cyberaquarium.app/gallery/#:~:text=Autumn%20Maples) | [19 · Sunken City (EN)](https://cyberaquarium.app/gallery/#:~:text=Sunken%20City) |
 | :--- | :--- |
-| [![Autumn Maples · कोई कार्प](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/?scene=maple#scape) | [![Sunken City · उष्णकटिबंधीय रीफ़ की मछलियाँ](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/?scene=ruins#scape) |
+| [![Autumn Maples · कोई कार्प](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/gallery/#:~:text=Autumn%20Maples) | [![Sunken City · उष्णकटिबंधीय रीफ़ की मछलियाँ](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/gallery/#:~:text=Sunken%20City) |
 | कोई कार्प | उष्णकटिबंधीय रीफ़ की मछलियाँ |
 
 [एक्वेरियम गैलरी · 12](GALLERY.hi.md)　·　[पूरी गैलरी देखें (EN)](https://cyberaquarium.app/gallery/)

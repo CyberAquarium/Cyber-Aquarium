@@ -10,7 +10,7 @@ Rắc một ít thức ăn ở góc trái màn hình. Con cá ở gần nhất s
 
 [![Thả một ít thức ăn xuống con suối trong rừng và ngắm đàn cá neon vua đổi hướng bơi tới.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ Xem video 60 giây · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Thư viện bể cá](GALLERY.vi.md) · [Hình nền động HD](WALLPAPERS.vi.md)
+**[▶ Xem video 60 giây · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Thư viện bể cá (EN) ↗](https://cyberaquarium.app/gallery/) · [Hình nền động HD](WALLPAPERS.vi.md)
 
 ## Cách cho cá ăn trên hình nền động Windows
 
@@ -20,9 +20,11 @@ Rắc một ít thức ăn ở góc trái màn hình. Con cá ở gần nhất s
 
 ## Trồng cây quanh lũa trong bể nước ngọt
 
-| [▶ Dòng nước đen · 0:24 (EN)](https://cyberaquarium.app/?scene=blackwater#hero) | [▶ Suối trong vườn · 0:46 (EN)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+Nhấn vào ảnh rồi chọn tác phẩm có cùng số trong thư viện trên trang chính thức để xem video.
+
+| [12 · Dòng nước đen · 0:24 (EN)](https://cyberaquarium.app/gallery/#:~:text=Blackwater) | [22 · Suối trong vườn · 0:46 (EN)](https://cyberaquarium.app/gallery/#:~:text=Courtyard%20Creek) |
 | :--- | :--- |
-| [![Cá thần tiên trên nền cát sáng trong làn nước màu hổ phách](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/?scene=blackwater#hero) | [![Đàn cá bơi dưới nhánh lũa](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+| [![Cá thần tiên trên nền cát sáng trong làn nước màu hổ phách](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/gallery/#:~:text=Blackwater) | [![Đàn cá bơi dưới nhánh lũa](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/gallery/#:~:text=Courtyard%20Creek) |
 
 Trong **Dòng nước đen**, hãy nhìn theo dải cát sáng bên dưới cá thần tiên. Tạm dừng **Suối trong vườn** ở 0:15 và chọn một đoạn cong đẹp trên nhánh lũa. Khi trồng cây ở 0:21, chừa đoạn ấy ra để thấy cá bơi từ dưới nhánh lũa lên.
 
@@ -35,17 +37,17 @@ Trong **Scape Studio**, đặt viên đá lớn nhất cách mép trái khoảng
 
 ## Từ rừng tảo bẹ ra biển khơi
 
-| [▶ Rừng tảo bẹ vàng · 0:24 (EN)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [▶ Biển xanh thẳm · 0:28 (EN)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+| [02 · Rừng tảo bẹ vàng · 0:24 (EN)](https://cyberaquarium.app/gallery/#:~:text=Golden%20Kelp) | [20 · Biển xanh thẳm · 0:28 (EN)](https://cyberaquarium.app/gallery/#:~:text=Deep%20Blue) |
 | :--- | :--- |
-| [![Nắng xuyên qua rừng tảo bẹ và những chú cá sọc](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [![Đàn cá ánh bạc đổi hướng dưới mặt nước](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+| [![Nắng xuyên qua rừng tảo bẹ và những chú cá sọc](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/gallery/#:~:text=Golden%20Kelp) | [![Đàn cá ánh bạc đổi hướng dưới mặt nước](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/gallery/#:~:text=Deep%20Blue) |
 
 Trong dự án **Habitat**, chọn khung cảnh rồi chỉnh ánh sáng, dòng chảy và phạm vi bơi. Nắng lọt qua từng lá tảo bẹ. Ở **Biển xanh thẳm**, vùng giữa tối hơn. Từ 0:18, hãy nhìn theo ánh bạc lan khắp đàn 128 con cá khi chúng đổi hướng.
 
 ## Chừa lối cho cá bơi giữa hai rạn san hô
 
-| [▶ Rạn san hô ngập nắng · 0:24 (EN)](https://cyberaquarium.app/?scene=reef#hero) | [▶ Vịnh san hô · 0:41 (EN)](https://cyberaquarium.app/?scene=coraltank#scape) |
+| [09 · Rạn san hô ngập nắng · 0:24 (EN)](https://cyberaquarium.app/gallery/#:~:text=Sunlit%20Reef) | [21 · Vịnh san hô · 0:41 (EN)](https://cyberaquarium.app/gallery/#:~:text=Coral%20Bay) |
 | :--- | :--- |
-| [![Cá đuôi gai vàng bơi trên rạn san hô](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/?scene=reef#hero) | [![Lối cát giữa hai cụm đá sống](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/?scene=coraltank#scape) |
+| [![Cá đuôi gai vàng bơi trên rạn san hô](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/gallery/#:~:text=Sunlit%20Reef) | [![Lối cát giữa hai cụm đá sống](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/gallery/#:~:text=Coral%20Bay) |
 
 Tìm cá đuôi gai vàng trong **Rạn san hô ngập nắng**. Để tự xếp san hô, hãy tạo dự án **Aquarium**. Chia đá sống thành hai cụm như ở 0:15 trong **Vịnh san hô**. Đặt san hô ở rìa ngoài rồi theo dõi một chú cá bơi qua lối giữa từ 0:33.
 
@@ -53,11 +55,11 @@ Tìm cá đuôi gai vàng trong **Rạn san hô ngập nắng**. Để tự xế
 
 Chọn **Export scape**, mở **Workshop → My scapes** và xem trước bố cục. Nhấn **Apply to this tank** rồi thêm cá từ bộ sưu tập của bạn.
 
-## [Thư viện bể cá →](GALLERY.vi.md)
+## [Thư viện bể cá (EN) ↗](https://cyberaquarium.app/gallery/)
 
-| [▶ Autumn Maples (EN)](https://cyberaquarium.app/?scene=maple#scape) | [▶ Sunken City (EN)](https://cyberaquarium.app/?scene=ruins#scape) |
+| [18 · Autumn Maples (EN)](https://cyberaquarium.app/gallery/#:~:text=Autumn%20Maples) | [19 · Sunken City (EN)](https://cyberaquarium.app/gallery/#:~:text=Sunken%20City) |
 | :--- | :--- |
-| [![Autumn Maples · Cá koi](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/?scene=maple#scape) | [![Sunken City · Cá rạn san hô nhiệt đới](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/?scene=ruins#scape) |
+| [![Autumn Maples · Cá koi](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/gallery/#:~:text=Autumn%20Maples) | [![Sunken City · Cá rạn san hô nhiệt đới](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/gallery/#:~:text=Sunken%20City) |
 | Cá koi | Cá rạn san hô nhiệt đới |
 
 [Thư viện bể cá · 12](GALLERY.vi.md)　·　[Xem toàn bộ thư viện (EN)](https://cyberaquarium.app/gallery/)

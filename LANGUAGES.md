@@ -2,7 +2,7 @@
 
 [English guide](README.md) · Windows 10 / 11 · x64
 
-Choose a guide, explore 12 aquarium scenes or pick a desktop wallpaper. The gallery and wallpaper collections link directly to the official previews. The last column shows the language used on the website.
+Choose a guide, explore 12 aquarium scenes or pick a desktop wallpaper. Each scene opens the official gallery. Select the matching number to watch it. Wallpaper cards open individual download pages. The last column shows the language used on the website.
 
 Guide languages and app menus differ. The app has menus in English, 简体中文, 日本語, 한국어, Deutsch, Français, Español and Português. Other guides use the English button names.
 

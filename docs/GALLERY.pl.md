@@ -1,43 +1,43 @@
 [← Cyber Aquarium](README.pl.md) · [Animowane tapety HD](WALLPAPERS.pl.md) · [Wszystkie języki](../LANGUAGES.md)
 
-# Galeria akwariów
+# [Galeria akwariów ↗](https://cyberaquarium.app/pl/gallery/)
 
-Śledź karpia koi pod klonami lub ławicę przepływającą pod kamiennym łukiem. Wybierz zdjęcie, aby obejrzeć scenę 3D na stronie. Niektóre ruchy kamery i trasy ryb zostały wcześniej zaplanowane.
+Śledź karpia koi pod klonami lub ławicę przepływającą pod kamiennym łukiem. Kliknij zdjęcie, a następnie wybierz ten sam numer w oficjalnej galerii, aby odtworzyć film. Niektóre ruchy kamery i trasy ryb zostały wcześniej zaplanowane.
 
 ## Pod powierzchnią wody
 
-| [▶ Jesienne klony](https://cyberaquarium.app/pl/?scene=maple#scape) | [▶ Zatopione miasto](https://cyberaquarium.app/pl/?scene=ruins#scape) |
+| [18 · Jesienne klony](https://cyberaquarium.app/pl/gallery/#:~:text=Jesienne%20klony) | [19 · Zatopione miasto](https://cyberaquarium.app/pl/gallery/#:~:text=Zatopione%20miasto) |
 | :--- | :--- |
-| [![Jesienne klony · Karpie koi](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/pl/?scene=maple#scape) | [![Zatopione miasto · Tropikalne ryby rafowe](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/pl/?scene=ruins#scape) |
+| [![Jesienne klony · Karpie koi](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/pl/gallery/#:~:text=Jesienne%20klony) | [![Zatopione miasto · Tropikalne ryby rafowe](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/pl/gallery/#:~:text=Zatopione%20miasto) |
 | Karpie koi | Tropikalne ryby rafowe |
 
-| [▶ Zalana Amazonia (EN)](https://cyberaquarium.app/community/posts/d5006ba5-652a-5a4e-8a28-48acc22a4a82/) | [▶ Sen o lotosie (EN)](https://cyberaquarium.app/community/posts/e121b7cf-538d-519f-8570-7587051571b6/) |
+| [13 · Zalana Amazonia](https://cyberaquarium.app/pl/gallery/#:~:text=Zalana%20Amazonia) | [06 · Sen o lotosie](https://cyberaquarium.app/pl/gallery/#:~:text=Sen%20o%20lotosie) |
 | :--- | :--- |
-| [![Zalana Amazonia · Arapaima](https://media.cyberaquarium.app/v20261228/small/amazon.webp)](https://cyberaquarium.app/community/posts/d5006ba5-652a-5a4e-8a28-48acc22a4a82/) | [![Sen o lotosie · Brzanki sumatrzańskie](https://media.cyberaquarium.app/v20261228/small/lotus.webp)](https://cyberaquarium.app/community/posts/e121b7cf-538d-519f-8570-7587051571b6/) |
+| [![Zalana Amazonia · Arapaima](https://media.cyberaquarium.app/v20261228/small/amazon.webp)](https://cyberaquarium.app/pl/gallery/#:~:text=Zalana%20Amazonia) | [![Sen o lotosie · Brzanki sumatrzańskie](https://media.cyberaquarium.app/v20261228/small/lotus.webp)](https://cyberaquarium.app/pl/gallery/#:~:text=Sen%20o%20lotosie) |
 | Arapaima | Brzanki sumatrzańskie |
 
 ## Akwaria w świetle dnia
 
-| [▶ Ogień na śniegu](https://cyberaquarium.app/pl/?scene=betta#hero) | [▶ Ranchu w ogrodzie](https://cyberaquarium.app/pl/?scene=ranchu#hero) |
+| [08 · Ogień na śniegu](https://cyberaquarium.app/pl/gallery/#:~:text=Ogie%C5%84%20na%20%C5%9Bniegu) | [14 · Ranchu w ogrodzie](https://cyberaquarium.app/pl/gallery/#:~:text=Ranchu%20w%20ogrodzie) |
 | :--- | :--- |
-| [![Ogień na śniegu · Czerwono-złoty bojownik](https://media.cyberaquarium.app/v20261228/small/betta-gallery.webp)](https://cyberaquarium.app/pl/?scene=betta#hero) | [![Ranchu w ogrodzie · Złote rybki ranchu](https://media.cyberaquarium.app/v20261228/small/ranchu-gallery.webp)](https://cyberaquarium.app/pl/?scene=ranchu#hero) |
+| [![Ogień na śniegu · Czerwono-złoty bojownik](https://media.cyberaquarium.app/v20261228/small/betta-gallery.webp)](https://cyberaquarium.app/pl/gallery/#:~:text=Ogie%C5%84%20na%20%C5%9Bniegu) | [![Ranchu w ogrodzie · Złote rybki ranchu](https://media.cyberaquarium.app/v20261228/small/ranchu-gallery.webp)](https://cyberaquarium.app/pl/gallery/#:~:text=Ranchu%20w%20ogrodzie) |
 | Czerwono-złoty bojownik | Złote rybki ranchu |
 
-| [▶ Koi na dziedzińcu (EN)](https://cyberaquarium.app/community/posts/754e496b-1a43-518a-aee1-341e8abbed2f/) | [▶ Sosnowy nurt](https://cyberaquarium.app/pl/?scene=build#scape) |
+| [01 · Koi na dziedzińcu](https://cyberaquarium.app/pl/gallery/#:~:text=Koi%20na%20dziedzi%C5%84cu) | [17 · Sosnowy nurt](https://cyberaquarium.app/pl/gallery/#:~:text=Sosnowy%20nurt) |
 | :--- | :--- |
-| [![Koi na dziedzińcu · Pięć karpi koi, w tym Tancho i Showa](https://media.cyberaquarium.app/v20261228/small/lotusgate2.webp)](https://cyberaquarium.app/community/posts/754e496b-1a43-518a-aee1-341e8abbed2f/) | [![Sosnowy nurt · Ławica brzanek Denisona](https://media.cyberaquarium.app/v20261228/small/woodland-gallery.webp)](https://cyberaquarium.app/pl/?scene=build#scape) |
+| [![Koi na dziedzińcu · Pięć karpi koi, w tym Tancho i Showa](https://media.cyberaquarium.app/v20261228/small/lotusgate2.webp)](https://cyberaquarium.app/pl/gallery/#:~:text=Koi%20na%20dziedzi%C5%84cu) | [![Sosnowy nurt · Ławica brzanek Denisona](https://media.cyberaquarium.app/v20261228/small/woodland-gallery.webp)](https://cyberaquarium.app/pl/gallery/#:~:text=Sosnowy%20nurt) |
 | Pięć karpi koi, w tym Tancho i Showa | Ławica brzanek Denisona |
 
 ## Od zachodu słońca po światła miasta
 
-| [▶ Dyskowce o zachodzie (EN)](https://cyberaquarium.app/community/posts/028da45a-7e1f-5b26-b769-692b0873facc/) | [▶ Złota arowana](https://cyberaquarium.app/pl/?scene=hero#hero) |
+| [03 · Dyskowce o zachodzie](https://cyberaquarium.app/pl/gallery/#:~:text=Dyskowce%20o%20zachodzie) | [07 · Złota arowana](https://cyberaquarium.app/pl/gallery/#:~:text=Z%C5%82ota%20arowana) |
 | :--- | :--- |
-| [![Dyskowce o zachodzie · Paletki w pięciu odmianach barwnych](https://media.cyberaquarium.app/v20261228/small/laguna2.webp)](https://cyberaquarium.app/community/posts/028da45a-7e1f-5b26-b769-692b0873facc/) | [![Złota arowana · Złota arowana](https://media.cyberaquarium.app/v20261228/small/blackgold-gallery.webp)](https://cyberaquarium.app/pl/?scene=hero#hero) |
+| [![Dyskowce o zachodzie · Paletki w pięciu odmianach barwnych](https://media.cyberaquarium.app/v20261228/small/laguna2.webp)](https://cyberaquarium.app/pl/gallery/#:~:text=Dyskowce%20o%20zachodzie) | [![Złota arowana · Złota arowana](https://media.cyberaquarium.app/v20261228/small/blackgold-gallery.webp)](https://cyberaquarium.app/pl/gallery/#:~:text=Z%C5%82ota%20arowana) |
 | Paletki w pięciu odmianach barwnych | Złota arowana |
 
-| [▶ Neony pod gwiazdami (EN)](https://cyberaquarium.app/community/posts/a967d07c-ee97-5098-8dc1-7054fc73261a/) | [▶ Rafa w Szanghaju (EN)](https://cyberaquarium.app/community/posts/59cbcfac-cfb9-5c95-b35a-7f262603727d/) |
+| [16 · Neony pod gwiazdami](https://cyberaquarium.app/pl/gallery/#:~:text=Neony%20pod%20gwiazdami) | [05 · Rafa w Szanghaju](https://cyberaquarium.app/pl/gallery/#:~:text=Rafa%20w%20Szanghaju) |
 | :--- | :--- |
-| [![Neony pod gwiazdami · Ławica 20 neonów czerwonych](https://media.cyberaquarium.app/v20261228/small/stargaze2.webp)](https://cyberaquarium.app/community/posts/a967d07c-ee97-5098-8dc1-7054fc73261a/) | [![Rafa w Szanghaju · Sześć ryb rafowych, w tym błazenki i pokolce](https://media.cyberaquarium.app/v20261228/small/bund2.webp)](https://cyberaquarium.app/community/posts/59cbcfac-cfb9-5c95-b35a-7f262603727d/) |
+| [![Neony pod gwiazdami · Ławica 20 neonów czerwonych](https://media.cyberaquarium.app/v20261228/small/stargaze2.webp)](https://cyberaquarium.app/pl/gallery/#:~:text=Neony%20pod%20gwiazdami) | [![Rafa w Szanghaju · Sześć ryb rafowych, w tym błazenki i pokolce](https://media.cyberaquarium.app/v20261228/small/bund2.webp)](https://cyberaquarium.app/pl/gallery/#:~:text=Rafa%20w%20Szanghaju) |
 | Ławica 20 neonów czerwonych | Sześć ryb rafowych, w tym błazenki i pokolce |
 
 ---

@@ -10,7 +10,7 @@
 
 [![森のせせらぎに餌を落とすと、カージナルテトラの群れが向きを変えて集まってきます。](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ 60 秒の紹介動画 · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [水槽ギャラリー](GALLERY.ja.md) · [高画質のライブ壁紙](WALLPAPERS.ja.md)
+**[▶ 60 秒の紹介動画 · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [水槽ギャラリー ↗](https://cyberaquarium.app/ja/gallery/) · [高画質のライブ壁紙](WALLPAPERS.ja.md)
 
 ## Windows の壁紙で魚にエサをあげるには
 
@@ -20,9 +20,11 @@
 
 ## 流木の曲線を生かす水草レイアウト
 
-| [▶ 南米の黒水 · 0:24](https://cyberaquarium.app/ja/?scene=blackwater#hero) | [▶ 中庭の小川 · 0:46](https://cyberaquarium.app/ja/?scene=plantedtank#scape) |
+画像を選ぶと公式ギャラリーが開きます。同じ番号の作品を選ぶと動画を再生できます。
+
+| [12 · 南米の黒水 · 0:24](https://cyberaquarium.app/ja/gallery/#:~:text=%E5%8D%97%E7%B1%B3%E3%81%AE%E9%BB%92%E6%B0%B4) | [22 · 中庭の小川 · 0:46](https://cyberaquarium.app/ja/gallery/#:~:text=%E4%B8%AD%E5%BA%AD%E3%81%AE%E5%B0%8F%E5%B7%9D) |
 | :--- | :--- |
-| [![琥珀色の水の中で白い砂の上を泳ぐエンゼルフィッシュ](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/ja/?scene=blackwater#hero) | [![流木の枝先をくぐる魚の群れ](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/ja/?scene=plantedtank#scape) |
+| [![琥珀色の水の中で白い砂の上を泳ぐエンゼルフィッシュ](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/ja/gallery/#:~:text=%E5%8D%97%E7%B1%B3%E3%81%AE%E9%BB%92%E6%B0%B4) | [![流木の枝先をくぐる魚の群れ](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/ja/gallery/#:~:text=%E4%B8%AD%E5%BA%AD%E3%81%AE%E5%B0%8F%E5%B7%9D) |
 
 「南米の黒水」でエンゼルフィッシュの下に伸びる明るい砂地に注目してみてください。水草を植えるなら「中庭の小川」を 0:15 で止めて、流木の好きな曲がりをひとつ選びます。0:21 からはその部分を空けて植えると、枝をくぐる魚がよく見えます。
 
@@ -35,17 +37,17 @@
 
 ## 海藻の森から大水槽へ、光で変わる水中世界
 
-| [▶ 黄金の海藻林 · 0:24 (EN)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [▶ 大水槽の青 · 0:28](https://cyberaquarium.app/ja/?scene=bluewindow#scape) |
+| [02 · 黄金の海藻林 · 0:24](https://cyberaquarium.app/ja/gallery/#:~:text=%E9%BB%84%E9%87%91%E3%81%AE%E6%B5%B7%E8%97%BB%E6%9E%97) | [20 · 大水槽の青 · 0:28](https://cyberaquarium.app/ja/gallery/#:~:text=%E5%A4%A7%E6%B0%B4%E6%A7%BD%E3%81%AE%E9%9D%92) |
 | :--- | :--- |
-| [![海藻の間から差す光とツノダシ](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [![青い水面の下で向きを変えるアジの群れ](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/ja/?scene=bluewindow#scape) |
+| [![海藻の間から差す光とツノダシ](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/ja/gallery/#:~:text=%E9%BB%84%E9%87%91%E3%81%AE%E6%B5%B7%E8%97%BB%E6%9E%97) | [![青い水面の下で向きを変えるアジの群れ](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/ja/gallery/#:~:text=%E5%A4%A7%E6%B0%B4%E6%A7%BD%E3%81%AE%E9%9D%92) |
 
 「水中世界」で景色を選び、光と水流、魚が泳ぐ範囲を調整します。海藻の間から光が差す森に対して、「大水槽の青」は中央が暗めです。0:18 からは、128 匹のアジが向きを変えるたびに群れの端まで銀色の光が走ります。
 
 ## キイロハギが通り抜けるサンゴ水槽
 
-| [▶ サンゴの浅瀬 · 0:24](https://cyberaquarium.app/ja/?scene=reef#hero) | [▶ サンゴの入り江 · 0:41](https://cyberaquarium.app/ja/?scene=coraltank#scape) |
+| [09 · サンゴの浅瀬 · 0:24](https://cyberaquarium.app/ja/gallery/#:~:text=%E3%82%B5%E3%83%B3%E3%82%B4%E3%81%AE%E6%B5%85%E7%80%AC) | [21 · サンゴの入り江 · 0:41](https://cyberaquarium.app/ja/gallery/#:~:text=%E3%82%B5%E3%83%B3%E3%82%B4%E3%81%AE%E5%85%A5%E3%82%8A%E6%B1%9F) |
 | :--- | :--- |
-| [![サンゴ礁の上を横切るキイロハギ](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/ja/?scene=reef#hero) | [![ライブロックの島の間を抜ける砂の道](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/ja/?scene=coraltank#scape) |
+| [![サンゴ礁の上を横切るキイロハギ](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/ja/gallery/#:~:text=%E3%82%B5%E3%83%B3%E3%82%B4%E3%81%AE%E6%B5%85%E7%80%AC) | [![ライブロックの島の間を抜ける砂の道](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/ja/gallery/#:~:text=%E3%82%B5%E3%83%B3%E3%82%B4%E3%81%AE%E5%85%A5%E3%82%8A%E6%B1%9F) |
 
 「サンゴの浅瀬」でキイロハギを探してみましょう。自分でサンゴを置くときは「水槽」で新規作成します。「サンゴの入り江」の 0:15 でライブロックを左右に分け、外側にサンゴを置きます。真ん中の砂地を空けると、0:33 から魚の通り道が見えてきます。
 
@@ -64,11 +66,11 @@
 
 「浮上性ペレット」は水面に浮かび、「緩沈性顆粒」は水中をゆっくり沈みます。「藻類タブレット」は底砂にすぐ届きます。小さな魚の群れには、一度に何粒もまける「群れ用の微粒フード」を試してみてください。
 
-## [水槽ギャラリー →](GALLERY.ja.md)
+## [水槽ギャラリー ↗](https://cyberaquarium.app/ja/gallery/)
 
-| [▶ 紅葉の小川](https://cyberaquarium.app/ja/?scene=maple#scape) | [▶ 沈んだ古都](https://cyberaquarium.app/ja/?scene=ruins#scape) |
+| [18 · 紅葉の小川](https://cyberaquarium.app/ja/gallery/#:~:text=%E7%B4%85%E8%91%89%E3%81%AE%E5%B0%8F%E5%B7%9D) | [19 · 沈んだ古都](https://cyberaquarium.app/ja/gallery/#:~:text=%E6%B2%88%E3%82%93%E3%81%A0%E5%8F%A4%E9%83%BD) |
 | :--- | :--- |
-| [![紅葉の小川 · 錦鯉](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/ja/?scene=maple#scape) | [![沈んだ古都 · 熱帯の海水魚](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/ja/?scene=ruins#scape) |
+| [![紅葉の小川 · 錦鯉](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/ja/gallery/#:~:text=%E7%B4%85%E8%91%89%E3%81%AE%E5%B0%8F%E5%B7%9D) | [![沈んだ古都 · 熱帯の海水魚](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/ja/gallery/#:~:text=%E6%B2%88%E3%82%93%E3%81%A0%E5%8F%A4%E9%83%BD) |
 | 錦鯉 | 熱帯の海水魚 |
 
 [水槽ギャラリー · 12](GALLERY.ja.md)　·　[公式ギャラリーをすべて見る](https://cyberaquarium.app/ja/gallery/)

@@ -10,7 +10,7 @@
 
 [![Киньте трохи корму в лісовий струмок і погляньте, як червоні неони розвертаються й пливуть до нього.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ Хвилинне відео · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Галерея акваріумів](GALLERY.uk.md) · [Живі шпалери у форматі HD](WALLPAPERS.uk.md)
+**[▶ Хвилинне відео · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Галерея акваріумів (EN) ↗](https://cyberaquarium.app/gallery/) · [Живі шпалери у форматі HD](WALLPAPERS.uk.md)
 
 ## Як годувати рибок на живих шпалерах у Windows
 
@@ -20,9 +20,11 @@
 
 ## Як висадити рослини навколо корча у прісноводному акваріумі
 
-| [▶ Чорні води · 0:24 (EN)](https://cyberaquarium.app/?scene=blackwater#hero) | [▶ Струмок у саду · 0:46 (EN)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+Натисніть на зображення, а потім виберіть у галереї на сайті роботу з тим самим номером, щоб переглянути відео.
+
+| [12 · Чорні води · 0:24 (EN)](https://cyberaquarium.app/gallery/#:~:text=Blackwater) | [22 · Струмок у саду · 0:46 (EN)](https://cyberaquarium.app/gallery/#:~:text=Courtyard%20Creek) |
 | :--- | :--- |
-| [![Скалярії над світлим піском у бурштиновій воді](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/?scene=blackwater#hero) | [![Зграйка риб пропливає під гілкою](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+| [![Скалярії над світлим піском у бурштиновій воді](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/gallery/#:~:text=Blackwater) | [![Зграйка риб пропливає під гілкою](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/gallery/#:~:text=Courtyard%20Creek) |
 
 У відео «Чорні води» простежте за смугою світлого піску під скаляріями. Зупиніть «Струмок у саду» на 0:15 і виберіть вигин корча. Коли на 0:21 почнете висаджувати рослини, лишіть його відкритим, щоб бачити, як рибки випливають з-під гілки.
 
@@ -35,17 +37,17 @@
 
 ## Від лісу водоростей до відкритого моря
 
-| [▶ Ліс золотих водоростей · 0:24 (EN)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [▶ Синя глибина · 0:28 (EN)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+| [02 · Ліс золотих водоростей · 0:24 (EN)](https://cyberaquarium.app/gallery/#:~:text=Golden%20Kelp) | [20 · Синя глибина · 0:28 (EN)](https://cyberaquarium.app/gallery/#:~:text=Deep%20Blue) |
 | :--- | :--- |
-| [![Сонячні промені й смугасті риби між водоростями](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [![Косяк сріблястих риб змінює напрямок](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+| [![Сонячні промені й смугасті риби між водоростями](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/gallery/#:~:text=Golden%20Kelp) | [![Косяк сріблястих риб змінює напрямок](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/gallery/#:~:text=Deep%20Blue) |
 
 У проєкті **Habitat** виберіть краєвид і налаштуйте освітлення, течію та простір для плавання. У лісі сонце пробивається між водоростями. У «Синій глибині» середина залишається темною. З 0:18 стежте, як під час повороту сріблястий відблиск пробігає по зграї зі 128 риб.
 
 ## Морський акваріум із проходом між рифами
 
-| [▶ Сонячний риф · 0:24 (EN)](https://cyberaquarium.app/?scene=reef#hero) | [▶ Коралова затока · 0:41 (EN)](https://cyberaquarium.app/?scene=coraltank#scape) |
+| [09 · Сонячний риф · 0:24 (EN)](https://cyberaquarium.app/gallery/#:~:text=Sunlit%20Reef) | [21 · Коралова затока · 0:41 (EN)](https://cyberaquarium.app/gallery/#:~:text=Coral%20Bay) |
 | :--- | :--- |
-| [![Жовта зебрасома над рифом](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/?scene=reef#hero) | [![Смуга піску між двома острівцями з живого каміння](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/?scene=coraltank#scape) |
+| [![Жовта зебрасома над рифом](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/gallery/#:~:text=Sunlit%20Reef) | [![Смуга піску між двома острівцями з живого каміння](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/gallery/#:~:text=Coral%20Bay) |
 
 Знайдіть жовту зебрасому в «Сонячному рифі». Щоб розставити корали, створіть проєкт **Aquarium**. На позначці 0:15 у «Кораловій затоці» живе каміння утворює два острівці. Розмістіть корали по зовнішніх краях, а з 0:33 простежте за рибкою, яка пливе між острівцями.
 
@@ -53,11 +55,11 @@
 
 Рибки й далі плаватимуть. Годуйте їх, коли хочете побачити, як вони збираються навколо корму. Дотримуватися щоденного розкладу не потрібно.
 
-## [Галерея акваріумів →](GALLERY.uk.md)
+## [Галерея акваріумів (EN) ↗](https://cyberaquarium.app/gallery/)
 
-| [▶ Autumn Maples (EN)](https://cyberaquarium.app/?scene=maple#scape) | [▶ Sunken City (EN)](https://cyberaquarium.app/?scene=ruins#scape) |
+| [18 · Autumn Maples (EN)](https://cyberaquarium.app/gallery/#:~:text=Autumn%20Maples) | [19 · Sunken City (EN)](https://cyberaquarium.app/gallery/#:~:text=Sunken%20City) |
 | :--- | :--- |
-| [![Autumn Maples · Коропи кої](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/?scene=maple#scape) | [![Sunken City · Тропічні рифові риби](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/?scene=ruins#scape) |
+| [![Autumn Maples · Коропи кої](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/gallery/#:~:text=Autumn%20Maples) | [![Sunken City · Тропічні рифові риби](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/gallery/#:~:text=Sunken%20City) |
 | Коропи кої | Тропічні рифові риби |
 
 [Галерея акваріумів · 12](GALLERY.uk.md)　·　[Уся галерея на сайті (EN)](https://cyberaquarium.app/gallery/)

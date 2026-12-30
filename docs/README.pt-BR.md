@@ -10,7 +10,7 @@ Jogue um pouco de ração no canto da área de trabalho e veja qual peixe chega 
 
 [![Jogue um pouco de ração no riacho da mata e veja os tetras-cardinais mudarem de direção em busca da comida.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ Assistir ao vídeo de 60 s · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Galeria de aquários](GALLERY.pt-BR.md) · [Papéis de parede animados em HD](WALLPAPERS.pt-BR.md)
+**[▶ Assistir ao vídeo de 60 s · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Galeria de aquários ↗](https://cyberaquarium.app/pt/gallery/) · [Papéis de parede animados em HD](WALLPAPERS.pt-BR.md)
 
 ## Como alimentar os peixes do papel de parede
 
@@ -20,9 +20,11 @@ Jogue um pouco de ração no canto da área de trabalho e veja qual peixe chega 
 
 ## Como plantar ao redor de um tronco no aquário de água doce
 
-| [▶ Águas negras · 0:24](https://cyberaquarium.app/pt/?scene=blackwater#hero) | [▶ Riacho do jardim · 0:46](https://cyberaquarium.app/pt/?scene=plantedtank#scape) |
+Clique na imagem e escolha o mesmo número na galeria oficial para assistir ao vídeo.
+
+| [12 · Águas negras · 0:24](https://cyberaquarium.app/pt/gallery/#:~:text=%C3%81guas%20negras) | [22 · Riacho do jardim · 0:46](https://cyberaquarium.app/pt/gallery/#:~:text=Riacho%20do%20jardim) |
 | :--- | :--- |
-| [![Acarás-bandeira sobre a areia clara na água cor de âmbar](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/pt/?scene=blackwater#hero) | [![Um cardume passa por baixo de um galho](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/pt/?scene=plantedtank#scape) |
+| [![Acarás-bandeira sobre a areia clara na água cor de âmbar](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/pt/gallery/#:~:text=%C3%81guas%20negras) | [![Um cardume passa por baixo de um galho](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/pt/gallery/#:~:text=Riacho%20do%20jardim) |
 
 Em **Águas negras**, siga a faixa de areia clara sob os acarás-bandeira. Pause **Riacho do jardim** em 0:15 e escolha uma curva do tronco. Quando começar a plantar, em 0:21, deixe a curva à vista para ver os peixes saindo de baixo do galho.
 
@@ -35,17 +37,17 @@ Na **Oficina**, abra o **Estúdio de aquascape**. Ponha a pedra maior a um terç
 
 ## Da floresta de algas ao mar aberto
 
-| [▶ Floresta de algas · 0:24 (EN)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [▶ Azul profundo · 0:28](https://cyberaquarium.app/pt/?scene=bluewindow#scape) |
+| [02 · Floresta de algas · 0:24](https://cyberaquarium.app/pt/gallery/#:~:text=Floresta%20de%20algas) | [20 · Azul profundo · 0:28](https://cyberaquarium.app/pt/gallery/#:~:text=Azul%20profundo) |
 | :--- | :--- |
-| [![Ídolos-mouros entre as algas iluminadas pelo sol](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [![Xaréus prateados fazem a curva perto da superfície](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/pt/?scene=bluewindow#scape) |
+| [![Ídolos-mouros entre as algas iluminadas pelo sol](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/pt/gallery/#:~:text=Floresta%20de%20algas) | [![Xaréus prateados fazem a curva perto da superfície](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/pt/gallery/#:~:text=Azul%20profundo) |
 
 Em um projeto do tipo **Habitat**, escolha a paisagem e ajuste a luz, a correnteza e a área de nado. A luz passa entre as algas. Em **Azul profundo**, o centro fica escuro. A partir de 0:18, acompanhe o brilho que percorre o cardume de 128 xaréus quando eles viram.
 
 ## Um aquário marinho com passagem para os cirurgiões
 
-| [▶ Recife ensolarado · 0:24](https://cyberaquarium.app/pt/?scene=reef#hero) | [▶ Baía de corais · 0:41](https://cyberaquarium.app/pt/?scene=coraltank#scape) |
+| [09 · Recife ensolarado · 0:24](https://cyberaquarium.app/pt/gallery/#:~:text=Recife%20ensolarado) | [21 · Baía de corais · 0:41](https://cyberaquarium.app/pt/gallery/#:~:text=Ba%C3%ADa%20de%20corais) |
 | :--- | :--- |
-| [![Um cirurgião-amarelo sobre o recife](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/pt/?scene=reef#hero) | [![Duas ilhas de rocha viva separadas por uma faixa de areia](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/pt/?scene=coraltank#scape) |
+| [![Um cirurgião-amarelo sobre o recife](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/pt/gallery/#:~:text=Recife%20ensolarado) | [![Duas ilhas de rocha viva separadas por uma faixa de areia](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/pt/gallery/#:~:text=Ba%C3%ADa%20de%20corais) |
 
 Procure o cirurgião-amarelo em **Recife ensolarado**. Para montar seu recife, crie um projeto do tipo **Aquário**. Separe as rochas vivas em dois grupos, como em 0:15 de **Baía de corais**. Coloque os corais nas bordas externas e siga um peixe pelo meio a partir de 0:33.
 
@@ -53,11 +55,11 @@ Procure o cirurgião-amarelo em **Recife ensolarado**. Para montar seu recife, c
 
 Selecione **Exportar aquascape** e abra **Meus aquascapes** na oficina. Confira a prévia e clique em **Aplicar a este aquário**. Adicione os peixes da sua coleção depois de aplicar o cenário.
 
-## [Galeria de aquários →](GALLERY.pt-BR.md)
+## [Galeria de aquários ↗](https://cyberaquarium.app/pt/gallery/)
 
-| [▶ Bordos de outono](https://cyberaquarium.app/pt/?scene=maple#scape) | [▶ Cidade submersa](https://cyberaquarium.app/pt/?scene=ruins#scape) |
+| [18 · Bordos de outono](https://cyberaquarium.app/pt/gallery/#:~:text=Bordos%20de%20outono) | [19 · Cidade submersa](https://cyberaquarium.app/pt/gallery/#:~:text=Cidade%20submersa) |
 | :--- | :--- |
-| [![Bordos de outono · Carpas koi](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/pt/?scene=maple#scape) | [![Cidade submersa · Peixes tropicais de recife](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/pt/?scene=ruins#scape) |
+| [![Bordos de outono · Carpas koi](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/pt/gallery/#:~:text=Bordos%20de%20outono) | [![Cidade submersa · Peixes tropicais de recife](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/pt/gallery/#:~:text=Cidade%20submersa) |
 | Carpas koi | Peixes tropicais de recife |
 
 [Galeria de aquários · 12](GALLERY.pt-BR.md)　·　[Ver a galeria completa](https://cyberaquarium.app/pt/gallery/)

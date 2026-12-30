@@ -10,7 +10,7 @@
 
 [![在林間溪谷撒下幾顆飼料，看紅蓮燈魚成群轉身游來。](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ 觀看 60 秒示範 · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [水族造景欣賞](GALLERY.zh-Hant.md) · [高畫質動態桌布](WALLPAPERS.zh-Hant.md)
+**[▶ 觀看 60 秒示範 · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [水族造景欣賞（簡中） ↗](https://cyberaquarium.app/zh-CN/gallery/) · [高畫質動態桌布](WALLPAPERS.zh-Hant.md)
 
 ## 如何把水族箱設成 Windows 動態桌布？
 
@@ -20,9 +20,11 @@
 
 ## 淡水缸造景，順著沉木種水草
 
-| [▶ 南美黑水 · 0:24（簡中）](https://cyberaquarium.app/zh-CN/?scene=blackwater#hero) | [▶ 庭院幽溪 · 0:46（簡中）](https://cyberaquarium.app/zh-CN/?scene=plantedtank#scape) |
+點選圖片進入官網圖集，再選擇相同編號的作品即可播放。
+
+| [12 · 南美黑水 · 0:24（簡中）](https://cyberaquarium.app/zh-CN/gallery/#:~:text=%E5%8D%97%E7%BE%8E%E9%BB%91%E6%B0%B4) | [22 · 庭院幽溪 · 0:46（簡中）](https://cyberaquarium.app/zh-CN/gallery/#:~:text=%E5%BA%AD%E9%99%A2%E5%B9%BD%E6%BA%AA) |
 | :--- | :--- |
-| [![神仙魚在琥珀色的水中游過淺色底砂](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/zh-CN/?scene=blackwater#hero) | [![魚群從沉木的枝梢下鑽出來](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/zh-CN/?scene=plantedtank#scape) |
+| [![神仙魚在琥珀色的水中游過淺色底砂](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/zh-CN/gallery/#:~:text=%E5%8D%97%E7%BE%8E%E9%BB%91%E6%B0%B4) | [![魚群從沉木的枝梢下鑽出來](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/zh-CN/gallery/#:~:text=%E5%BA%AD%E9%99%A2%E5%B9%BD%E6%BA%AA) |
 
 先看看「南美黑水」裡神仙魚下方那片亮砂。想做一缸水草，把「庭院幽溪」暫停在 0:15，挑出沉木上最喜歡的一道彎。到了 0:21 開始種草，記得把彎處空下來，才看得到小魚從枝下鑽出來。
 
@@ -35,17 +37,17 @@
 
 ## 水下世界，從海藻林到深藍海域
 
-| [▶ 金色海藻林 · 0:24 (EN)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [▶ 深海藍窗 · 0:28（簡中）](https://cyberaquarium.app/zh-CN/?scene=bluewindow#scape) |
+| [02 · 金色海藻林 · 0:24（簡中）](https://cyberaquarium.app/zh-CN/gallery/#:~:text=%E9%87%91%E8%89%B2%E6%B5%B7%E8%97%BB%E6%9E%97) | [20 · 深海藍窗 · 0:28（簡中）](https://cyberaquarium.app/zh-CN/gallery/#:~:text=%E6%B7%B1%E6%B5%B7%E8%93%9D%E7%AA%97) |
 | :--- | :--- |
-| [![陽光穿透海藻林，角蝶魚穿梭其間](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [![成群的銀色鰺魚在水面下轉向](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/zh-CN/?scene=bluewindow#scape) |
+| [![陽光穿透海藻林，角蝶魚穿梭其間](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/zh-CN/gallery/#:~:text=%E9%87%91%E8%89%B2%E6%B5%B7%E8%97%BB%E6%9E%97) | [![成群的銀色鰺魚在水面下轉向](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/zh-CN/gallery/#:~:text=%E6%B7%B1%E6%B5%B7%E8%93%9D%E7%AA%97) |
 
 新增「水下世界」專案，選好場景後調整光線、水流和魚群的活動範圍。海藻林裡有陽光從葉片間灑下，「深海藍窗」則把中央留暗。從 0:18 開始，看看 128 尾鰺魚轉向時，銀光怎麼一路閃到魚群末端。
 
 ## 海水缸造景，替黃三角倒吊留條水道
 
-| [▶ 珊瑚淺海 · 0:24（簡中）](https://cyberaquarium.app/zh-CN/?scene=reef#hero) | [▶ 晴灣珊瑚 · 0:41（簡中）](https://cyberaquarium.app/zh-CN/?scene=coraltank#scape) |
+| [09 · 珊瑚淺海 · 0:24（簡中）](https://cyberaquarium.app/zh-CN/gallery/#:~:text=%E7%8F%8A%E7%91%9A%E6%B5%85%E6%B5%B7) | [21 · 晴灣珊瑚 · 0:41（簡中）](https://cyberaquarium.app/zh-CN/gallery/#:~:text=%E6%99%B4%E6%B9%BE%E7%8F%8A%E7%91%9A) |
 | :--- | :--- |
-| [![黃三角倒吊游過淺海珊瑚礁](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/zh-CN/?scene=reef#hero) | [![兩座活石礁之間的淺色砂道](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/zh-CN/?scene=coraltank#scape) |
+| [![黃三角倒吊游過淺海珊瑚礁](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/zh-CN/gallery/#:~:text=%E7%8F%8A%E7%91%9A%E6%B5%85%E6%B5%B7) | [![兩座活石礁之間的淺色砂道](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/zh-CN/gallery/#:~:text=%E6%99%B4%E6%B9%BE%E7%8F%8A%E7%91%9A) |
 
 先在「珊瑚淺海」找一找黃三角倒吊。要自己擺珊瑚，請建立「魚缸」專案。跟著「晴灣珊瑚」在 0:15 把活石分成兩堆，珊瑚沿外側擺放，中間留一道淺砂。到了 0:33，試著一路看著牠游過兩座礁石。
 
@@ -53,11 +55,11 @@
 
 預覽魚群只用來看構圖。先在工坊套用匯出的造景，再從自己的魚隻清單按「+」加入想養的魚。
 
-## [水族造景欣賞 →](GALLERY.zh-Hant.md)
+## [水族造景欣賞（簡中） ↗](https://cyberaquarium.app/zh-CN/gallery/)
 
-| [▶ 楓溪秋韻（簡中）](https://cyberaquarium.app/zh-CN/?scene=maple#scape) | [▶ 沉沒古城（簡中）](https://cyberaquarium.app/zh-CN/?scene=ruins#scape) |
+| [18 · 楓溪秋韻（簡中）](https://cyberaquarium.app/zh-CN/gallery/#:~:text=%E6%9E%AB%E6%BA%AA%E7%A7%8B%E9%9F%B5) | [19 · 沉沒古城（簡中）](https://cyberaquarium.app/zh-CN/gallery/#:~:text=%E6%B2%89%E6%B2%A1%E5%8F%A4%E5%9F%8E) |
 | :--- | :--- |
-| [![楓溪秋韻 · 錦鯉](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/zh-CN/?scene=maple#scape) | [![沉沒古城 · 熱帶海水魚](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/zh-CN/?scene=ruins#scape) |
+| [![楓溪秋韻 · 錦鯉](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/zh-CN/gallery/#:~:text=%E6%9E%AB%E6%BA%AA%E7%A7%8B%E9%9F%B5) | [![沉沒古城 · 熱帶海水魚](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/zh-CN/gallery/#:~:text=%E6%B2%89%E6%B2%A1%E5%8F%A4%E5%9F%8E) |
 | 錦鯉 | 熱帶海水魚 |
 
 [水族造景欣賞 · 12](GALLERY.zh-Hant.md)　·　[瀏覽官網所有作品（簡中）](https://cyberaquarium.app/zh-CN/gallery/)

@@ -10,7 +10,7 @@
 
 [![Deja caer un poco de alimento en el arroyo del bosque y observa cómo los tetras cardenales dan la vuelta para acercarse.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ Ver el video de 60 s · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Galería de peceras](GALLERY.es-MX.md) · [Fondos de pantalla animados en HD](WALLPAPERS.es-MX.md)
+**[▶ Ver el video de 60 s · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Galería de peceras (ES) ↗](https://cyberaquarium.app/es/gallery/) · [Fondos de pantalla animados en HD](WALLPAPERS.es-MX.md)
 
 ## Cómo poner una pecera flotante en Windows
 
@@ -20,9 +20,11 @@
 
 ## Cómo acomodar las plantas alrededor de un tronco
 
-| [▶ Aguas negras · 0:24 (ES)](https://cyberaquarium.app/es/?scene=blackwater#hero) | [▶ Arroyo del patio · 0:46 (ES)](https://cyberaquarium.app/es/?scene=plantedtank#scape) |
+Selecciona una imagen y elige el mismo número en la galería oficial para ver el video.
+
+| [12 · Aguas negras · 0:24 (ES)](https://cyberaquarium.app/es/gallery/#:~:text=Aguas%20negras) | [22 · Arroyo del patio · 0:46 (ES)](https://cyberaquarium.app/es/gallery/#:~:text=Arroyo%20del%20patio) |
 | :--- | :--- |
-| [![Peces ángel sobre arena clara en agua color ámbar](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/es/?scene=blackwater#hero) | [![Un cardumen pasa por debajo de una rama](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/es/?scene=plantedtank#scape) |
+| [![Peces ángel sobre arena clara en agua color ámbar](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/es/gallery/#:~:text=Aguas%20negras) | [![Un cardumen pasa por debajo de una rama](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/es/gallery/#:~:text=Arroyo%20del%20patio) |
 
 En **Aguas negras**, sigue la franja de arena clara debajo de los peces ángel. Ponle pausa a **Arroyo del patio** en 0:15 y elige una curva del tronco. Cuando coloques las plantas en 0:21, deja ese espacio libre para ver a los peces salir por debajo de la rama.
 
@@ -35,17 +37,17 @@ En el taller, arma un grupo alto de plantas de un lado y otro más bajo del lado
 
 ## Del bosque de algas al mar abierto
 
-| [▶ Bosque de algas · 0:24 (EN)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [▶ Azul profundo · 0:28 (ES)](https://cyberaquarium.app/es/?scene=bluewindow#scape) |
+| [02 · Bosque de algas · 0:24 (ES)](https://cyberaquarium.app/es/gallery/#:~:text=Bosque%20de%20algas) | [20 · Azul profundo · 0:28 (ES)](https://cyberaquarium.app/es/gallery/#:~:text=Azul%20profundo) |
 | :--- | :--- |
-| [![Ídolos moros entre las algas iluminadas por el sol](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [![Un cardumen de jureles plateados cambia de rumbo](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/es/?scene=bluewindow#scape) |
+| [![Ídolos moros entre las algas iluminadas por el sol](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/es/gallery/#:~:text=Bosque%20de%20algas) | [![Un cardumen de jureles plateados cambia de rumbo](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/es/gallery/#:~:text=Azul%20profundo) |
 
 Crea un proyecto de tipo **Hábitat**. Elige un paisaje y ajusta la luz, la corriente y el espacio para nadar. La luz se filtra entre las algas. En **Azul profundo** el centro queda oscuro. Desde 0:18, sigue el destello plateado que recorre el cardumen de 128 jureles al dar la vuelta.
 
 ## Una pecera marina con espacio para el pez cirujano
 
-| [▶ Arrecife soleado · 0:24 (ES)](https://cyberaquarium.app/es/?scene=reef#hero) | [▶ Bahía coralina · 0:41 (ES)](https://cyberaquarium.app/es/?scene=coraltank#scape) |
+| [09 · Arrecife soleado · 0:24 (ES)](https://cyberaquarium.app/es/gallery/#:~:text=Arrecife%20soleado) | [21 · Bahía coralina · 0:41 (ES)](https://cyberaquarium.app/es/gallery/#:~:text=Bah%C3%ADa%20coralina) |
 | :--- | :--- |
-| [![Un cirujano amarillo nada sobre los corales](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/es/?scene=reef#hero) | [![Dos islas de roca viva con un camino de arena en medio](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/es/?scene=coraltank#scape) |
+| [![Un cirujano amarillo nada sobre los corales](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/es/gallery/#:~:text=Arrecife%20soleado) | [![Dos islas de roca viva con un camino de arena en medio](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/es/gallery/#:~:text=Bah%C3%ADa%20coralina) |
 
 Encuentra al cirujano amarillo en **Arrecife soleado**. Para armar tu arrecife, crea un proyecto de tipo **Acuario**. Fíjate en cómo se acomoda la roca viva en dos grupos en el 0:15 de **Bahía coralina**. Pon los corales hacia las orillas y sigue a un pez por el centro a partir de 0:33.
 
@@ -53,11 +55,11 @@ Encuentra al cirujano amarillo en **Arrecife soleado**. Para armar tu arrecife, 
 
 Los peces siguen nadando. Puedes alimentarlos cuando quieras ver cómo reaccionan. Prueba las bolitas que flotan y luego las escamas para comparar cómo se mueve el cardumen.
 
-## [Galería de peceras →](GALLERY.es-MX.md)
+## [Galería de peceras (ES) ↗](https://cyberaquarium.app/es/gallery/)
 
-| [▶ Arces de otoño (ES)](https://cyberaquarium.app/es/?scene=maple#scape) | [▶ Ciudad sumergida (ES)](https://cyberaquarium.app/es/?scene=ruins#scape) |
+| [18 · Arces de otoño (ES)](https://cyberaquarium.app/es/gallery/#:~:text=Arces%20de%20oto%C3%B1o) | [19 · Ciudad sumergida (ES)](https://cyberaquarium.app/es/gallery/#:~:text=Ciudad%20sumergida) |
 | :--- | :--- |
-| [![Arces de otoño · Carpas koi](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/es/?scene=maple#scape) | [![Ciudad sumergida · Peces tropicales de arrecife](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/es/?scene=ruins#scape) |
+| [![Arces de otoño · Carpas koi](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/es/gallery/#:~:text=Arces%20de%20oto%C3%B1o) | [![Ciudad sumergida · Peces tropicales de arrecife](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/es/gallery/#:~:text=Ciudad%20sumergida) |
 | Carpas koi | Peces tropicales de arrecife |
 
 [Galería de peceras · 12](GALLERY.es-MX.md)　·　[Ver toda la galería (ES)](https://cyberaquarium.app/es/gallery/)
