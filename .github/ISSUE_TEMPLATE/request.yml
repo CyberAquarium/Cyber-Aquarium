@@ -1,0 +1,28 @@
+name: Suggest a fish, feature or guide improvement
+description: Describe an idea, a missing step or a translation that could be clearer.
+title: "[Idea] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Write in any language. For a translation correction, include the guide language, the original line and your preferred wording. Please keep personal information out of reports.
+  - type: dropdown
+    id: area
+    attributes:
+      label: What would you like to improve?
+      options:
+        - Fish or aquatic plants
+        - Scenery or aquascaping
+        - Feeding or interaction
+        - Desktop or display modes
+        - Documentation or translation
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: request
+    attributes:
+      label: What would you change?
+      description: Tell us what you are trying to do and how the change would help.
+    validations:
+      required: true

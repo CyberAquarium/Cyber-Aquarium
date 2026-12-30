@@ -1,0 +1,46 @@
+name: Report a problem
+description: Tell us what happened in your aquarium, in any language.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please use the language you are most comfortable with. Remove account details, private links and personal files from screenshots. For billing or account help, use [private support](https://cyberaquarium.app/contact/).
+  - type: input
+    id: version
+    attributes:
+      label: Cyber Aquarium version and installation source
+      description: Include the version if available and tell us whether you used Microsoft Store or the direct installer.
+      placeholder: Version, Microsoft Store or website
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: Windows 11
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Where did this happen?
+      multiple: true
+      options:
+        - Wallpaper
+        - Desktop
+        - Fullscreen
+        - Floating
+        - Workshop or Scape Studio
+        - Installation or startup
+        - Other or unsure
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do?
+      description: Start with the last step that worked. A short list helps us try the same thing.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened, and what did you expect?
+      description: For a display problem, mention the monitor setup and graphics card if you know them.
+    validations:
+      required: true
