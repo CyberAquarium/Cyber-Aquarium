@@ -1,0 +1,45 @@
+[← Cyber Aquarium](README.id.md) · [Wallpaper hidup HD](WALLPAPERS.id.md) · [Semua bahasa](../LANGUAGES.md)
+
+# Galeri akuarium
+
+Ikuti koi di bawah pohon maple atau kawanan ikan yang melewati lengkungan batu. Pilih gambar untuk melihat adegan 3D di situs resmi. Beberapa gerakan kamera dan jalur renang ikan telah diatur sebelumnya.
+
+## Di bawah permukaan
+
+| [▶ Autumn Maples (EN)](https://cyberaquarium.app/?scene=maple#scape) | [▶ Sunken City (EN)](https://cyberaquarium.app/?scene=ruins#scape) |
+| :--- | :--- |
+| [![Autumn Maples · Ikan koi](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/?scene=maple#scape) | [![Sunken City · Ikan karang tropis](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/?scene=ruins#scape) |
+| Ikan koi | Ikan karang tropis |
+
+| [▶ Flooded Amazon (EN)](https://cyberaquarium.app/community/posts/d5006ba5-652a-5a4e-8a28-48acc22a4a82/) | [▶ Lotus Dream (EN)](https://cyberaquarium.app/community/posts/e121b7cf-538d-519f-8570-7587051571b6/) |
+| :--- | :--- |
+| [![Flooded Amazon · Arapaima](https://media.cyberaquarium.app/v20261228/small/amazon.webp)](https://cyberaquarium.app/community/posts/d5006ba5-652a-5a4e-8a28-48acc22a4a82/) | [![Lotus Dream · Ikan sumatra](https://media.cyberaquarium.app/v20261228/small/lotus.webp)](https://cyberaquarium.app/community/posts/e121b7cf-538d-519f-8570-7587051571b6/) |
+| Arapaima | Ikan sumatra |
+
+## Akuarium pada siang hari
+
+| [▶ Fire on Snow (EN)](https://cyberaquarium.app/?scene=betta#hero) | [▶ Garden Ranchu (EN)](https://cyberaquarium.app/?scene=ranchu#hero) |
+| :--- | :--- |
+| [![Fire on Snow · Cupang merah keemasan](https://media.cyberaquarium.app/v20261228/small/betta-gallery.webp)](https://cyberaquarium.app/?scene=betta#hero) | [![Garden Ranchu · Maskoki ranchu](https://media.cyberaquarium.app/v20261228/small/ranchu-gallery.webp)](https://cyberaquarium.app/?scene=ranchu#hero) |
+| Cupang merah keemasan | Maskoki ranchu |
+
+| [▶ Koi Courtyard (EN)](https://cyberaquarium.app/community/posts/754e496b-1a43-518a-aee1-341e8abbed2f/) | [▶ Pine Rapids (EN)](https://cyberaquarium.app/?scene=build#scape) |
+| :--- | :--- |
+| [![Koi Courtyard · Lima ekor koi](https://media.cyberaquarium.app/v20261228/small/lotusgate2.webp)](https://cyberaquarium.app/community/posts/754e496b-1a43-518a-aee1-341e8abbed2f/) | [![Pine Rapids · Kawanan ikan denison](https://media.cyberaquarium.app/v20261228/small/woodland-gallery.webp)](https://cyberaquarium.app/?scene=build#scape) |
+| Lima ekor koi | Kawanan ikan denison |
+
+## Dari senja hingga lampu kota
+
+| [▶ Sunset Discus (EN)](https://cyberaquarium.app/community/posts/028da45a-7e1f-5b26-b769-692b0873facc/) | [▶ Golden Arowana (EN)](https://cyberaquarium.app/?scene=hero#hero) |
+| :--- | :--- |
+| [![Sunset Discus · Lima warna discus](https://media.cyberaquarium.app/v20261228/small/laguna2.webp)](https://cyberaquarium.app/community/posts/028da45a-7e1f-5b26-b769-692b0873facc/) | [![Golden Arowana · Arwana emas](https://media.cyberaquarium.app/v20261228/small/blackgold-gallery.webp)](https://cyberaquarium.app/?scene=hero#hero) |
+| Lima warna discus | Arwana emas |
+
+| [▶ Starlit Tetras (EN)](https://cyberaquarium.app/community/posts/a967d07c-ee97-5098-8dc1-7054fc73261a/) | [▶ Shanghai Reef (EN)](https://cyberaquarium.app/community/posts/59cbcfac-cfb9-5c95-b35a-7f262603727d/) |
+| :--- | :--- |
+| [![Starlit Tetras · 20 tetra kardinal](https://media.cyberaquarium.app/v20261228/small/stargaze2.webp)](https://cyberaquarium.app/community/posts/a967d07c-ee97-5098-8dc1-7054fc73261a/) | [![Shanghai Reef · Ikan badut dan botana](https://media.cyberaquarium.app/v20261228/small/bund2.webp)](https://cyberaquarium.app/community/posts/59cbcfac-cfb9-5c95-b35a-7f262603727d/) |
+| 20 tetra kardinal | Ikan badut dan botana |
+
+---
+
+**[Lihat seluruh galeri (EN)](https://cyberaquarium.app/gallery/)** · [Wallpaper hidup HD](WALLPAPERS.id.md) · [Cyber Aquarium](README.id.md)

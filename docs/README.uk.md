@@ -10,7 +10,7 @@
 
 [![Киньте трохи корму в лісовий струмок і погляньте, як червоні неони розвертаються й пливуть до нього.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ Хвилинне відео · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Галерея акваріумів (EN)](https://cyberaquarium.app/gallery/)
+**[▶ Хвилинне відео · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Галерея акваріумів](GALLERY.uk.md) · [Живі шпалери у форматі HD](WALLPAPERS.uk.md)
 
 ## Як годувати рибок на живих шпалерах у Windows
 
@@ -52,6 +52,26 @@
 ## Що буде, якщо забути погодувати рибок?
 
 Рибки й далі плаватимуть. Годуйте їх, коли хочете побачити, як вони збираються навколо корму. Дотримуватися щоденного розкладу не потрібно.
+
+## [Галерея акваріумів →](GALLERY.uk.md)
+
+| [▶ Autumn Maples (EN)](https://cyberaquarium.app/?scene=maple#scape) | [▶ Sunken City (EN)](https://cyberaquarium.app/?scene=ruins#scape) |
+| :--- | :--- |
+| [![Autumn Maples · Коропи кої](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/?scene=maple#scape) | [![Sunken City · Тропічні рифові риби](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/?scene=ruins#scape) |
+| Коропи кої | Тропічні рифові риби |
+
+[Галерея акваріумів · 12](GALLERY.uk.md)　·　[Уся галерея на сайті (EN)](https://cyberaquarium.app/gallery/)
+
+## [Живі шпалери у форматі HD →](WALLPAPERS.uk.md)
+
+Виберіть обкладинку, щоб переглянути й завантажити шпалери у форматі **1920 × 1080 із частотою 60 кадрів/с**. Кожен MP4 — це 26 секунд відео без звуку для особистого користування.
+
+| [GILDED TIDE (EN)](https://cyberaquarium.app/wallpapers/arowana/blue-base-crossback/) | [WILDFIRE (EN)](https://cyberaquarium.app/wallpapers/arapaima/fire-tail-burst/) |
+| :--- | :--- |
+| [![GILDED TIDE · Золота арована із синім відблиском](https://cyberaquarium.app/wallpapers/s01/v05/en-640.webp)](https://cyberaquarium.app/wallpapers/arowana/blue-base-crossback/) | [![WILDFIRE · Арапаїма з червоним хвостом](https://cyberaquarium.app/wallpapers/s01/v09/en-640.webp)](https://cyberaquarium.app/wallpapers/arapaima/fire-tail-burst/) |
+| Золота арована із синім відблиском · 44.5 MB | Арапаїма з червоним хвостом · 40.2 MB |
+
+[Живі шпалери у форматі HD · 8](WALLPAPERS.uk.md)　·　[Усі живі шпалери (EN)](https://cyberaquarium.app/wallpapers/)
 
 ## Що входить до безкоштовної версії?
 

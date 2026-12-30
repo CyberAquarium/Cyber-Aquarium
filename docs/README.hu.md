@@ -10,7 +10,7 @@ Szórj egy kevés eleséget az asztal bal szélére. A legközelebbi hal fordul 
 
 [![Szórj egy kis eleséget az erdei patakba, és figyeld, ahogy a vörös neonhalak megfordulnak és felé úsznak.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ Egyperces bemutató · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Akváriumgaléria (EN)](https://cyberaquarium.app/gallery/)
+**[▶ Egyperces bemutató · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Akváriumgaléria](GALLERY.hu.md) · [HD élő háttérképek](WALLPAPERS.hu.md)
 
 ## Hogyan etetheted a halakat a Windows asztalán?
 
@@ -52,6 +52,26 @@ Keresd meg a sárga doktorhalat a **Napsütötte zátony** képein. Saját záto
 ## Hogyan használhatom az elkészült elrendezést?
 
 Válaszd az **Export scape** parancsot, majd nyisd meg a **Workshop → My scapes** menüt. Ellenőrizd az előnézetet, kattints az **Apply to this tank** gombra, és add hozzá a halaidat.
+
+## [Akváriumgaléria →](GALLERY.hu.md)
+
+| [▶ Autumn Maples (EN)](https://cyberaquarium.app/?scene=maple#scape) | [▶ Sunken City (EN)](https://cyberaquarium.app/?scene=ruins#scape) |
+| :--- | :--- |
+| [![Autumn Maples · Koiponty](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/?scene=maple#scape) | [![Sunken City · Trópusi szirti halak](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/?scene=ruins#scape) |
+| Koiponty | Trópusi szirti halak |
+
+[Akváriumgaléria · 12](GALLERY.hu.md)　·　[Teljes galéria (EN)](https://cyberaquarium.app/gallery/)
+
+## [HD élő háttérképek →](WALLPAPERS.hu.md)
+
+A képre kattintva megnézheted és letöltheted a háttérképet **1920 × 1080 képpontos felbontásban, 60 fps mellett**. Mindegyik MP4 egy 26 másodperces, hang nélküli videó személyes használatra.
+
+| [GILDED TIDE (EN)](https://cyberaquarium.app/wallpapers/arowana/blue-base-crossback/) | [WILDFIRE (EN)](https://cyberaquarium.app/wallpapers/arapaima/fire-tail-burst/) |
+| :--- | :--- |
+| [![GILDED TIDE · Kékes arany arowana](https://cyberaquarium.app/wallpapers/s01/v05/en-640.webp)](https://cyberaquarium.app/wallpapers/arowana/blue-base-crossback/) | [![WILDFIRE · Vörös farkú arapaima](https://cyberaquarium.app/wallpapers/s01/v09/en-640.webp)](https://cyberaquarium.app/wallpapers/arapaima/fire-tail-burst/) |
+| Kékes arany arowana · 44.5 MB | Vörös farkú arapaima · 40.2 MB |
+
+[HD élő háttérképek · 8](WALLPAPERS.hu.md)　·　[Az összes élő háttérkép (EN)](https://cyberaquarium.app/wallpapers/)
 
 ## Mit tartalmaz az ingyenes változat?
 

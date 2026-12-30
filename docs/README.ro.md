@@ -10,7 +10,7 @@ Pune puțină hrană într-un colț al ecranului, apoi în cel opus. Vei vedea c
 
 [![Presară puțină hrană în pârâul din pădure și urmărește cum se întorc peștii tetra cardinal spre ea.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ Vezi filmul de 60 de secunde · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Galerie de acvarii (EN)](https://cyberaquarium.app/gallery/)
+**[▶ Vezi filmul de 60 de secunde · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Galerie de acvarii](GALLERY.ro.md) · [Imagini de fundal animate HD](WALLPAPERS.ro.md)
 
 ## Cum hrănești peștii de pe fundalul Windows
 
@@ -52,6 +52,26 @@ Caută peștele chirurg galben în **Reciful însorit**. Pentru a așeza coralii
 ## Ce se întâmplă dacă uit să le dau de mâncare?
 
 Peștii continuă să înoate. Îi poți hrăni oricând vrei să vezi cum se adună în jurul hranei, fără un program zilnic.
+
+## [Galerie de acvarii →](GALLERY.ro.md)
+
+| [▶ Autumn Maples (EN)](https://cyberaquarium.app/?scene=maple#scape) | [▶ Sunken City (EN)](https://cyberaquarium.app/?scene=ruins#scape) |
+| :--- | :--- |
+| [![Autumn Maples · Crapi koi](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/?scene=maple#scape) | [![Sunken City · Pești tropicali de recif](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/?scene=ruins#scape) |
+| Crapi koi | Pești tropicali de recif |
+
+[Galerie de acvarii · 12](GALLERY.ro.md)　·　[Toată galeria (EN)](https://cyberaquarium.app/gallery/)
+
+## [Imagini de fundal animate HD →](WALLPAPERS.ro.md)
+
+Alege o copertă pentru a previzualiza și descărca un fundal la **1920 × 1080 și 60 fps**. Fiecare fișier MP4 de 26 de secunde este fără sunet și destinat uzului personal.
+
+| [GILDED TIDE (EN)](https://cyberaquarium.app/wallpapers/arowana/blue-base-crossback/) | [WILDFIRE (EN)](https://cyberaquarium.app/wallpapers/arapaima/fire-tail-burst/) |
+| :--- | :--- |
+| [![GILDED TIDE · Arowana aurie cu reflexe albastre](https://cyberaquarium.app/wallpapers/s01/v05/en-640.webp)](https://cyberaquarium.app/wallpapers/arowana/blue-base-crossback/) | [![WILDFIRE · Arapaima cu coadă roșie](https://cyberaquarium.app/wallpapers/s01/v09/en-640.webp)](https://cyberaquarium.app/wallpapers/arapaima/fire-tail-burst/) |
+| Arowana aurie cu reflexe albastre · 44.5 MB | Arapaima cu coadă roșie · 40.2 MB |
+
+[Imagini de fundal animate HD · 8](WALLPAPERS.ro.md)　·　[Toate fundalurile animate (EN)](https://cyberaquarium.app/wallpapers/)
 
 ## Ce este inclus?
 

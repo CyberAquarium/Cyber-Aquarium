@@ -10,7 +10,7 @@ Taburkan sedikit pakan di sudut kiri desktop. Ikan terdekat akan berbalik lebih 
 
 [![Taburkan sedikit pakan ke aliran sungai di hutan dan lihat kawanan tetra kardinal berbalik mendekatinya.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ Tonton video 60 detik · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Galeri akuarium (EN)](https://cyberaquarium.app/gallery/)
+**[▶ Tonton video 60 detik · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Galeri akuarium](GALLERY.id.md) · [Wallpaper hidup HD](WALLPAPERS.id.md)
 
 ## Cara memberi makan ikan di wallpaper Windows
 
@@ -52,6 +52,26 @@ Cari ikan botana kuning di **Terumbu bermandikan cahaya**. Untuk menata karang s
 ## Bagaimana cara memasang hasil desain di desktop?
 
 Klik **Export scape**, lalu buka **Workshop → My scapes**. Periksa pratinjau, pilih **Apply to this tank**, lalu tambahkan ikan dari koleksi Anda.
+
+## [Galeri akuarium →](GALLERY.id.md)
+
+| [▶ Autumn Maples (EN)](https://cyberaquarium.app/?scene=maple#scape) | [▶ Sunken City (EN)](https://cyberaquarium.app/?scene=ruins#scape) |
+| :--- | :--- |
+| [![Autumn Maples · Ikan koi](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/?scene=maple#scape) | [![Sunken City · Ikan karang tropis](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/?scene=ruins#scape) |
+| Ikan koi | Ikan karang tropis |
+
+[Galeri akuarium · 12](GALLERY.id.md)　·　[Lihat seluruh galeri (EN)](https://cyberaquarium.app/gallery/)
+
+## [Wallpaper hidup HD →](WALLPAPERS.id.md)
+
+Pilih sampul untuk melihat pratinjau dan mengunduh wallpaper **1920 × 1080 pada 60 fps**. Setiap MP4 adalah video tanpa suara berdurasi 26 detik untuk desktop pribadi.
+
+| [GILDED TIDE (EN)](https://cyberaquarium.app/wallpapers/arowana/blue-base-crossback/) | [WILDFIRE (EN)](https://cyberaquarium.app/wallpapers/arapaima/fire-tail-burst/) |
+| :--- | :--- |
+| [![GILDED TIDE · Arwana emas bersisik biru](https://cyberaquarium.app/wallpapers/s01/v05/en-640.webp)](https://cyberaquarium.app/wallpapers/arowana/blue-base-crossback/) | [![WILDFIRE · Arapaima berekor merah](https://cyberaquarium.app/wallpapers/s01/v09/en-640.webp)](https://cyberaquarium.app/wallpapers/arapaima/fire-tail-burst/) |
+| Arwana emas bersisik biru · 44.5 MB | Arapaima berekor merah · 40.2 MB |
+
+[Wallpaper hidup HD · 8](WALLPAPERS.id.md)　·　[Semua wallpaper hidup (EN)](https://cyberaquarium.app/wallpapers/)
 
 ## Apa saja yang disertakan?
 

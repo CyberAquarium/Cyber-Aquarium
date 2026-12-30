@@ -10,7 +10,7 @@
 
 [![โรยอาหารลงในลำธารกลางป่า แล้วดูฝูงปลาคาร์ดินัลเตตราหันกลับมาว่ายเข้าหาอาหาร](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ ดูวิดีโอ 60 วินาที · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [แกลเลอรีตู้ปลา (EN)](https://cyberaquarium.app/gallery/)
+**[▶ ดูวิดีโอ 60 วินาที · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [แกลเลอรีตู้ปลา](GALLERY.th.md) · [วอลเปเปอร์เคลื่อนไหวแบบ HD](WALLPAPERS.th.md)
 
 ## วิธีให้อาหารปลาบนวอลเปเปอร์ Windows
 
@@ -52,6 +52,26 @@
 ## จะนำตู้ที่จัดเสร็จแล้วไปใช้บนเดสก์ท็อปได้อย่างไร
 
 เลือก **Export scape** แล้วเปิด **Workshop → My scapes** ดูตัวอย่างก่อนกด **Apply to this tank** จากนั้นเพิ่มปลาจากคอลเลกชันของคุณ
+
+## [แกลเลอรีตู้ปลา →](GALLERY.th.md)
+
+| [▶ Autumn Maples (EN)](https://cyberaquarium.app/?scene=maple#scape) | [▶ Sunken City (EN)](https://cyberaquarium.app/?scene=ruins#scape) |
+| :--- | :--- |
+| [![Autumn Maples · ปลาคาร์ป](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/?scene=maple#scape) | [![Sunken City · ปลาทะเลเขตร้อน](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/?scene=ruins#scape) |
+| ปลาคาร์ป | ปลาทะเลเขตร้อน |
+
+[แกลเลอรีตู้ปลา · 12](GALLERY.th.md)　·　[ดูแกลเลอรีทั้งหมด (EN)](https://cyberaquarium.app/gallery/)
+
+## [วอลเปเปอร์เคลื่อนไหวแบบ HD →](WALLPAPERS.th.md)
+
+แตะภาพปกเพื่อดูตัวอย่างและดาวน์โหลดวอลเปเปอร์ **1920 × 1080 ที่ 60 เฟรมต่อวินาที** แต่ละไฟล์เป็นวิดีโอ MP4 ไม่มีเสียง ความยาว 26 วินาที สำหรับเดสก์ท็อปส่วนตัว
+
+| [GILDED TIDE (EN)](https://cyberaquarium.app/wallpapers/arowana/blue-base-crossback/) | [WILDFIRE (EN)](https://cyberaquarium.app/wallpapers/arapaima/fire-tail-burst/) |
+| :--- | :--- |
+| [![GILDED TIDE · อะโรวาน่าทองพื้นน้ำเงิน](https://cyberaquarium.app/wallpapers/s01/v05/en-640.webp)](https://cyberaquarium.app/wallpapers/arowana/blue-base-crossback/) | [![WILDFIRE · อะราไพม่าหางแดง](https://cyberaquarium.app/wallpapers/s01/v09/en-640.webp)](https://cyberaquarium.app/wallpapers/arapaima/fire-tail-burst/) |
+| อะโรวาน่าทองพื้นน้ำเงิน · 44.5 MB | อะราไพม่าหางแดง · 40.2 MB |
+
+[วอลเปเปอร์เคลื่อนไหวแบบ HD · 8](WALLPAPERS.th.md)　·　[วอลเปเปอร์เคลื่อนไหวทั้งหมด (EN)](https://cyberaquarium.app/wallpapers/)
 
 ## ใช้งานฟรีได้แค่ไหน
 

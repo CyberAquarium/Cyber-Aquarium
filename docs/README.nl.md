@@ -10,7 +10,7 @@ Strooi wat voer links op je bureaublad. De dichtstbijzijnde vis keert als eerste
 
 [![Strooi wat voer in de bosbeek en kijk hoe de kardinaaltetra’s omkeren en eropaf zwemmen.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ Bekijk de video van 60 seconden · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Aquaria bekijken (EN)](https://cyberaquarium.app/gallery/)
+**[▶ Bekijk de video van 60 seconden · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Aquariumgalerij](GALLERY.nl.md) · [Bewegende HD-achtergronden](WALLPAPERS.nl.md)
 
 ## Zo voer je de vissen op je Windows-bureaublad
 
@@ -52,6 +52,26 @@ Zoek in **Zonovergoten rif** de gele doktersvis. Maak een **Aquarium**-project o
 ## Hoe krijg ik mijn ontwerp op het bureaublad?
 
 Kies **Export scape** en open **Workshop → My scapes**. Bekijk het voorbeeld en klik op **Apply to this tank**. Voeg daarna de vissen uit je eigen verzameling toe.
+
+## [Aquariumgalerij →](GALLERY.nl.md)
+
+| [▶ Autumn Maples (EN)](https://cyberaquarium.app/?scene=maple#scape) | [▶ Sunken City (EN)](https://cyberaquarium.app/?scene=ruins#scape) |
+| :--- | :--- |
+| [![Autumn Maples · Koi](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/?scene=maple#scape) | [![Sunken City · Tropische rifvissen](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/?scene=ruins#scape) |
+| Koi | Tropische rifvissen |
+
+[Aquariumgalerij · 12](GALLERY.nl.md)　·　[De volledige galerij (EN)](https://cyberaquarium.app/gallery/)
+
+## [Bewegende HD-achtergronden →](WALLPAPERS.nl.md)
+
+Kies een afbeelding om een achtergrond in **1920 × 1080 met 60 fps** te bekijken en te downloaden. Elke MP4 is een stille video van 26 seconden voor persoonlijk gebruik.
+
+| [GILDED TIDE (EN)](https://cyberaquarium.app/wallpapers/arowana/blue-base-crossback/) | [WILDFIRE (EN)](https://cyberaquarium.app/wallpapers/arapaima/fire-tail-burst/) |
+| :--- | :--- |
+| [![GILDED TIDE · Gouden arowana met blauwe gloed](https://cyberaquarium.app/wallpapers/s01/v05/en-640.webp)](https://cyberaquarium.app/wallpapers/arowana/blue-base-crossback/) | [![WILDFIRE · Arapaima met rode staart](https://cyberaquarium.app/wallpapers/s01/v09/en-640.webp)](https://cyberaquarium.app/wallpapers/arapaima/fire-tail-burst/) |
+| Gouden arowana met blauwe gloed · 44.5 MB | Arapaima met rode staart · 40.2 MB |
+
+[Bewegende HD-achtergronden · 8](WALLPAPERS.nl.md)　·　[Alle bewegende achtergronden (EN)](https://cyberaquarium.app/wallpapers/)
 
 ## Wat krijg je erbij?
 

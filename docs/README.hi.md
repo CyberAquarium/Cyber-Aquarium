@@ -10,7 +10,7 @@
 
 [![जंगल की धारा में थोड़ा सा दाना डालें और कार्डिनल टेट्रा मछलियों को मुड़कर उसकी ओर तैरते देखें।](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ एक मिनट का वीडियो देखें · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [एक्वेरियम गैलरी (EN)](https://cyberaquarium.app/gallery/)
+**[▶ एक मिनट का वीडियो देखें · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [एक्वेरियम गैलरी](GALLERY.hi.md) · [एचडी लाइव वॉलपेपर](WALLPAPERS.hi.md)
 
 ## Windows के लाइव वॉलपेपर पर मछलियों को दाना कैसे दें?
 
@@ -52,6 +52,26 @@
 ## अगर एक दिन दाना देना भूल जाएँ तो क्या होगा?
 
 मछलियाँ तैरती रहेंगी। आप जब चाहें उन्हें दाना देकर उनकी प्रतिक्रिया देख सकते हैं। हर दिन एक तय समय पर दाना देना ज़रूरी नहीं है।
+
+## [एक्वेरियम गैलरी →](GALLERY.hi.md)
+
+| [▶ Autumn Maples (EN)](https://cyberaquarium.app/?scene=maple#scape) | [▶ Sunken City (EN)](https://cyberaquarium.app/?scene=ruins#scape) |
+| :--- | :--- |
+| [![Autumn Maples · कोई कार्प](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/?scene=maple#scape) | [![Sunken City · उष्णकटिबंधीय रीफ़ की मछलियाँ](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/?scene=ruins#scape) |
+| कोई कार्प | उष्णकटिबंधीय रीफ़ की मछलियाँ |
+
+[एक्वेरियम गैलरी · 12](GALLERY.hi.md)　·　[पूरी गैलरी देखें (EN)](https://cyberaquarium.app/gallery/)
+
+## [एचडी लाइव वॉलपेपर →](WALLPAPERS.hi.md)
+
+कवर चुनकर **1920 × 1080 पर 60 फ़्रेम प्रति सेकंड** का वॉलपेपर देखें और डाउनलोड करें। हर MP4 फ़ाइल निजी डेस्कटॉप के लिए 26 सेकंड का बिना आवाज़ वाला वीडियो है।
+
+| [GILDED TIDE (EN)](https://cyberaquarium.app/wallpapers/arowana/blue-base-crossback/) | [WILDFIRE (EN)](https://cyberaquarium.app/wallpapers/arapaima/fire-tail-burst/) |
+| :--- | :--- |
+| [![GILDED TIDE · नीली चमक वाली सुनहरी एरोवाना](https://cyberaquarium.app/wallpapers/s01/v05/en-640.webp)](https://cyberaquarium.app/wallpapers/arowana/blue-base-crossback/) | [![WILDFIRE · लाल पूँछ वाली अरापाइमा](https://cyberaquarium.app/wallpapers/s01/v09/en-640.webp)](https://cyberaquarium.app/wallpapers/arapaima/fire-tail-burst/) |
+| नीली चमक वाली सुनहरी एरोवाना · 44.5 MB | लाल पूँछ वाली अरापाइमा · 40.2 MB |
+
+[एचडी लाइव वॉलपेपर · 8](WALLPAPERS.hi.md)　·　[सभी लाइव वॉलपेपर (EN)](https://cyberaquarium.app/wallpapers/)
 
 ## मुफ़्त में क्या मिलता है?
 

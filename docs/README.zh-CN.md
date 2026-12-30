@@ -10,7 +10,7 @@
 
 [![在林间溪谷撒下几粒鱼食，看宝莲灯鱼成群转身游来。](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ 看 60 秒实机短片 · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [看更多鱼缸](https://cyberaquarium.app/zh-CN/gallery/)
+**[▶ 看 60 秒实机短片 · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [实景鱼缸欣赏](GALLERY.zh-CN.md) · [高清动态壁纸](WALLPAPERS.zh-CN.md)
 
 ## 怎么在 Windows 桌面上喂鱼？
 
@@ -63,6 +63,26 @@
 ### 同一缸鱼，试试三个水层
 
 先投「浮水颗粒」，看看谁先游到水面。换「缓沉颗粒」，鱼食会在半水慢慢下沉。最后放一片「沉底藻片」，它会很快落在底砂上。想看一整群小鱼同时追食，可以试试「微粒群喂」。
+
+## [实景鱼缸欣赏 →](GALLERY.zh-CN.md)
+
+| [▶ 枫溪秋韵](https://cyberaquarium.app/zh-CN/?scene=maple#scape) | [▶ 沉没古城](https://cyberaquarium.app/zh-CN/?scene=ruins#scape) |
+| :--- | :--- |
+| [![枫溪秋韵 · 锦鲤](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/zh-CN/?scene=maple#scape) | [![沉没古城 · 热带海水鱼](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/zh-CN/?scene=ruins#scape) |
+| 锦鲤 | 热带海水鱼 |
+
+[实景鱼缸欣赏 · 12](GALLERY.zh-CN.md)　·　[浏览官网全部作品](https://cyberaquarium.app/zh-CN/gallery/)
+
+## [高清动态壁纸 →](WALLPAPERS.zh-CN.md)
+
+点开封面，就能在官网预览并下载 **1920 × 1080 · 60 帧/秒** 的高清动态壁纸。每段为 26 秒无声 MP4，供个人桌面使用。
+
+| [暗潮鎏金](https://cyberaquarium.app/zh-CN/wallpapers/arowana/blue-base-crossback/) | [烬海狂澜](https://cyberaquarium.app/zh-CN/wallpapers/arapaima/fire-tail-burst/) |
+| :--- | :--- |
+| [![暗潮鎏金 · 蓝底过背金龙](https://cyberaquarium.app/wallpapers/s01/v05/zh-CN-640.webp)](https://cyberaquarium.app/zh-CN/wallpapers/arowana/blue-base-crossback/) | [![烬海狂澜 · 黑底烈焰巨骨](https://cyberaquarium.app/wallpapers/s01/v09/zh-CN-640.webp)](https://cyberaquarium.app/zh-CN/wallpapers/arapaima/fire-tail-burst/) |
+| 蓝底过背金龙 · 44.5 MB | 黑底烈焰巨骨 · 40.2 MB |
+
+[高清动态壁纸 · 8](WALLPAPERS.zh-CN.md)　·　[浏览全部动态壁纸](https://cyberaquarium.app/zh-CN/wallpapers/)
 
 ## 第一缸里有什么？
 

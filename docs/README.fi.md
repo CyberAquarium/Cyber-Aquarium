@@ -10,7 +10,7 @@ Pudota vähän ruokaa työpöydän vasempaan reunaan. Lähin kala kääntyy ensi
 
 [![Ripottele metsäpuroon hiukan ruokaa ja katso, miten kardinaalitetrojen parvi kääntyy sitä kohti.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ Katso minuutin esittely · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Akvaariogalleria (EN)](https://cyberaquarium.app/gallery/)
+**[▶ Katso minuutin esittely · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Akvaariogalleria](GALLERY.fi.md) · [Elävät HD-taustakuvat](WALLPAPERS.fi.md)
 
 ## Näin ruokit kaloja Windowsin työpöydällä
 
@@ -52,6 +52,26 @@ Etsi keltavälskäri videolta **Aurinkoinen riutta**. Luo koralleja varten **Aqu
 ## Mitä tapahtuu, jos unohdan ruokkia kalat?
 
 Kalat jatkavat uintiaan. Voit ruokkia niitä silloin, kun haluat nähdä niiden reagoivan ruokaan. Päivittäistä ruokinta-aikataulua ei tarvita.
+
+## [Akvaariogalleria →](GALLERY.fi.md)
+
+| [▶ Autumn Maples (EN)](https://cyberaquarium.app/?scene=maple#scape) | [▶ Sunken City (EN)](https://cyberaquarium.app/?scene=ruins#scape) |
+| :--- | :--- |
+| [![Autumn Maples · Koikarppeja](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/?scene=maple#scape) | [![Sunken City · Trooppisia riuttakaloja](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/?scene=ruins#scape) |
+| Koikarppeja | Trooppisia riuttakaloja |
+
+[Akvaariogalleria · 12](GALLERY.fi.md)　·　[Koko galleria (EN)](https://cyberaquarium.app/gallery/)
+
+## [Elävät HD-taustakuvat →](WALLPAPERS.fi.md)
+
+Valitse kuva, niin voit esikatsella ja ladata taustakuvan tarkkuudella **1920 × 1080 ja 60 kuvaa sekunnissa**. Jokainen MP4 on 26 sekunnin äänetön video henkilökohtaiseen käyttöön.
+
+| [GILDED TIDE (EN)](https://cyberaquarium.app/wallpapers/arowana/blue-base-crossback/) | [WILDFIRE (EN)](https://cyberaquarium.app/wallpapers/arapaima/fire-tail-burst/) |
+| :--- | :--- |
+| [![GILDED TIDE · Sinisenä hohtava kulta-arowana](https://cyberaquarium.app/wallpapers/s01/v05/en-640.webp)](https://cyberaquarium.app/wallpapers/arowana/blue-base-crossback/) | [![WILDFIRE · Punapyrstöinen arapaima](https://cyberaquarium.app/wallpapers/s01/v09/en-640.webp)](https://cyberaquarium.app/wallpapers/arapaima/fire-tail-burst/) |
+| Sinisenä hohtava kulta-arowana · 44.5 MB | Punapyrstöinen arapaima · 40.2 MB |
+
+[Elävät HD-taustakuvat · 8](WALLPAPERS.fi.md)　·　[Kaikki elävät taustakuvat (EN)](https://cyberaquarium.app/wallpapers/)
 
 ## Mitä pakettiin kuuluu?
 

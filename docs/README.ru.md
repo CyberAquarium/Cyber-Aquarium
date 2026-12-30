@@ -10,7 +10,7 @@
 
 [![Бросьте немного корма в лесной ручей и посмотрите, как красные неоны развернутся и поплывут к нему.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ Посмотреть ролик за минуту · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Галерея аквариумов](https://cyberaquarium.app/ru/gallery/)
+**[▶ Посмотреть ролик за минуту · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Галерея аквариумов](GALLERY.ru.md) · [Живые обои в HD](WALLPAPERS.ru.md)
 
 ## Как кормить рыбок на живых обоях Windows
 
@@ -52,6 +52,26 @@
 ## Как перенести готовый пейзаж на рабочий стол?
 
 Нажмите **Export scape**, откройте **Workshop → My scapes** и проверьте результат в окне предпросмотра. Нажмите **Apply to this tank** и добавьте рыбок из своей коллекции.
+
+## [Галерея аквариумов →](GALLERY.ru.md)
+
+| [▶ Осенние клёны](https://cyberaquarium.app/ru/?scene=maple#scape) | [▶ Затонувший город](https://cyberaquarium.app/ru/?scene=ruins#scape) |
+| :--- | :--- |
+| [![Осенние клёны · Карпы кои](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/ru/?scene=maple#scape) | [![Затонувший город · Тропические рифовые рыбы](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/ru/?scene=ruins#scape) |
+| Карпы кои | Тропические рифовые рыбы |
+
+[Галерея аквариумов · 12](GALLERY.ru.md)　·　[Вся галерея на сайте](https://cyberaquarium.app/ru/gallery/)
+
+## [Живые обои в HD →](WALLPAPERS.ru.md)
+
+Нажмите на обложку, чтобы посмотреть и скачать обои в **1920 × 1080 при 60 кадрах в секунду**. Каждый ролик MP4 длится 26 секунд, записан без звука и предназначен для личного использования.
+
+| [Золотая волна](https://cyberaquarium.app/ru/wallpapers/arowana/blue-base-crossback/) | [Вспышка](https://cyberaquarium.app/ru/wallpapers/arapaima/fire-tail-burst/) |
+| :--- | :--- |
+| [![Золотая волна · Золотая арована с синей чешуёй](https://cyberaquarium.app/wallpapers/s01/v05/ru-640.webp)](https://cyberaquarium.app/ru/wallpapers/arowana/blue-base-crossback/) | [![Вспышка · Краснохвостая арапаима](https://cyberaquarium.app/wallpapers/s01/v09/ru-640.webp)](https://cyberaquarium.app/ru/wallpapers/arapaima/fire-tail-burst/) |
+| Золотая арована с синей чешуёй · 44.5 MB | Краснохвостая арапаима · 40.2 MB |
+
+[Живые обои в HD · 8](WALLPAPERS.ru.md)　·　[Все живые обои](https://cyberaquarium.app/ru/wallpapers/)
 
 ## Что входит в бесплатную версию?
 

@@ -10,7 +10,7 @@ Letakkan akuarium kecil di sebelah dokumen semasa bekerja. Apabila berehat, papa
 
 [![Taburkan sedikit makanan ke dalam anak sungai di hutan dan lihat kawanan tetra kardinal berpatah balik ke arah makanan.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ Tonton video 60 saat · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Galeri akuarium (EN)](https://cyberaquarium.app/gallery/)
+**[▶ Tonton video 60 saat · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Galeri akuarium](GALLERY.ms.md) · [Kertas dinding hidup HD](WALLPAPERS.ms.md)
 
 ## Cara memaparkan akuarium kecil pada desktop Windows
 
@@ -52,6 +52,26 @@ Cari ikan tang kuning dalam **Terumbu disinari mentari**. Untuk menyusun karang 
 ## Bagaimana jika saya terlupa memberi makan ikan?
 
 Ikan akan terus berenang. Anda boleh memberi makan pada bila-bila masa untuk melihat tindak balasnya tanpa perlu mengikut jadual harian.
+
+## [Galeri akuarium →](GALLERY.ms.md)
+
+| [▶ Autumn Maples (EN)](https://cyberaquarium.app/?scene=maple#scape) | [▶ Sunken City (EN)](https://cyberaquarium.app/?scene=ruins#scape) |
+| :--- | :--- |
+| [![Autumn Maples · Ikan koi](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/?scene=maple#scape) | [![Sunken City · Ikan terumbu tropika](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/?scene=ruins#scape) |
+| Ikan koi | Ikan terumbu tropika |
+
+[Galeri akuarium · 12](GALLERY.ms.md)　·　[Lihat seluruh galeri (EN)](https://cyberaquarium.app/gallery/)
+
+## [Kertas dinding hidup HD →](WALLPAPERS.ms.md)
+
+Pilih imej untuk melihat pratonton dan memuat turun kertas dinding **1920 × 1080 pada 60 fps**. Setiap MP4 ialah video tanpa suara sepanjang 26 saat untuk kegunaan peribadi pada desktop.
+
+| [GILDED TIDE (EN)](https://cyberaquarium.app/wallpapers/arowana/blue-base-crossback/) | [WILDFIRE (EN)](https://cyberaquarium.app/wallpapers/arapaima/fire-tail-burst/) |
+| :--- | :--- |
+| [![GILDED TIDE · Arowana emas berkilau biru](https://cyberaquarium.app/wallpapers/s01/v05/en-640.webp)](https://cyberaquarium.app/wallpapers/arowana/blue-base-crossback/) | [![WILDFIRE · Arapaima berekor merah](https://cyberaquarium.app/wallpapers/s01/v09/en-640.webp)](https://cyberaquarium.app/wallpapers/arapaima/fire-tail-burst/) |
+| Arowana emas berkilau biru · 44.5 MB | Arapaima berekor merah · 40.2 MB |
+
+[Kertas dinding hidup HD · 8](WALLPAPERS.ms.md)　·　[Semua kertas dinding hidup (EN)](https://cyberaquarium.app/wallpapers/)
 
 ## Apakah yang disertakan?
 

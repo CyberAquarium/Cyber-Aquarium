@@ -10,7 +10,7 @@ Rắc một ít thức ăn ở góc trái màn hình. Con cá ở gần nhất s
 
 [![Thả một ít thức ăn xuống con suối trong rừng và ngắm đàn cá neon vua đổi hướng bơi tới.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ Xem video 60 giây · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Thư viện bể cá (EN)](https://cyberaquarium.app/gallery/)
+**[▶ Xem video 60 giây · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Thư viện bể cá](GALLERY.vi.md) · [Hình nền động HD](WALLPAPERS.vi.md)
 
 ## Cách cho cá ăn trên hình nền động Windows
 
@@ -52,6 +52,26 @@ Tìm cá đuôi gai vàng trong **Rạn san hô ngập nắng**. Để tự xế
 ## Làm sao đưa bố cục vừa tạo lên màn hình nền?
 
 Chọn **Export scape**, mở **Workshop → My scapes** và xem trước bố cục. Nhấn **Apply to this tank** rồi thêm cá từ bộ sưu tập của bạn.
+
+## [Thư viện bể cá →](GALLERY.vi.md)
+
+| [▶ Autumn Maples (EN)](https://cyberaquarium.app/?scene=maple#scape) | [▶ Sunken City (EN)](https://cyberaquarium.app/?scene=ruins#scape) |
+| :--- | :--- |
+| [![Autumn Maples · Cá koi](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/?scene=maple#scape) | [![Sunken City · Cá rạn san hô nhiệt đới](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/?scene=ruins#scape) |
+| Cá koi | Cá rạn san hô nhiệt đới |
+
+[Thư viện bể cá · 12](GALLERY.vi.md)　·　[Xem toàn bộ thư viện (EN)](https://cyberaquarium.app/gallery/)
+
+## [Hình nền động HD →](WALLPAPERS.vi.md)
+
+Chọn ảnh bìa để xem trước và tải hình nền **1920 × 1080 ở tốc độ 60 khung hình/giây**. Mỗi tệp MP4 là một video không âm thanh dài 26 giây dành cho máy tính cá nhân.
+
+| [GILDED TIDE (EN)](https://cyberaquarium.app/wallpapers/arowana/blue-base-crossback/) | [WILDFIRE (EN)](https://cyberaquarium.app/wallpapers/arapaima/fire-tail-burst/) |
+| :--- | :--- |
+| [![GILDED TIDE · Cá rồng vàng nền xanh](https://cyberaquarium.app/wallpapers/s01/v05/en-640.webp)](https://cyberaquarium.app/wallpapers/arowana/blue-base-crossback/) | [![WILDFIRE · Cá hải tượng đuôi đỏ](https://cyberaquarium.app/wallpapers/s01/v09/en-640.webp)](https://cyberaquarium.app/wallpapers/arapaima/fire-tail-burst/) |
+| Cá rồng vàng nền xanh · 44.5 MB | Cá hải tượng đuôi đỏ · 40.2 MB |
+
+[Hình nền động HD · 8](WALLPAPERS.vi.md)　·　[Tất cả hình nền động (EN)](https://cyberaquarium.app/wallpapers/)
 
 ## Bản miễn phí có gì?
 

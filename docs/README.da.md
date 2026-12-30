@@ -10,7 +10,7 @@ Lad et lille akvarium stå ved siden af dit dokument. Når du holder pause, kan 
 
 [![Drys lidt foder i skovbækken, og se de røde neonfisk vende om og svømme hen til maden.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ Se filmen på 60 sekunder · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Akvariegalleri (EN)](https://cyberaquarium.app/gallery/)
+**[▶ Se filmen på 60 sekunder · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Akvariegalleri](GALLERY.da.md) · [Levende baggrunde i HD](WALLPAPERS.da.md)
 
 ## Sådan får du et lille akvarium på skrivebordet
 
@@ -52,6 +52,26 @@ Find den gule kirurgfisk i **Solbeskinnet rev**. Opret et **Aquarium**-projekt f
 ## Hvordan mindsker jeg belastningen på grafikkortet?
 
 Sænk først billedhastigheden i indstillingerne, og se, om fiskene stadig bevæger sig jævnt. Du kan også sænke grafikkvaliteten eller vælge færre fisk.
+
+## [Akvariegalleri →](GALLERY.da.md)
+
+| [▶ Autumn Maples (EN)](https://cyberaquarium.app/?scene=maple#scape) | [▶ Sunken City (EN)](https://cyberaquarium.app/?scene=ruins#scape) |
+| :--- | :--- |
+| [![Autumn Maples · Koi](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/?scene=maple#scape) | [![Sunken City · Tropiske revfisk](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/?scene=ruins#scape) |
+| Koi | Tropiske revfisk |
+
+[Akvariegalleri · 12](GALLERY.da.md)　·　[Hele galleriet (EN)](https://cyberaquarium.app/gallery/)
+
+## [Levende baggrunde i HD →](WALLPAPERS.da.md)
+
+Vælg et billede for at se og hente en baggrund i **1920 × 1080 med 60 billeder i sekundet**. Hver MP4 er en lydløs video på 26 sekunder til personlig brug.
+
+| [GILDED TIDE (EN)](https://cyberaquarium.app/wallpapers/arowana/blue-base-crossback/) | [WILDFIRE (EN)](https://cyberaquarium.app/wallpapers/arapaima/fire-tail-burst/) |
+| :--- | :--- |
+| [![GILDED TIDE · Gylden arowana med blåt skær](https://cyberaquarium.app/wallpapers/s01/v05/en-640.webp)](https://cyberaquarium.app/wallpapers/arowana/blue-base-crossback/) | [![WILDFIRE · Arapaima med rød halefinne](https://cyberaquarium.app/wallpapers/s01/v09/en-640.webp)](https://cyberaquarium.app/wallpapers/arapaima/fire-tail-burst/) |
+| Gylden arowana med blåt skær · 44.5 MB | Arapaima med rød halefinne · 40.2 MB |
+
+[Levende baggrunde i HD · 8](WALLPAPERS.da.md)　·　[Alle levende baggrunde (EN)](https://cyberaquarium.app/wallpapers/)
 
 ## Hvad følger med?
 

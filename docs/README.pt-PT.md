@@ -10,7 +10,7 @@ Coloque um aquário pequeno ao lado do documento em que está a trabalhar. Quand
 
 [![Deite um pouco de comida no ribeiro da floresta e veja os tetras-cardinais darem meia-volta para a apanhar.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ Ver o vídeo de 60 s · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Galeria de aquários (BR)](https://cyberaquarium.app/pt/gallery/)
+**[▶ Ver o vídeo de 60 s · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Galeria de aquários](GALLERY.pt-PT.md) · [Fundos de ecrã animados em HD](WALLPAPERS.pt-PT.md)
 
 ## Como manter o aquário à vista no Windows
 
@@ -52,6 +52,26 @@ Procure o cirurgião-amarelo em **Recife ensolarado**. Para colocar os corais, c
 ## Como posso reduzir o esforço da placa gráfica?
 
 Nas definições, reduza primeiro a taxa de fotogramas e observe o movimento dos peixes. Se necessário, baixe a qualidade gráfica ou use um cardume mais pequeno.
+
+## [Galeria de aquários →](GALLERY.pt-PT.md)
+
+| [▶ Bordos de outono (BR)](https://cyberaquarium.app/pt/?scene=maple#scape) | [▶ Cidade submersa (BR)](https://cyberaquarium.app/pt/?scene=ruins#scape) |
+| :--- | :--- |
+| [![Bordos de outono · Carpas koi](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/pt/?scene=maple#scape) | [![Cidade submersa · Peixes tropicais de recife](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/pt/?scene=ruins#scape) |
+| Carpas koi | Peixes tropicais de recife |
+
+[Galeria de aquários · 12](GALLERY.pt-PT.md)　·　[Ver toda a galeria (BR)](https://cyberaquarium.app/pt/gallery/)
+
+## [Fundos de ecrã animados em HD →](WALLPAPERS.pt-PT.md)
+
+Escolha uma capa para pré-visualizar e transferir o fundo de ecrã em **1920 × 1080 a 60 fps**. Cada MP4 é um vídeo sem som de 26 segundos para uso pessoal no computador.
+
+| [Maré dourada (BR)](https://cyberaquarium.app/pt/wallpapers/arowana/blue-base-crossback/) | [Labareda (BR)](https://cyberaquarium.app/pt/wallpapers/arapaima/fire-tail-burst/) |
+| :--- | :--- |
+| [![Maré dourada · Aruanã dourado de base azul](https://cyberaquarium.app/wallpapers/s01/v05/pt-640.webp)](https://cyberaquarium.app/pt/wallpapers/arowana/blue-base-crossback/) | [![Labareda · Pirarucu de cauda vermelha](https://cyberaquarium.app/wallpapers/s01/v09/pt-640.webp)](https://cyberaquarium.app/pt/wallpapers/arapaima/fire-tail-burst/) |
+| Aruanã dourado de base azul · 44.5 MB | Pirarucu de cauda vermelha · 40.2 MB |
+
+[Fundos de ecrã animados em HD · 8](WALLPAPERS.pt-PT.md)　·　[Todos os fundos animados (BR)](https://cyberaquarium.app/pt/wallpapers/)
 
 ## O que está incluído?
 

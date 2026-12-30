@@ -12,7 +12,7 @@
 
 [![انثر قليلًا من الطعام في جدول الغابة وراقب أسماك تترا الكاردينال وهي تستدير وتتجه نحوه.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ شاهد العرض في دقيقة · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [معرض الأحواض (EN)](https://cyberaquarium.app/gallery/)
+**[▶ شاهد العرض في دقيقة · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [معرض أحواض الأسماك](GALLERY.ar.md) · [خلفيات متحركة عالية الدقة](WALLPAPERS.ar.md)
 
 ## كيف تطعم الأسماك على سطح مكتب Windows؟
 
@@ -54,6 +54,26 @@
 ## كيف أستخدم التصميم على سطح المكتب؟
 
 اختر **Export scape** ثم افتح **Workshop** وانتقل إلى **My scapes**. عاين التصميم واضغط على **Apply to this tank** ثم أضف الأسماك من مجموعتك.
+
+## [معرض أحواض الأسماك →](GALLERY.ar.md)
+
+| [▶ Autumn Maples (EN)](https://cyberaquarium.app/?scene=maple#scape) | [▶ Sunken City (EN)](https://cyberaquarium.app/?scene=ruins#scape) |
+| :--- | :--- |
+| [![Autumn Maples · أسماك كوي](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/?scene=maple#scape) | [![Sunken City · أسماك الشعاب الاستوائية](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/?scene=ruins#scape) |
+| أسماك كوي | أسماك الشعاب الاستوائية |
+
+[معرض أحواض الأسماك · 12](GALLERY.ar.md)　·　[المعرض الكامل (EN)](https://cyberaquarium.app/gallery/)
+
+## [خلفيات متحركة عالية الدقة →](WALLPAPERS.ar.md)
+
+اختر الغلاف لمعاينة الخلفية وتنزيلها بدقة **1920 × 1080 وبمعدل 60 إطارًا في الثانية**. كل ملف MP4 هو مقطع صامت مدته 26 ثانية للاستخدام الشخصي على سطح المكتب.
+
+| [GILDED TIDE (EN)](https://cyberaquarium.app/wallpapers/arowana/blue-base-crossback/) | [WILDFIRE (EN)](https://cyberaquarium.app/wallpapers/arapaima/fire-tail-burst/) |
+| :--- | :--- |
+| [![GILDED TIDE · أروانا ذهبية بلمعان أزرق](https://cyberaquarium.app/wallpapers/s01/v05/en-640.webp)](https://cyberaquarium.app/wallpapers/arowana/blue-base-crossback/) | [![WILDFIRE · أرابيما حمراء الذيل](https://cyberaquarium.app/wallpapers/s01/v09/en-640.webp)](https://cyberaquarium.app/wallpapers/arapaima/fire-tail-burst/) |
+| أروانا ذهبية بلمعان أزرق · 44.5 MB | أرابيما حمراء الذيل · 40.2 MB |
+
+[خلفيات متحركة عالية الدقة · 8](WALLPAPERS.ar.md)　·　[كل الخلفيات المتحركة (EN)](https://cyberaquarium.app/wallpapers/)
 
 ## ماذا تتضمن النسخة المجانية؟
 

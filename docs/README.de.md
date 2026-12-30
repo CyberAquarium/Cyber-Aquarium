@@ -10,7 +10,7 @@ Ein paar Flocken am linken Bildschirmrand genügen und schon dreht der erste Fis
 
 [![Streue etwas Futter in den Waldbach und sieh zu, wie die Roten Neons kehrtmachen und darauf zuschwimmen.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ 60-Sekunden-Video · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Aquarien ansehen](https://cyberaquarium.app/de/gallery/)
+**[▶ 60-Sekunden-Video · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Aquariengalerie](GALLERY.de.md) · [HD-Live-Hintergründe](WALLPAPERS.de.md)
 
 ## So fütterst du die Fische auf dem Windows-Desktop
 
@@ -52,6 +52,26 @@ Suche im **Korallenriff** den gelben Doktorfisch. Für ein eigenes Riff legst du
 ## Wie übernehme ich den Entwurf in mein Becken?
 
 Wähle **Aquascape exportieren**. Öffne in der Werkstatt **Meine Aquascapes**, prüfe die Vorschau und klicke auf **Auf dieses Becken anwenden**. Fische aus der Vorschau kannst du anschließend aus deiner Sammlung hinzufügen.
+
+## [Aquariengalerie →](GALLERY.de.md)
+
+| [▶ Herbstahorn](https://cyberaquarium.app/de/?scene=maple#scape) | [▶ Versunkene Stadt](https://cyberaquarium.app/de/?scene=ruins#scape) |
+| :--- | :--- |
+| [![Herbstahorn · Koi](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/de/?scene=maple#scape) | [![Versunkene Stadt · Tropische Rifffische](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/de/?scene=ruins#scape) |
+| Koi | Tropische Rifffische |
+
+[Aquariengalerie · 12](GALLERY.de.md)　·　[Zur vollständigen Galerie](https://cyberaquarium.app/de/gallery/)
+
+## [HD-Live-Hintergründe →](WALLPAPERS.de.md)
+
+Wähle ein Bild für die Vorschau und den Download in **1920 × 1080 bei 60 Bildern pro Sekunde**. Jede stumme MP4-Datei dauert 26 Sekunden und ist für deinen privaten Desktop gedacht.
+
+| [Goldene Flut](https://cyberaquarium.app/de/wallpapers/arowana/blue-base-crossback/) | [Flammenstoß](https://cyberaquarium.app/de/wallpapers/arapaima/fire-tail-burst/) |
+| :--- | :--- |
+| [![Goldene Flut · Goldarowana mit blauem Grund](https://cyberaquarium.app/wallpapers/s01/v05/de-640.webp)](https://cyberaquarium.app/de/wallpapers/arowana/blue-base-crossback/) | [![Flammenstoß · Arapaima mit rotem Schwanz](https://cyberaquarium.app/wallpapers/s01/v09/de-640.webp)](https://cyberaquarium.app/de/wallpapers/arapaima/fire-tail-burst/) |
+| Goldarowana mit blauem Grund · 44.5 MB | Arapaima mit rotem Schwanz · 40.2 MB |
+
+[HD-Live-Hintergründe · 8](WALLPAPERS.de.md)　·　[Alle Live-Hintergründe](https://cyberaquarium.app/de/wallpapers/)
 
 ## Was ist enthalten?
 

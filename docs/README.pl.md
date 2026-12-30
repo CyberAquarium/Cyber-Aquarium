@@ -10,7 +10,7 @@ Wrzuć odrobinę pokarmu przy lewej krawędzi pulpitu. Najpierw zawróci ryba, k
 
 [![Wrzuć odrobinę pokarmu do leśnego potoku i zobacz, jak neony czerwone zawracają i płyną w jego stronę.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ Obejrzyj minutowy film · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Galeria akwariów](https://cyberaquarium.app/pl/gallery/)
+**[▶ Obejrzyj minutowy film · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Galeria akwariów](GALLERY.pl.md) · [Animowane tapety HD](WALLPAPERS.pl.md)
 
 ## Jak karmić ryby na animowanej tapecie w Windows?
 
@@ -52,6 +52,26 @@ Znajdź żółtego pokolca w filmie **Słoneczna rafa**. Aby rozmieścić koralo
 ## Jak przenieść gotową aranżację na pulpit?
 
 Wybierz **Export scape**, a następnie **Workshop → My scapes**. Sprawdź podgląd, kliknij **Apply to this tank** i dodaj ryby z własnej kolekcji.
+
+## [Galeria akwariów →](GALLERY.pl.md)
+
+| [▶ Jesienne klony](https://cyberaquarium.app/pl/?scene=maple#scape) | [▶ Zatopione miasto](https://cyberaquarium.app/pl/?scene=ruins#scape) |
+| :--- | :--- |
+| [![Jesienne klony · Karpie koi](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/pl/?scene=maple#scape) | [![Zatopione miasto · Tropikalne ryby rafowe](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/pl/?scene=ruins#scape) |
+| Karpie koi | Tropikalne ryby rafowe |
+
+[Galeria akwariów · 12](GALLERY.pl.md)　·　[Pełna galeria](https://cyberaquarium.app/pl/gallery/)
+
+## [Animowane tapety HD →](WALLPAPERS.pl.md)
+
+Wybierz okładkę, aby obejrzeć i pobrać tapetę w **1920 × 1080 przy 60 kl./s**. Każdy plik MP4 to 26 sekund filmu bez dźwięku do użytku osobistego.
+
+| [Złoty przypływ](https://cyberaquarium.app/pl/wallpapers/arowana/blue-base-crossback/) | [Płomień](https://cyberaquarium.app/pl/wallpapers/arapaima/fire-tail-burst/) |
+| :--- | :--- |
+| [![Złoty przypływ · Złota arowana o niebieskich łuskach](https://cyberaquarium.app/wallpapers/s01/v05/pl-640.webp)](https://cyberaquarium.app/pl/wallpapers/arowana/blue-base-crossback/) | [![Płomień · Arapaima z czerwonym ogonem](https://cyberaquarium.app/wallpapers/s01/v09/pl-640.webp)](https://cyberaquarium.app/pl/wallpapers/arapaima/fire-tail-burst/) |
+| Złota arowana o niebieskich łuskach · 44.5 MB | Arapaima z czerwonym ogonem · 40.2 MB |
+
+[Animowane tapety HD · 8](WALLPAPERS.pl.md)　·　[Wszystkie animowane tapety](https://cyberaquarium.app/pl/wallpapers/)
 
 ## Co zawiera wersja bezpłatna?
 

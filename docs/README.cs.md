@@ -10,7 +10,7 @@ Vhoďte trochu krmiva k levému okraji plochy. Nejbližší rybka se otočí jak
 
 [![Nasypte do lesního potoka trochu krmiva a sledujte, jak se za ním otočí hejno neonek červených.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ Minutová ukázka · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Galerie akvárií (EN)](https://cyberaquarium.app/gallery/)
+**[▶ Minutová ukázka · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Galerie akvárií](GALLERY.cs.md) · [Živé tapety v HD](WALLPAPERS.cs.md)
 
 ## Jak krmit rybky na živé tapetě ve Windows
 
@@ -52,6 +52,26 @@ Najděte bodloka žlutého ve videu **Prosluněný útes**. Pro vlastní útes z
 ## Co když zapomenu rybky nakrmit?
 
 Rybky dál plavou. Krmit je můžete kdykoli, když chcete pozorovat jejich reakci. Žádný denní rozvrh nemusíte dodržovat.
+
+## [Galerie akvárií →](GALLERY.cs.md)
+
+| [▶ Autumn Maples (EN)](https://cyberaquarium.app/?scene=maple#scape) | [▶ Sunken City (EN)](https://cyberaquarium.app/?scene=ruins#scape) |
+| :--- | :--- |
+| [![Autumn Maples · Kapři koi](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/?scene=maple#scape) | [![Sunken City · Tropické útesové ryby](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/?scene=ruins#scape) |
+| Kapři koi | Tropické útesové ryby |
+
+[Galerie akvárií · 12](GALLERY.cs.md)　·　[Celá galerie (EN)](https://cyberaquarium.app/gallery/)
+
+## [Živé tapety v HD →](WALLPAPERS.cs.md)
+
+Kliknutím na náhled si tapetu prohlédnete a stáhnete v rozlišení **1920 × 1080 při 60 snímcích za sekundu**. Každé MP4 je tiché video o délce 26 sekund pro osobní použití.
+
+| [GILDED TIDE (EN)](https://cyberaquarium.app/wallpapers/arowana/blue-base-crossback/) | [WILDFIRE (EN)](https://cyberaquarium.app/wallpapers/arapaima/fire-tail-burst/) |
+| :--- | :--- |
+| [![GILDED TIDE · Zlatá arowana s modrým leskem](https://cyberaquarium.app/wallpapers/s01/v05/en-640.webp)](https://cyberaquarium.app/wallpapers/arowana/blue-base-crossback/) | [![WILDFIRE · Arapaima s rudým ocasem](https://cyberaquarium.app/wallpapers/s01/v09/en-640.webp)](https://cyberaquarium.app/wallpapers/arapaima/fire-tail-burst/) |
+| Zlatá arowana s modrým leskem · 44.5 MB | Arapaima s rudým ocasem · 40.2 MB |
+
+[Živé tapety v HD · 8](WALLPAPERS.cs.md)　·　[Všechny živé tapety (EN)](https://cyberaquarium.app/wallpapers/)
 
 ## Co je součástí aplikace?
 

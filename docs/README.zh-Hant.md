@@ -10,7 +10,7 @@
 
 [![在林間溪谷撒下幾顆飼料，看紅蓮燈魚成群轉身游來。](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ 觀看 60 秒示範 · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [水族箱圖集（簡中）](https://cyberaquarium.app/zh-CN/gallery/)
+**[▶ 觀看 60 秒示範 · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [水族造景欣賞](GALLERY.zh-Hant.md) · [高畫質動態桌布](WALLPAPERS.zh-Hant.md)
 
 ## 如何把水族箱設成 Windows 動態桌布？
 
@@ -52,6 +52,26 @@
 ## 為什麼匯出造景後，預覽時的魚不見了？
 
 預覽魚群只用來看構圖。先在工坊套用匯出的造景，再從自己的魚隻清單按「+」加入想養的魚。
+
+## [水族造景欣賞 →](GALLERY.zh-Hant.md)
+
+| [▶ 楓溪秋韻（簡中）](https://cyberaquarium.app/zh-CN/?scene=maple#scape) | [▶ 沉沒古城（簡中）](https://cyberaquarium.app/zh-CN/?scene=ruins#scape) |
+| :--- | :--- |
+| [![楓溪秋韻 · 錦鯉](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/zh-CN/?scene=maple#scape) | [![沉沒古城 · 熱帶海水魚](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/zh-CN/?scene=ruins#scape) |
+| 錦鯉 | 熱帶海水魚 |
+
+[水族造景欣賞 · 12](GALLERY.zh-Hant.md)　·　[瀏覽官網所有作品（簡中）](https://cyberaquarium.app/zh-CN/gallery/)
+
+## [高畫質動態桌布 →](WALLPAPERS.zh-Hant.md)
+
+點選封面，即可在官網預覽並下載 **1920 × 1080 · 每秒 60 格** 的高畫質動態桌布。每段都是 26 秒的無聲 MP4，供個人桌面使用。
+
+| [暗潮鎏金（簡中）](https://cyberaquarium.app/zh-CN/wallpapers/arowana/blue-base-crossback/) | [燼海狂瀾（簡中）](https://cyberaquarium.app/zh-CN/wallpapers/arapaima/fire-tail-burst/) |
+| :--- | :--- |
+| [![暗潮鎏金 · 藍底過背金龍](https://cyberaquarium.app/wallpapers/s01/v05/zh-CN-640.webp)](https://cyberaquarium.app/zh-CN/wallpapers/arowana/blue-base-crossback/) | [![燼海狂瀾 · 黑底紅尾巨骨舌魚](https://cyberaquarium.app/wallpapers/s01/v09/zh-CN-640.webp)](https://cyberaquarium.app/zh-CN/wallpapers/arapaima/fire-tail-burst/) |
+| 藍底過背金龍 · 44.5 MB | 黑底紅尾巨骨舌魚 · 40.2 MB |
+
+[高畫質動態桌布 · 8](WALLPAPERS.zh-Hant.md)　·　[瀏覽所有動態桌布（簡中）](https://cyberaquarium.app/zh-CN/wallpapers/)
 
 ## 免費版包含哪些內容？
 

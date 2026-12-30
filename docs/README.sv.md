@@ -10,7 +10,7 @@ Släpp lite foder i ena hörnet av skrivbordet. Fisken närmast maten vänder f�
 
 [![Strö lite foder i skogsbäcken och se hur kardinaltetrorna vänder och simmar mot maten.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ Se filmen på 60 sekunder · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Akvariegalleri (EN)](https://cyberaquarium.app/gallery/)
+**[▶ Se filmen på 60 sekunder · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Akvariegalleri](GALLERY.sv.md) · [Levande bakgrunder i HD](WALLPAPERS.sv.md)
 
 ## Så matar du fiskarna på skrivbordet i Windows
 
@@ -52,6 +52,26 @@ Leta upp den gula kirurgfisken i **Solbelyst rev**. Skapa ett **Aquarium**-proje
 ## Måste jag mata fiskarna varje dag?
 
 Fiskarna fortsätter att simma när du är borta. Mata dem när du vill se hur de reagerar. Du behöver inte följa ett schema.
+
+## [Akvariegalleri →](GALLERY.sv.md)
+
+| [▶ Autumn Maples (EN)](https://cyberaquarium.app/?scene=maple#scape) | [▶ Sunken City (EN)](https://cyberaquarium.app/?scene=ruins#scape) |
+| :--- | :--- |
+| [![Autumn Maples · Koi](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/?scene=maple#scape) | [![Sunken City · Tropiska revfiskar](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/?scene=ruins#scape) |
+| Koi | Tropiska revfiskar |
+
+[Akvariegalleri · 12](GALLERY.sv.md)　·　[Hela galleriet (EN)](https://cyberaquarium.app/gallery/)
+
+## [Levande bakgrunder i HD →](WALLPAPERS.sv.md)
+
+Välj en bild för att förhandsgranska och ladda ner en bakgrund i **1920 × 1080 med 60 bilder per sekund**. Varje MP4 är en 26 sekunder lång film utan ljud för personligt bruk.
+
+| [GILDED TIDE (EN)](https://cyberaquarium.app/wallpapers/arowana/blue-base-crossback/) | [WILDFIRE (EN)](https://cyberaquarium.app/wallpapers/arapaima/fire-tail-burst/) |
+| :--- | :--- |
+| [![GILDED TIDE · Gyllene arowana med blå lyster](https://cyberaquarium.app/wallpapers/s01/v05/en-640.webp)](https://cyberaquarium.app/wallpapers/arowana/blue-base-crossback/) | [![WILDFIRE · Arapaima med röd stjärtfena](https://cyberaquarium.app/wallpapers/s01/v09/en-640.webp)](https://cyberaquarium.app/wallpapers/arapaima/fire-tail-burst/) |
+| Gyllene arowana med blå lyster · 44.5 MB | Arapaima med röd stjärtfena · 40.2 MB |
+
+[Levande bakgrunder i HD · 8](WALLPAPERS.sv.md)　·　[Alla levande bakgrunder (EN)](https://cyberaquarium.app/wallpapers/)
 
 ## Vad ingår?
 

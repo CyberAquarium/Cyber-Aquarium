@@ -10,7 +10,7 @@
 
 [![森のせせらぎに餌を落とすと、カージナルテトラの群れが向きを変えて集まってきます。](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ 60 秒の紹介動画 · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [水槽ギャラリー](https://cyberaquarium.app/ja/gallery/)
+**[▶ 60 秒の紹介動画 · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [水槽ギャラリー](GALLERY.ja.md) · [高画質のライブ壁紙](WALLPAPERS.ja.md)
 
 ## Windows の壁紙で魚にエサをあげるには
 
@@ -63,6 +63,26 @@
 ### エサを替えて泳ぐ深さを見比べる
 
 「浮上性ペレット」は水面に浮かび、「緩沈性顆粒」は水中をゆっくり沈みます。「藻類タブレット」は底砂にすぐ届きます。小さな魚の群れには、一度に何粒もまける「群れ用の微粒フード」を試してみてください。
+
+## [水槽ギャラリー →](GALLERY.ja.md)
+
+| [▶ 紅葉の小川](https://cyberaquarium.app/ja/?scene=maple#scape) | [▶ 沈んだ古都](https://cyberaquarium.app/ja/?scene=ruins#scape) |
+| :--- | :--- |
+| [![紅葉の小川 · 錦鯉](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/ja/?scene=maple#scape) | [![沈んだ古都 · 熱帯の海水魚](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/ja/?scene=ruins#scape) |
+| 錦鯉 | 熱帯の海水魚 |
+
+[水槽ギャラリー · 12](GALLERY.ja.md)　·　[公式ギャラリーをすべて見る](https://cyberaquarium.app/ja/gallery/)
+
+## [高画質のライブ壁紙 →](WALLPAPERS.ja.md)
+
+表紙を選ぶと、公式サイトで **1920 × 1080・60 fps** のライブ壁紙をプレビューしてダウンロードできます。各作品は個人のデスクトップ用に作られた26秒の無音MP4です。
+
+| [黄金の潮](https://cyberaquarium.app/ja/wallpapers/arowana/blue-base-crossback/) | [炎の急流](https://cyberaquarium.app/ja/wallpapers/arapaima/fire-tail-burst/) |
+| :--- | :--- |
+| [![黄金の潮 · 藍底過背金龍](https://cyberaquarium.app/wallpapers/s01/v05/ja-640.webp)](https://cyberaquarium.app/ja/wallpapers/arowana/blue-base-crossback/) | [![炎の急流 · 赤尾のピラルク](https://cyberaquarium.app/wallpapers/s01/v09/ja-640.webp)](https://cyberaquarium.app/ja/wallpapers/arapaima/fire-tail-burst/) |
+| 藍底過背金龍 · 44.5 MB | 赤尾のピラルク · 40.2 MB |
+
+[高画質のライブ壁紙 · 8](WALLPAPERS.ja.md)　·　[すべてのライブ壁紙](https://cyberaquarium.app/ja/wallpapers/)
 
 ## 無料で使える範囲
 

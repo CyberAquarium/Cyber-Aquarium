@@ -10,7 +10,7 @@ En plein travail, gardez un petit aquarium à côté de vos notes. Quand vous li
 
 [![Laissez tomber un peu de nourriture dans le ruisseau forestier et regardez les tétras cardinaux se retourner pour la saisir.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ Vidéo de 60 s · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Galerie d’aquariums (FR)](https://cyberaquarium.app/fr/gallery/)
+**[▶ Vidéo de 60 s · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Galerie d’aquariums](GALLERY.fr-CA.md) · [Fonds d’écran animés HD](WALLPAPERS.fr-CA.md)
 
 ## Comment garder l’aquarium visible pendant qu’on travaille ?
 
@@ -52,6 +52,26 @@ Cherchez le poisson-chirurgien jaune dans **Récif ensoleillé**. Pour aménager
 ## Est-ce que je dois nourrir les poissons tous les jours ?
 
 Vous pouvez les nourrir quand ça vous tente. Ils continuent de nager pendant votre absence. Pour retrouver plus de détails à votre retour, passez en mode **Plein écran**.
+
+## [Galerie d’aquariums →](GALLERY.fr-CA.md)
+
+| [▶ Érables d’automne (FR)](https://cyberaquarium.app/fr/?scene=maple#scape) | [▶ Cité engloutie (FR)](https://cyberaquarium.app/fr/?scene=ruins#scape) |
+| :--- | :--- |
+| [![Érables d’automne · Carpes koï](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/fr/?scene=maple#scape) | [![Cité engloutie · Poissons tropicaux de récif](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/fr/?scene=ruins#scape) |
+| Carpes koï | Poissons tropicaux de récif |
+
+[Galerie d’aquariums · 12](GALLERY.fr-CA.md)　·　[Voir toute la galerie (FR)](https://cyberaquarium.app/fr/gallery/)
+
+## [Fonds d’écran animés HD →](WALLPAPERS.fr-CA.md)
+
+Sélectionnez une image pour voir un aperçu et télécharger le fond d’écran en **1920 × 1080 à 60 images par seconde**. Chaque fichier MP4 de 26 secondes est sans son et destiné à un usage personnel.
+
+| [Marée d’or (FR)](https://cyberaquarium.app/fr/wallpapers/arowana/blue-base-crossback/) | [Feu vif (FR)](https://cyberaquarium.app/fr/wallpapers/arapaima/fire-tail-burst/) |
+| :--- | :--- |
+| [![Marée d’or · Arowana doré à fond bleu](https://cyberaquarium.app/wallpapers/s01/v05/fr-640.webp)](https://cyberaquarium.app/fr/wallpapers/arowana/blue-base-crossback/) | [![Feu vif · Arapaïma à queue rouge](https://cyberaquarium.app/wallpapers/s01/v09/fr-640.webp)](https://cyberaquarium.app/fr/wallpapers/arapaima/fire-tail-burst/) |
+| Arowana doré à fond bleu · 44.5 MB | Arapaïma à queue rouge · 40.2 MB |
+
+[Fonds d’écran animés HD · 8](WALLPAPERS.fr-CA.md)　·　[Tous les fonds d’écran animés (FR)](https://cyberaquarium.app/fr/wallpapers/)
 
 ## Qu’est-ce qui est inclus ?
 

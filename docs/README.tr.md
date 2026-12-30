@@ -10,7 +10,7 @@ Masaüstünün sol köşesine biraz yem bırakın. Önce en yakındaki balık d�
 
 [![Orman deresine biraz yem serpin ve kardinal tetraların dönüp yeme doğru yüzmesini izleyin.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ 60 saniyelik tanıtım · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Akvaryum galerisi](https://cyberaquarium.app/tr/gallery/)
+**[▶ 60 saniyelik tanıtım · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Akvaryum galerisi](GALLERY.tr.md) · [HD canlı duvar kâğıtları](WALLPAPERS.tr.md)
 
 ## Windows masaüstündeki balıklar nasıl beslenir?
 
@@ -52,6 +52,26 @@ Masaüstünün sol köşesine biraz yem bırakın. Önce en yakındaki balık d�
 ## Hazırladığım tasarımı masaüstüne nasıl aktarırım?
 
 **Export scape** seçeneğine tıklayın ve **Workshop → My scapes** bölümünü açın. Önizlemeyi kontrol edip **Apply to this tank** seçeneğine tıklayın. Sonra koleksiyonunuzdan balık ekleyin.
+
+## [Akvaryum galerisi →](GALLERY.tr.md)
+
+| [▶ Sonbahar akçaağaçları](https://cyberaquarium.app/tr/?scene=maple#scape) | [▶ Batık şehir](https://cyberaquarium.app/tr/?scene=ruins#scape) |
+| :--- | :--- |
+| [![Sonbahar akçaağaçları · Koi](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/tr/?scene=maple#scape) | [![Batık şehir · Tropikal resif balıkları](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/tr/?scene=ruins#scape) |
+| Koi | Tropikal resif balıkları |
+
+[Akvaryum galerisi · 12](GALLERY.tr.md)　·　[Galerinin tamamı](https://cyberaquarium.app/tr/gallery/)
+
+## [HD canlı duvar kâğıtları →](WALLPAPERS.tr.md)
+
+Bir kapak seçerek **1920 × 1080 ve 60 fps** duvar kâğıdını önizleyip indirin. Her MP4 dosyası kişisel masaüstü kullanımı için hazırlanmış 26 saniyelik sessiz bir videodur.
+
+| [Altın akıntı](https://cyberaquarium.app/tr/wallpapers/arowana/blue-base-crossback/) | [Alev](https://cyberaquarium.app/tr/wallpapers/arapaima/fire-tail-burst/) |
+| :--- | :--- |
+| [![Altın akıntı · Mavi tabanlı altın arowana](https://cyberaquarium.app/wallpapers/s01/v05/tr-640.webp)](https://cyberaquarium.app/tr/wallpapers/arowana/blue-base-crossback/) | [![Alev · Kırmızı kuyruklu arapaima](https://cyberaquarium.app/wallpapers/s01/v09/tr-640.webp)](https://cyberaquarium.app/tr/wallpapers/arapaima/fire-tail-burst/) |
+| Mavi tabanlı altın arowana · 44.5 MB | Kırmızı kuyruklu arapaima · 40.2 MB |
+
+[HD canlı duvar kâğıtları · 8](WALLPAPERS.tr.md)　·　[Tüm canlı duvar kâğıtları](https://cyberaquarium.app/tr/wallpapers/)
 
 ## Ücretsiz sürümde neler var?
 

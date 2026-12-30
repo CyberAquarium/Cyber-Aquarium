@@ -10,7 +10,7 @@
 
 [![Deja caer un poco de alimento en el arroyo del bosque y observa cómo los tetras cardenales dan la vuelta para acercarse.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ Ver el video de 60 s · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Galería de peceras (ES)](https://cyberaquarium.app/es/gallery/)
+**[▶ Ver el video de 60 s · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Galería de peceras](GALLERY.es-MX.md) · [Fondos de pantalla animados en HD](WALLPAPERS.es-MX.md)
 
 ## Cómo poner una pecera flotante en Windows
 
@@ -52,6 +52,26 @@ Encuentra al cirujano amarillo en **Arrecife soleado**. Para armar tu arrecife, 
 ## ¿Qué pasa si un día no les doy de comer?
 
 Los peces siguen nadando. Puedes alimentarlos cuando quieras ver cómo reaccionan. Prueba las bolitas que flotan y luego las escamas para comparar cómo se mueve el cardumen.
+
+## [Galería de peceras →](GALLERY.es-MX.md)
+
+| [▶ Arces de otoño (ES)](https://cyberaquarium.app/es/?scene=maple#scape) | [▶ Ciudad sumergida (ES)](https://cyberaquarium.app/es/?scene=ruins#scape) |
+| :--- | :--- |
+| [![Arces de otoño · Carpas koi](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/es/?scene=maple#scape) | [![Ciudad sumergida · Peces tropicales de arrecife](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/es/?scene=ruins#scape) |
+| Carpas koi | Peces tropicales de arrecife |
+
+[Galería de peceras · 12](GALLERY.es-MX.md)　·　[Ver toda la galería (ES)](https://cyberaquarium.app/es/gallery/)
+
+## [Fondos de pantalla animados en HD →](WALLPAPERS.es-MX.md)
+
+Elige una portada para ver la vista previa y descargar el fondo en **1920 × 1080 a 60 fps**. Cada MP4 es un video sin sonido de 26 segundos para uso personal en tu computadora.
+
+| [Marea de oro (ES)](https://cyberaquarium.app/es/wallpapers/arowana/blue-base-crossback/) | [Llamarada (ES)](https://cyberaquarium.app/es/wallpapers/arapaima/fire-tail-burst/) |
+| :--- | :--- |
+| [![Marea de oro · Arowana dorada de base azul](https://cyberaquarium.app/wallpapers/s01/v05/es-640.webp)](https://cyberaquarium.app/es/wallpapers/arowana/blue-base-crossback/) | [![Llamarada · Arapaima de cola roja](https://cyberaquarium.app/wallpapers/s01/v09/es-640.webp)](https://cyberaquarium.app/es/wallpapers/arapaima/fire-tail-burst/) |
+| Arowana dorada de base azul · 44.5 MB | Arapaima de cola roja · 40.2 MB |
+
+[Fondos de pantalla animados en HD · 8](WALLPAPERS.es-MX.md)　·　[Todos los fondos animados (ES)](https://cyberaquarium.app/es/wallpapers/)
 
 ## ¿Qué incluye la descarga?
 

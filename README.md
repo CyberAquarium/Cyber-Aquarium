@@ -10,7 +10,7 @@ Cyber Aquarium turns your Windows desktop into a real-time 3D aquarium. Drop a f
 
 [![A school of cardinal tetras turns toward food beneath a moss-covered branch in a forest stream.](assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ Watch the 60-second film · YouTube](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Tank gallery](https://cyberaquarium.app/gallery/)
+**[▶ Watch the 60-second film · YouTube](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Aquarium gallery](GALLERY.md) · [HD live wallpapers](WALLPAPERS.md)
 
 ## How to feed the fish on your desktop
 
@@ -63,6 +63,26 @@ Choose **Export scape**, then open **Workshop → My scapes**, preview your layo
 ### Try three depths with the same fish
 
 Start with **Floating pellets** near the surface. Switch to **Slow-sinking granules** for a longer chase through midwater. **Algae wafers** settle quickly on the sand. For a large school, try **Micro pellets** to scatter several small pieces at once.
+
+## [Aquarium gallery →](GALLERY.md)
+
+| [▶ Autumn Maples](https://cyberaquarium.app/?scene=maple#scape) | [▶ Sunken City](https://cyberaquarium.app/?scene=ruins#scape) |
+| :--- | :--- |
+| [![Autumn Maples · Koi](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/?scene=maple#scape) | [![Sunken City · Tropical reef fish](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/?scene=ruins#scape) |
+| Koi | Tropical reef fish |
+
+[Aquarium gallery · 12](GALLERY.md)　·　[Explore the full gallery](https://cyberaquarium.app/gallery/)
+
+## [HD live wallpapers →](WALLPAPERS.md)
+
+Choose a cover to preview and download a silent 26-second MP4 for your own desktop. Each wallpaper runs at **1920 × 1080 · 60 fps**.
+
+| [GILDED TIDE](https://cyberaquarium.app/wallpapers/arowana/blue-base-crossback/) | [WILDFIRE](https://cyberaquarium.app/wallpapers/arapaima/fire-tail-burst/) |
+| :--- | :--- |
+| [![GILDED TIDE · Blue Base Golden Arowana](https://cyberaquarium.app/wallpapers/s01/v05/en-640.webp)](https://cyberaquarium.app/wallpapers/arowana/blue-base-crossback/) | [![WILDFIRE · Fire Arapaima](https://cyberaquarium.app/wallpapers/s01/v09/en-640.webp)](https://cyberaquarium.app/wallpapers/arapaima/fire-tail-burst/) |
+| Blue Base Golden Arowana · 44.5 MB | Fire Arapaima · 40.2 MB |
+
+[HD live wallpapers · 8](WALLPAPERS.md)　·　[All live wallpapers](https://cyberaquarium.app/wallpapers/)
 
 ## What’s included?
 

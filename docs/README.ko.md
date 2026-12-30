@@ -10,7 +10,7 @@
 
 [![숲속 개울에 먹이를 뿌리면 카디널테트라 무리가 방향을 틀어 다가와요.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-**[▶ 60초 소개 영상 · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [수조 갤러리](https://cyberaquarium.app/ko/gallery/)
+**[▶ 60초 소개 영상 · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [수조 갤러리](GALLERY.ko.md) · [고화질 라이브 배경화면](WALLPAPERS.ko.md)
 
 ## Windows 바탕 화면에서 물고기에게 먹이 주기
 
@@ -63,6 +63,26 @@
 ### 먹이를 바꾸면 어느 깊이까지 따라올까요?
 
 **부상성 사료**는 수면에 뜨고 **완만 침강 사료**는 천천히 가라앉습니다. **조류 웨이퍼**는 바닥에 금방 닿습니다. 작은 물고기가 많다면 **작은 물고기용 미세 사료**로 여러 알을 한 번에 뿌려 보세요.
+
+## [수조 갤러리 →](GALLERY.ko.md)
+
+| [▶ 단풍 계곡](https://cyberaquarium.app/ko/?scene=maple#scape) | [▶ 가라앉은 도시](https://cyberaquarium.app/ko/?scene=ruins#scape) |
+| :--- | :--- |
+| [![단풍 계곡 · 비단잉어](https://media.cyberaquarium.app/v20261228/small/maple-gallery.webp)](https://cyberaquarium.app/ko/?scene=maple#scape) | [![가라앉은 도시 · 열대 해수어](https://media.cyberaquarium.app/v20261228/small/ruinsui-gallery.webp)](https://cyberaquarium.app/ko/?scene=ruins#scape) |
+| 비단잉어 | 열대 해수어 |
+
+[수조 갤러리 · 12](GALLERY.ko.md)　·　[공식 갤러리 전체 보기](https://cyberaquarium.app/ko/gallery/)
+
+## [고화질 라이브 배경화면 →](WALLPAPERS.ko.md)
+
+표지를 누르면 **1920 × 1080 · 초당 60프레임** 라이브 배경화면을 미리 보고 다운로드할 수 있습니다. 개인용 바탕 화면을 위한 26초 무음 MP4 파일입니다.
+
+| [황금 물살](https://cyberaquarium.app/ko/wallpapers/arowana/blue-base-crossback/) | [불꽃 질주](https://cyberaquarium.app/ko/wallpapers/arapaima/fire-tail-burst/) |
+| :--- | :--- |
+| [![황금 물살 · 블루베이스 과배금용](https://cyberaquarium.app/wallpapers/s01/v05/ko-640.webp)](https://cyberaquarium.app/ko/wallpapers/arowana/blue-base-crossback/) | [![불꽃 질주 · 붉은 꼬리 피라루쿠](https://cyberaquarium.app/wallpapers/s01/v09/ko-640.webp)](https://cyberaquarium.app/ko/wallpapers/arapaima/fire-tail-burst/) |
+| 블루베이스 과배금용 · 44.5 MB | 붉은 꼬리 피라루쿠 · 40.2 MB |
+
+[고화질 라이브 배경화면 · 8](WALLPAPERS.ko.md)　·　[라이브 배경화면 전체 보기](https://cyberaquarium.app/ko/wallpapers/)
 
 ## 무료로 어디까지 쓸 수 있나요?
 
