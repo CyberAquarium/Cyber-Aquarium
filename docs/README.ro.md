@@ -8,9 +8,9 @@ Pune puțină hrană într-un colț al ecranului, apoi în cel opus. Vei vedea c
 
 **[Descarcă pentru Windows (EN)](https://cyberaquarium.app/download/)** · [Microsoft Store](https://apps.microsoft.com/detail/9NGBTVZLZSKR) · [Site oficial (EN)](https://cyberaquarium.app/)
 
-![Presară puțină hrană în pârâul din pădure și urmărește cum se întorc peștii tetra cardinal spre ea.](../assets/feeding-cardinal-tetras.webp)
+[![Presară puțină hrană în pârâul din pădure și urmărește cum se întorc peștii tetra cardinal spre ea.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-[Galerie de acvarii (EN)](https://cyberaquarium.app/gallery/) · [Vezi filmul de 60 de secunde (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)
+**[▶ Vezi filmul de 60 de secunde · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Galerie de acvarii (EN)](https://cyberaquarium.app/gallery/)
 
 ## Cum hrănești peștii de pe fundalul Windows
 
@@ -18,13 +18,36 @@ Pune puțină hrană într-un colț al ecranului, apoi în cel opus. Vei vedea c
 2. În interfața în engleză, alege **Wallpaper** pentru a păstra pictogramele la vedere sau **Floating** pentru o fereastră mică deasupra celorlalte.
 3. Din **Food**, alege **Floating pellets** și fă clic în apă, între pictograme. Încearcă apoi **Flakes** și urmărește peștii care coboară după fulgi.
 
-## Un acvariu plantat cu loc pentru înot
+## Plante în jurul unei ramuri într-un acvariu de apă dulce
 
-| Întinde nisipul | Grupează pietrele | Așază plantele în spatele lemnului |
-| :--- | :--- | :--- |
-| ![Întinde nisipul](../assets/01-sand.webp) | ![Grupează pietrele](../assets/02-stones.webp) | ![Așază plantele în spatele lemnului](../assets/03-planted-tank.webp) |
+| [▶ Ape negre · 0:24 (EN)](https://cyberaquarium.app/?scene=blackwater#hero) | [▶ Pârâul din grădină · 0:46 (EN)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+| :--- | :--- |
+| [![Scalari deasupra nisipului deschis în apă de culoarea chihlimbarului](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/?scene=blackwater#hero) | [![Un banc de pești trece pe sub o ramură](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+
+În **Ape negre**, urmărește fâșia de nisip deschis de sub scalari. Oprește **Pârâul din grădină** la 0:15 și alege o curbură a ramurii. Când adaugi plantele la 0:21, lasă locul liber ca să vezi peștii ieșind de sub ramură.
+
+<details>
+<summary>Un acvariu plantat cu loc pentru înot</summary>
 
 În **Scape Studio**, așază piatra cea mai mare în treimea stângă. Pune un grup mai mic în dreapta, ceva mai în spate. Lasă o fâșie de nisip liberă la mijloc, ca să poți urmări peștii când se întorc.
+
+</details>
+
+## Din pădurea de alge în largul mării
+
+| [▶ Pădurea de alge aurii · 0:24 (EN)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [▶ Albastru profund · 0:28 (EN)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+| :--- | :--- |
+| [![Pești printre algele luminate de soare](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [![Un banc de pești argintii își schimbă direcția](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+
+Într-un proiect **Habitat**, alege peisajul și reglează lumina, curentul și zona de înot. Soarele se strecoară printre alge. În **Albastru profund**, centrul rămâne întunecat. De la 0:18, urmărește sclipirea care străbate bancul de 128 de pești când își schimbă direcția.
+
+## Un culoar printre coralii din acvariul marin
+
+| [▶ Reciful însorit · 0:24 (EN)](https://cyberaquarium.app/?scene=reef#hero) | [▶ Golful coralilor · 0:41 (EN)](https://cyberaquarium.app/?scene=coraltank#scape) |
+| :--- | :--- |
+| [![Un pește chirurg galben deasupra recifului](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/?scene=reef#hero) | [![O fâșie de nisip între două insule de rocă vie](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/?scene=coraltank#scape) |
+
+Caută peștele chirurg galben în **Reciful însorit**. Pentru a așeza coralii, creează un proiect **Aquarium**. Împarte roca vie în două grupuri, ca la 0:15 în **Golful coralilor**. Pune coralii pe marginile exterioare, apoi urmărește un pește prin culoarul central de la 0:33.
 
 ## Ce se întâmplă dacă uit să le dau de mâncare?
 

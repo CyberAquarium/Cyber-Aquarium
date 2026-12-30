@@ -8,9 +8,9 @@ Masaüstünün sol köşesine biraz yem bırakın. Önce en yakındaki balık d�
 
 **[Windows için indir](https://cyberaquarium.app/tr/download/)** · [Microsoft Store](https://apps.microsoft.com/detail/9NGBTVZLZSKR) · [Resmî site](https://cyberaquarium.app/tr/)
 
-![Orman deresine biraz yem serpin ve kardinal tetraların dönüp yeme doğru yüzmesini izleyin.](../assets/feeding-cardinal-tetras.webp)
+[![Orman deresine biraz yem serpin ve kardinal tetraların dönüp yeme doğru yüzmesini izleyin.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-[Akvaryum galerisi](https://cyberaquarium.app/tr/gallery/) · [60 saniyelik tanıtım (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)
+**[▶ 60 saniyelik tanıtım · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Akvaryum galerisi](https://cyberaquarium.app/tr/gallery/)
 
 ## Windows masaüstündeki balıklar nasıl beslenir?
 
@@ -18,13 +18,36 @@ Masaüstünün sol köşesine biraz yem bırakın. Önce en yakındaki balık d�
 2. İngilizce menüde simgelerin görünür kalması için **Wallpaper** seçeneğini kullanın. **Floating** ile diğer pencerelerin üzerinde küçük bir akvaryum tutabilirsiniz.
 3. **Food → Floating pellets** seçeneğini açıp simgelerin arasındaki suya tıklayın. Ardından **Flakes** seçeneğini deneyin ve balıkların yavaşça batan pulları takip edişini izleyin.
 
-## Balıklara yüzme alanı bırakan bitkili akvaryum
+## Tatlı su akvaryumunda kökün çevresine bitki dikmek
 
-| Kumu yayın | Kayaları iki gruba ayırın | Bitkileri köklerin arkasına dikin |
-| :--- | :--- | :--- |
-| ![Kumu yayın](../assets/01-sand.webp) | ![Kayaları iki gruba ayırın](../assets/02-stones.webp) | ![Bitkileri köklerin arkasına dikin](../assets/03-planted-tank.webp) |
+| [▶ Kara sular · 0:24](https://cyberaquarium.app/tr/?scene=blackwater#hero) | [▶ Avludaki dere · 0:46](https://cyberaquarium.app/tr/?scene=plantedtank#scape) |
+| :--- | :--- |
+| [![Kehribar renkli suda açık kumun üzerinde yüzen melek balıkları](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/tr/?scene=blackwater#hero) | [![Bir dalın altından geçen balık sürüsü](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/tr/?scene=plantedtank#scape) |
+
+**Kara sular** videosunda melek balıklarının altındaki açık renkli kumu izleyin. **Avludaki dere** videosunu 0:15’te durdurup kökün bir kıvrımını seçin. 0:21’de bitkileri dikerken o kıvrımı açık bırakın. Böylece dalın altından çıkan balıkları görebilirsiniz.
+
+<details>
+<summary>Balıklara yüzme alanı bırakan bitkili akvaryum</summary>
 
 **Scape Studio** içinde en büyük kayayı akvaryumun sol üçte birlik bölümüne koyun. Sağdaki daha küçük grubu biraz geriye alın. Ortada arkaya doğru daralan kumlu bir yol bırakarak derinlik katın.
+
+</details>
+
+## Yosun ormanından açık denize
+
+| [▶ Yosun ormanı · 0:24 (EN)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [▶ Derin mavi · 0:28](https://cyberaquarium.app/tr/?scene=bluewindow#scape) |
+| :--- | :--- |
+| [![Yosunların arasına süzülen ışıkta yüzen balıklar](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [![Yön değiştiren gümüş renkli balık sürüsü](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/tr/?scene=bluewindow#scape) |
+
+**Habitat** projesinde sahneyi seçip ışığı, akıntıyı ve yüzme alanını ayarlayın. Ormanda güneş yosunların arasından süzülür. **Derin mavi** sahnesinin ortası karanlık kalır. 0:18’den itibaren 128 balık birlikte dönerken gümüş parıltının sürü boyunca nasıl yayıldığını izleyin.
+
+## Mercan akvaryumunda balıklara geçit açmak
+
+| [▶ Güneşli resif · 0:24](https://cyberaquarium.app/tr/?scene=reef#hero) | [▶ Mercan koyu · 0:41](https://cyberaquarium.app/tr/?scene=coraltank#scape) |
+| :--- | :--- |
+| [![Resifin üzerinde sarı cerrah balığı](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/tr/?scene=reef#hero) | [![Canlı kayalardan oluşan iki adanın arasındaki kumlu geçit](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/tr/?scene=coraltank#scape) |
+
+**Güneşli resif** videosunda sarı cerrah balığını bulun. Mercanları kendiniz yerleştirmek için bir **Aquarium** projesi açın. **Mercan koyu** videosunda 0:15’te olduğu gibi canlı kayaları iki gruba ayırın. Mercanları dış kenarlara dizin ve 0:33’ten itibaren ortadaki geçitten geçen bir balığı izleyin.
 
 ## Hazırladığım tasarımı masaüstüne nasıl aktarırım?
 

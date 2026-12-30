@@ -8,9 +8,9 @@ Vhoďte trochu krmiva k levému okraji plochy. Nejbližší rybka se otočí jak
 
 **[Stáhnout pro Windows (EN)](https://cyberaquarium.app/download/)** · [Microsoft Store](https://apps.microsoft.com/detail/9NGBTVZLZSKR) · [Oficiální web (EN)](https://cyberaquarium.app/)
 
-![Nasypte do lesního potoka trochu krmiva a sledujte, jak se za ním otočí hejno neonek červených.](../assets/feeding-cardinal-tetras.webp)
+[![Nasypte do lesního potoka trochu krmiva a sledujte, jak se za ním otočí hejno neonek červených.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-[Galerie akvárií (EN)](https://cyberaquarium.app/gallery/) · [Minutová ukázka (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)
+**[▶ Minutová ukázka · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Galerie akvárií (EN)](https://cyberaquarium.app/gallery/)
 
 ## Jak krmit rybky na živé tapetě ve Windows
 
@@ -18,13 +18,36 @@ Vhoďte trochu krmiva k levému okraji plochy. Nejbližší rybka se otočí jak
 2. V anglické nabídce zvolte **Wallpaper**, aby ikony zůstaly přístupné. Režim **Floating** udrží malé akvárium nad ostatními okny.
 3. Vyberte **Food → Floating pellets** a klikněte do vody mezi ikonami. Potom vyzkoušejte **Flakes** a sledujte, jak rybky plavou za klesajícími vločkami.
 
-## Rostlinné akvárium s průplavem pro rybky
+## Jak osázet kořen ve sladkovodním akváriu
 
-| Nasypte písek | Rozmístěte kameny | Zasaďte rostliny za kořeny |
-| :--- | :--- | :--- |
-| ![Nasypte písek](../assets/01-sand.webp) | ![Rozmístěte kameny](../assets/02-stones.webp) | ![Zasaďte rostliny za kořeny](../assets/03-planted-tank.webp) |
+| [▶ Černá voda · 0:24 (EN)](https://cyberaquarium.app/?scene=blackwater#hero) | [▶ Zahradní potok · 0:46 (EN)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+| :--- | :--- |
+| [![Skaláry nad světlým pískem v jantarové vodě](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/?scene=blackwater#hero) | [![Hejno proplouvá pod větví](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+
+Ve videu **Černá voda** si všimněte světlého písku pod skalárami. Zastavte **Zahradní potok** v čase 0:15 a vyberte si oblouk kořene. Při sázení rostlin v čase 0:21 ho nechte volný, abyste viděli ryby vyplouvat zpod větve.
+
+<details>
+<summary>Rostlinné akvárium s průplavem pro rybky</summary>
 
 Ve **Scape Studio** umístěte hlavní kámen do levé třetiny akvária. Menší skupinu vpravo posuňte trochu dozadu. Uprostřed ponechte písčitou cestičku, která se směrem k zadnímu sklu zužuje.
+
+</details>
+
+## Od lesa chaluh po otevřené moře
+
+| [▶ Les zlatých chaluh · 0:24 (EN)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [▶ Modrá hlubina · 0:28 (EN)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+| :--- | :--- |
+| [![Sluneční paprsky mezi chaluhami a pruhované ryby](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [![Hejno stříbřitých ryb mění směr](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+
+V projektu **Habitat** vyberte scénu a upravte světlo, proud i prostor pro plavání. Mezi chaluhami prosvítá slunce. Ve videu **Modrá hlubina** zůstává střed tmavý. Od 0:18 sledujte, jak při obratu proběhne hejnem 128 ryb stříbrný záblesk.
+
+## Průplav mezi korály pro bodloky
+
+| [▶ Prosluněný útes · 0:24 (EN)](https://cyberaquarium.app/?scene=reef#hero) | [▶ Korálová zátoka · 0:41 (EN)](https://cyberaquarium.app/?scene=coraltank#scape) |
+| :--- | :--- |
+| [![Bodlok žlutý nad útesem](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/?scene=reef#hero) | [![Průplav mezi dvěma ostrůvky ze živých kamenů](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/?scene=coraltank#scape) |
+
+Najděte bodloka žlutého ve videu **Prosluněný útes**. Pro vlastní útes založte projekt **Aquarium**. Stejně jako v čase 0:15 ve videu **Korálová zátoka** rozdělte živé kameny do dvou skupin. Korály umístěte na vnější okraje a od 0:33 sledujte rybu v průplavu.
 
 ## Co když zapomenu rybky nakrmit?
 

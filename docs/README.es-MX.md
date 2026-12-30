@@ -8,9 +8,9 @@
 
 **[Descargar para Windows (ES)](https://cyberaquarium.app/es/download/)** · [Microsoft Store](https://apps.microsoft.com/detail/9NGBTVZLZSKR) · [Sitio oficial (ES)](https://cyberaquarium.app/es/)
 
-![Deja caer un poco de alimento en el arroyo del bosque y observa cómo los tetras cardenales dan la vuelta para acercarse.](../assets/feeding-cardinal-tetras.webp)
+[![Deja caer un poco de alimento en el arroyo del bosque y observa cómo los tetras cardenales dan la vuelta para acercarse.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-[Galería de peceras (ES)](https://cyberaquarium.app/es/gallery/) · [Ver el video de 60 s (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)
+**[▶ Ver el video de 60 s · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Galería de peceras (ES)](https://cyberaquarium.app/es/gallery/)
 
 ## Cómo poner una pecera flotante en Windows
 
@@ -18,13 +18,36 @@
 2. Selecciona **Flotante**, arrastra la pecera junto a tu documento y ajusta su tamaño desde una esquina. Con **Fondo de pantalla** los peces nadan detrás de los íconos.
 3. En **Comida**, elige **Escamas** y haz clic en el agua. Suelta otra pizca en el extremo contrario para ver cómo da la vuelta el cardumen.
 
-## Cómo acomodar las plantas en una pecera pequeña
+## Cómo acomodar las plantas alrededor de un tronco
 
-| Pon una base de arena | Acomoda las piedras a los lados | Coloca plantas detrás de la madera |
-| :--- | :--- | :--- |
-| ![Pon una base de arena](../assets/01-sand.webp) | ![Acomoda las piedras a los lados](../assets/02-stones.webp) | ![Coloca plantas detrás de la madera](../assets/03-planted-tank.webp) |
+| [▶ Aguas negras · 0:24 (ES)](https://cyberaquarium.app/es/?scene=blackwater#hero) | [▶ Arroyo del patio · 0:46 (ES)](https://cyberaquarium.app/es/?scene=plantedtank#scape) |
+| :--- | :--- |
+| [![Peces ángel sobre arena clara en agua color ámbar](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/es/?scene=blackwater#hero) | [![Un cardumen pasa por debajo de una rama](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/es/?scene=plantedtank#scape) |
+
+En **Aguas negras**, sigue la franja de arena clara debajo de los peces ángel. Ponle pausa a **Arroyo del patio** en 0:15 y elige una curva del tronco. Cuando coloques las plantas en 0:21, deja ese espacio libre para ver a los peces salir por debajo de la rama.
+
+<details>
+<summary>Cómo acomodar las plantas en una pecera pequeña</summary>
 
 En el taller, arma un grupo alto de plantas de un lado y otro más bajo del lado opuesto. Deja libre el centro y revisa el resultado en la ventana flotante. Si pierdes de vista a los peces, recorre las plantas más altas hacia atrás.
+
+</details>
+
+## Del bosque de algas al mar abierto
+
+| [▶ Bosque de algas · 0:24 (EN)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [▶ Azul profundo · 0:28 (ES)](https://cyberaquarium.app/es/?scene=bluewindow#scape) |
+| :--- | :--- |
+| [![Ídolos moros entre las algas iluminadas por el sol](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [![Un cardumen de jureles plateados cambia de rumbo](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/es/?scene=bluewindow#scape) |
+
+Crea un proyecto de tipo **Hábitat**. Elige un paisaje y ajusta la luz, la corriente y el espacio para nadar. La luz se filtra entre las algas. En **Azul profundo** el centro queda oscuro. Desde 0:18, sigue el destello plateado que recorre el cardumen de 128 jureles al dar la vuelta.
+
+## Una pecera marina con espacio para el pez cirujano
+
+| [▶ Arrecife soleado · 0:24 (ES)](https://cyberaquarium.app/es/?scene=reef#hero) | [▶ Bahía coralina · 0:41 (ES)](https://cyberaquarium.app/es/?scene=coraltank#scape) |
+| :--- | :--- |
+| [![Un cirujano amarillo nada sobre los corales](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/es/?scene=reef#hero) | [![Dos islas de roca viva con un camino de arena en medio](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/es/?scene=coraltank#scape) |
+
+Encuentra al cirujano amarillo en **Arrecife soleado**. Para armar tu arrecife, crea un proyecto de tipo **Acuario**. Fíjate en cómo se acomoda la roca viva en dos grupos en el 0:15 de **Bahía coralina**. Pon los corales hacia las orillas y sigue a un pez por el centro a partir de 0:33.
 
 ## ¿Qué pasa si un día no les doy de comer?
 

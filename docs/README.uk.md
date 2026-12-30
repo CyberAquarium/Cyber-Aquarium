@@ -8,9 +8,9 @@
 
 **[Завантажити для Windows (EN)](https://cyberaquarium.app/download/)** · [Microsoft Store](https://apps.microsoft.com/detail/9NGBTVZLZSKR) · [Офіційний сайт (EN)](https://cyberaquarium.app/)
 
-![Киньте трохи корму в лісовий струмок і погляньте, як червоні неони розвертаються й пливуть до нього.](../assets/feeding-cardinal-tetras.webp)
+[![Киньте трохи корму в лісовий струмок і погляньте, як червоні неони розвертаються й пливуть до нього.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-[Галерея акваріумів (EN)](https://cyberaquarium.app/gallery/) · [Хвилинне відео (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)
+**[▶ Хвилинне відео · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Галерея акваріумів (EN)](https://cyberaquarium.app/gallery/)
 
 ## Як годувати рибок на живих шпалерах у Windows
 
@@ -18,13 +18,36 @@
 2. В англомовному меню виберіть **Wallpaper**, щоб значки лишалися доступними. У режимі **Floating** невеликий акваріум залишатиметься поверх інших вікон.
 3. Виберіть **Food → Floating pellets** і клацніть по воді між значками. Потім спробуйте **Flakes** і подивіться, як рибки пливуть за пластівцями, що опускаються на дно.
 
-## Акваріум із рослинами та вільним місцем для зграйки
+## Як висадити рослини навколо корча у прісноводному акваріумі
 
-| Насипте пісок | Розкладіть каміння | Посадіть рослини за корчами |
-| :--- | :--- | :--- |
-| ![Насипте пісок](../assets/01-sand.webp) | ![Розкладіть каміння](../assets/02-stones.webp) | ![Посадіть рослини за корчами](../assets/03-planted-tank.webp) |
+| [▶ Чорні води · 0:24 (EN)](https://cyberaquarium.app/?scene=blackwater#hero) | [▶ Струмок у саду · 0:46 (EN)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+| :--- | :--- |
+| [![Скалярії над світлим піском у бурштиновій воді](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/?scene=blackwater#hero) | [![Зграйка риб пропливає під гілкою](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+
+У відео «Чорні води» простежте за смугою світлого піску під скаляріями. Зупиніть «Струмок у саду» на 0:15 і виберіть вигин корча. Коли на 0:21 почнете висаджувати рослини, лишіть його відкритим, щоб бачити, як рибки випливають з-під гілки.
+
+<details>
+<summary>Акваріум із рослинами та вільним місцем для зграйки</summary>
 
 У **Scape Studio** поставте найбільший камінь у лівій третині акваріума. Праворуч розмістіть нижчу групу каменів трохи далі від переднього скла. Залиште посередині піщану доріжку, щоб було добре видно, як рибки повертають.
+
+</details>
+
+## Від лісу водоростей до відкритого моря
+
+| [▶ Ліс золотих водоростей · 0:24 (EN)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [▶ Синя глибина · 0:28 (EN)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+| :--- | :--- |
+| [![Сонячні промені й смугасті риби між водоростями](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [![Косяк сріблястих риб змінює напрямок](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+
+У проєкті **Habitat** виберіть краєвид і налаштуйте освітлення, течію та простір для плавання. У лісі сонце пробивається між водоростями. У «Синій глибині» середина залишається темною. З 0:18 стежте, як під час повороту сріблястий відблиск пробігає по зграї зі 128 риб.
+
+## Морський акваріум із проходом між рифами
+
+| [▶ Сонячний риф · 0:24 (EN)](https://cyberaquarium.app/?scene=reef#hero) | [▶ Коралова затока · 0:41 (EN)](https://cyberaquarium.app/?scene=coraltank#scape) |
+| :--- | :--- |
+| [![Жовта зебрасома над рифом](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/?scene=reef#hero) | [![Смуга піску між двома острівцями з живого каміння](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/?scene=coraltank#scape) |
+
+Знайдіть жовту зебрасому в «Сонячному рифі». Щоб розставити корали, створіть проєкт **Aquarium**. На позначці 0:15 у «Кораловій затоці» живе каміння утворює два острівці. Розмістіть корали по зовнішніх краях, а з 0:33 простежте за рибкою, яка пливе між острівцями.
 
 ## Що буде, якщо забути погодувати рибок?
 

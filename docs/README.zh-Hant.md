@@ -8,9 +8,9 @@
 
 **[下載 Windows 版（簡中）](https://cyberaquarium.app/zh-CN/download/)** · [Microsoft Store](https://apps.microsoft.com/detail/9NGBTVZLZSKR) · [官方網站（簡中）](https://cyberaquarium.app/zh-CN/)
 
-![在林間溪谷撒下幾顆飼料，看紅蓮燈魚成群轉身游來。](../assets/feeding-cardinal-tetras.webp)
+[![在林間溪谷撒下幾顆飼料，看紅蓮燈魚成群轉身游來。](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-[水族箱圖集（簡中）](https://cyberaquarium.app/zh-CN/gallery/) · [觀看 60 秒示範 (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)
+**[▶ 觀看 60 秒示範 · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [水族箱圖集（簡中）](https://cyberaquarium.app/zh-CN/gallery/)
 
 ## 如何把水族箱設成 Windows 動態桌布？
 
@@ -18,13 +18,36 @@
 2. 選擇動態桌布模式，魚就會在桌面圖示後方游動。若想讓水族箱留在文件上方，改用浮動視窗。
 3. 打開飼料選單，選擇浮水飼料，再按一下沒有圖示遮住的水面。接著試試薄片飼料，看看魚群會追到多深。
 
-## 用沉木和水草做出溪谷的景深
+## 淡水缸造景，順著沉木種水草
 
-| 先鋪細沙 | 把大石放在一側 | 在沉木後方種水草 |
-| :--- | :--- | :--- |
-| ![先鋪細沙](../assets/01-sand.webp) | ![把大石放在一側](../assets/02-stones.webp) | ![在沉木後方種水草](../assets/03-planted-tank.webp) |
+| [▶ 南美黑水 · 0:24（簡中）](https://cyberaquarium.app/zh-CN/?scene=blackwater#hero) | [▶ 庭院幽溪 · 0:46（簡中）](https://cyberaquarium.app/zh-CN/?scene=plantedtank#scape) |
+| :--- | :--- |
+| [![神仙魚在琥珀色的水中游過淺色底砂](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/zh-CN/?scene=blackwater#hero) | [![魚群從沉木的枝梢下鑽出來](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/zh-CN/?scene=plantedtank#scape) |
+
+先看看「南美黑水」裡神仙魚下方那片亮砂。想做一缸水草，把「庭院幽溪」暫停在 0:15，挑出沉木上最喜歡的一道彎。到了 0:21 開始種草，記得把彎處空下來，才看得到小魚從枝下鑽出來。
+
+<details>
+<summary>用沉木和水草做出溪谷的景深</summary>
 
 在造景工作室把左右兩組石頭稍微錯開，後方種高草，前方留出一片沙地。從正面看，讓沙路往後逐漸變窄，水族箱就會顯得更深。
+
+</details>
+
+## 水下世界，從海藻林到深藍海域
+
+| [▶ 金色海藻林 · 0:24 (EN)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [▶ 深海藍窗 · 0:28（簡中）](https://cyberaquarium.app/zh-CN/?scene=bluewindow#scape) |
+| :--- | :--- |
+| [![陽光穿透海藻林，角蝶魚穿梭其間](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [![成群的銀色鰺魚在水面下轉向](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/zh-CN/?scene=bluewindow#scape) |
+
+新增「水下世界」專案，選好場景後調整光線、水流和魚群的活動範圍。海藻林裡有陽光從葉片間灑下，「深海藍窗」則把中央留暗。從 0:18 開始，看看 128 尾鰺魚轉向時，銀光怎麼一路閃到魚群末端。
+
+## 海水缸造景，替黃三角倒吊留條水道
+
+| [▶ 珊瑚淺海 · 0:24（簡中）](https://cyberaquarium.app/zh-CN/?scene=reef#hero) | [▶ 晴灣珊瑚 · 0:41（簡中）](https://cyberaquarium.app/zh-CN/?scene=coraltank#scape) |
+| :--- | :--- |
+| [![黃三角倒吊游過淺海珊瑚礁](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/zh-CN/?scene=reef#hero) | [![兩座活石礁之間的淺色砂道](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/zh-CN/?scene=coraltank#scape) |
+
+先在「珊瑚淺海」找一找黃三角倒吊。要自己擺珊瑚，請建立「魚缸」專案。跟著「晴灣珊瑚」在 0:15 把活石分成兩堆，珊瑚沿外側擺放，中間留一道淺砂。到了 0:33，試著一路看著牠游過兩座礁石。
 
 ## 為什麼匯出造景後，預覽時的魚不見了？
 

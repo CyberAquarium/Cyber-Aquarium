@@ -2,7 +2,7 @@
 
 [English guide](README.md) · Windows 10 / 11 · x64
 
-Choose a guide for feeding your fish, building a planted tank and using the aquarium as a live wallpaper. Each guide links to the closest available website language.
+Choose a guide to feed fish on your desktop, plant around driftwood or build a reef. Each guide includes six videos, from an amber blackwater tank to a school of 128 silver jacks, plus the one-minute introduction on YouTube.
 
 Guide languages and app menus differ. The app has menus in English, 简体中文, 日本語, 한국어, Deutsch, Français, Español and Português. Other guides use the English button names.
 

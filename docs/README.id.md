@@ -8,9 +8,9 @@ Taburkan sedikit pakan di sudut kiri desktop. Ikan terdekat akan berbalik lebih 
 
 **[Unduh untuk Windows (EN)](https://cyberaquarium.app/download/)** · [Microsoft Store](https://apps.microsoft.com/detail/9NGBTVZLZSKR) · [Situs resmi (EN)](https://cyberaquarium.app/)
 
-![Taburkan sedikit pakan ke aliran sungai di hutan dan lihat kawanan tetra kardinal berbalik mendekatinya.](../assets/feeding-cardinal-tetras.webp)
+[![Taburkan sedikit pakan ke aliran sungai di hutan dan lihat kawanan tetra kardinal berbalik mendekatinya.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-[Galeri akuarium (EN)](https://cyberaquarium.app/gallery/) · [Tonton video 60 detik (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)
+**[▶ Tonton video 60 detik · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Galeri akuarium (EN)](https://cyberaquarium.app/gallery/)
 
 ## Cara memberi makan ikan di wallpaper Windows
 
@@ -18,13 +18,36 @@ Taburkan sedikit pakan di sudut kiri desktop. Ikan terdekat akan berbalik lebih 
 2. Di menu berbahasa Inggris, pilih **Wallpaper** agar ikon tetap bisa digunakan. Pilih **Floating** untuk menampilkan akuarium kecil di atas jendela lain.
 3. Pilih **Food → Floating pellets** lalu klik air di antara ikon. Selanjutnya, pilih **Flakes** dan amati ikan yang mengikuti serpihan pakan hingga ke bawah.
 
-## Menata aquascape dengan ruang renang di tengah
+## Menanam di sekitar kayu apung dalam akuarium air tawar
 
-| Ratakan pasir | Kelompokkan batu | Tanam di belakang kayu |
-| :--- | :--- | :--- |
-| ![Ratakan pasir](../assets/01-sand.webp) | ![Kelompokkan batu](../assets/02-stones.webp) | ![Tanam di belakang kayu](../assets/03-planted-tank.webp) |
+| [▶ Air hitam · 0:24 (EN)](https://cyberaquarium.app/?scene=blackwater#hero) | [▶ Aliran di taman · 0:46 (EN)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+| :--- | :--- |
+| [![Ikan manfish di atas pasir terang dalam air berwarna madu](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/?scene=blackwater#hero) | [![Sekawanan ikan lewat di bawah cabang kayu](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+
+Di **Air hitam**, ikuti garis pasir terang di bawah ikan manfish. Jeda **Aliran di taman** pada 0:15 dan pilih lekukan kayu yang paling menarik. Saat mulai menanam pada 0:21, biarkan lekukan itu terlihat agar ikan yang keluar dari bawah cabang mudah diikuti.
+
+<details>
+<summary>Menata aquascape dengan ruang renang di tengah</summary>
 
 Di **Scape Studio**, letakkan batu terbesar di sepertiga kiri akuarium. Geser kelompok batu yang lebih rendah di sebelah kanan sedikit ke belakang. Sisakan jalur pasir yang menyempit ke arah belakang agar akuarium terlihat lebih dalam.
+
+</details>
+
+## Dari hutan kelp ke laut lepas
+
+| [▶ Hutan kelp keemasan · 0:24 (EN)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [▶ Biru samudra · 0:28 (EN)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+| :--- | :--- |
+| [![Ikan bergaris di antara kelp yang diterangi matahari](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [![Kawanan ikan keperakan berbelok di bawah permukaan air](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+
+Di proyek **Habitat**, pilih pemandangan lalu atur cahaya, arus, dan ruang berenang. Cahaya matahari menembus sela daun kelp. Di **Biru samudra**, bagian tengah tetap gelap. Mulai 0:18, ikuti kilau perak yang merambat saat 128 ikan berbelok bersama.
+
+## Akuarium laut dengan jalur renang di antara karang
+
+| [▶ Terumbu bermandikan cahaya · 0:24 (EN)](https://cyberaquarium.app/?scene=reef#hero) | [▶ Teluk karang · 0:41 (EN)](https://cyberaquarium.app/?scene=coraltank#scape) |
+| :--- | :--- |
+| [![Ikan botana kuning di atas terumbu](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/?scene=reef#hero) | [![Jalur pasir di antara dua pulau batu hidup](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/?scene=coraltank#scape) |
+
+Cari ikan botana kuning di **Terumbu bermandikan cahaya**. Untuk menata karang sendiri, buat proyek **Aquarium**. Susun batu hidup menjadi dua kelompok seperti pada 0:15 di **Teluk karang**. Letakkan karang di sisi luar dan ikuti seekor ikan yang melewati celah di tengah mulai 0:33.
 
 ## Bagaimana cara memasang hasil desain di desktop?
 

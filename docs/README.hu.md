@@ -8,9 +8,9 @@ Szórj egy kevés eleséget az asztal bal szélére. A legközelebbi hal fordul 
 
 **[Letöltés Windowsra (EN)](https://cyberaquarium.app/download/)** · [Microsoft Store](https://apps.microsoft.com/detail/9NGBTVZLZSKR) · [Hivatalos weboldal (EN)](https://cyberaquarium.app/)
 
-![Szórj egy kis eleséget az erdei patakba, és figyeld, ahogy a vörös neonhalak megfordulnak és felé úsznak.](../assets/feeding-cardinal-tetras.webp)
+[![Szórj egy kis eleséget az erdei patakba, és figyeld, ahogy a vörös neonhalak megfordulnak és felé úsznak.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-[Akváriumgaléria (EN)](https://cyberaquarium.app/gallery/) · [Egyperces bemutató (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)
+**[▶ Egyperces bemutató · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Akváriumgaléria (EN)](https://cyberaquarium.app/gallery/)
 
 ## Hogyan etetheted a halakat a Windows asztalán?
 
@@ -18,13 +18,36 @@ Szórj egy kevés eleséget az asztal bal szélére. A legközelebbi hal fordul 
 2. Az angol menüben válaszd a **Wallpaper** módot, hogy az ikonok elérhetők maradjanak. A **Floating** móddal kis akváriumot helyezhetsz a többi ablak fölé.
 3. Válaszd a **Food → Floating pellets** lehetőséget, és kattints az ikonok között a vízre. Utána próbáld ki a **Flakes** opciót, és figyeld, ahogy a halak követik a süllyedő pelyheket.
 
-## Növényes akvárium szabad úszótérrel
+## Növények a faág körül az édesvízi akváriumban
 
-| Terítsd el a homokot | Rendezd csoportokba a köveket | Ültess növényeket a gyökerek mögé |
-| :--- | :--- | :--- |
-| ![Terítsd el a homokot](../assets/01-sand.webp) | ![Rendezd csoportokba a köveket](../assets/02-stones.webp) | ![Ültess növényeket a gyökerek mögé](../assets/03-planted-tank.webp) |
+| [▶ Fekete víz · 0:24 (EN)](https://cyberaquarium.app/?scene=blackwater#hero) | [▶ Kerti patak · 0:46 (EN)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+| :--- | :--- |
+| [![Vitorláshalak a világos homok fölött borostyánszínű vízben](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/?scene=blackwater#hero) | [![Egy raj úszik át a faág alatt](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+
+A **Fekete víz** felvételén figyeld meg a világos homoksávot a vitorláshalak alatt. Állítsd meg a **Kerti patak** videóját 0:15-nél, és válassz ki egy ívet a faágon. Amikor 0:21-nél ültetni kezdesz, hagyd szabadon az ívet, hogy lásd az ág alól előúszó halakat.
+
+<details>
+<summary>Növényes akvárium szabad úszótérrel</summary>
 
 A **Scape Studio** felületén tedd a legnagyobb követ az akvárium bal harmadába. Jobbra, kissé hátrébb kerüljön egy alacsonyabb kőcsoport. Középen hagyj hátrafelé keskenyedő homokos ösvényt, hogy mélyebbnek látsszon a tér.
+
+</details>
+
+## A moszaterdőtől a nyílt tengerig
+
+| [▶ Aranyló moszaterdő · 0:24 (EN)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [▶ Mélykék · 0:28 (EN)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+| :--- | :--- |
+| [![A napfény átvilágít a moszatok között úszó halakra](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [![Ezüstös halraj fordul a vízfelszín alatt](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+
+A **Habitat** projektben válassz helyszínt, majd állítsd be a fényt, az áramlást és az úszóteret. A moszatok között átszűrődik a napfény. A **Mélykék** közepén sötét marad a víz. 0:18-tól figyeld, ahogy forduláskor ezüstös fény fut végig a 128 halból álló rajon.
+
+## Átjáró a korallok között a doktorhalaknak
+
+| [▶ Napsütötte zátony · 0:24 (EN)](https://cyberaquarium.app/?scene=reef#hero) | [▶ Korallöböl · 0:41 (EN)](https://cyberaquarium.app/?scene=coraltank#scape) |
+| :--- | :--- |
+| [![Sárga doktorhal a zátony fölött](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/?scene=reef#hero) | [![Homokos sáv két élőköves sziget között](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/?scene=coraltank#scape) |
+
+Keresd meg a sárga doktorhalat a **Napsütötte zátony** képein. Saját zátonyhoz hozz létre egy **Aquarium** projektet. A **Korallöböl** videójában 0:15-nél két csoportba kerülnek az élőkövek. A korallokat tedd a külső szélekre, és 0:33-tól kövess egy halat a két sziget között.
 
 ## Hogyan használhatom az elkészült elrendezést?
 

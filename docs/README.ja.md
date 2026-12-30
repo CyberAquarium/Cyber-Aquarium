@@ -8,15 +8,50 @@
 
 **[Windows 版をダウンロード](https://cyberaquarium.app/ja/download/)** · [Microsoft Store](https://apps.microsoft.com/detail/9NGBTVZLZSKR) · [公式サイト](https://cyberaquarium.app/ja/)
 
-![森のせせらぎに餌を落とすと、カージナルテトラの群れが向きを変えて集まってきます。](../assets/feeding-cardinal-tetras.webp)
+[![森のせせらぎに餌を落とすと、カージナルテトラの群れが向きを変えて集まってきます。](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-[水槽ギャラリー](https://cyberaquarium.app/ja/gallery/) · [60 秒の紹介動画 (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)
+**[▶ 60 秒の紹介動画 · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [水槽ギャラリー](https://cyberaquarium.app/ja/gallery/)
 
 ## Windows の壁紙で魚にエサをあげるには
 
 1. 登録せずに無料の水槽を開けます。水槽の下端中央にマウスポインターを合わせ、少し待つとメニューが現れます。
 2. 「壁紙モード」ではデスクトップのアイコンをそのまま使えます。作業中も魚を眺めたいときは「フローティングモード」で小さな水槽を手前に置きます。
 3. 「エサ」で「浮上性ペレット」を選び、アイコンのない水面をクリック。次は「フレーク」に替えて、沈むエサを追う魚の動きを見比べてみてください。
+
+## 流木の曲線を生かす水草レイアウト
+
+| [▶ 南米の黒水 · 0:24](https://cyberaquarium.app/ja/?scene=blackwater#hero) | [▶ 中庭の小川 · 0:46](https://cyberaquarium.app/ja/?scene=plantedtank#scape) |
+| :--- | :--- |
+| [![琥珀色の水の中で白い砂の上を泳ぐエンゼルフィッシュ](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/ja/?scene=blackwater#hero) | [![流木の枝先をくぐる魚の群れ](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/ja/?scene=plantedtank#scape) |
+
+「南米の黒水」でエンゼルフィッシュの下に伸びる明るい砂地に注目してみてください。水草を植えるなら「中庭の小川」を 0:15 で止めて、流木の好きな曲がりをひとつ選びます。0:21 からはその部分を空けて植えると、枝をくぐる魚がよく見えます。
+
+<details>
+<summary>水草レイアウトに奥行きを出す</summary>
+
+「ワークショップ」の「スケープスタジオ」で、左の石組みを少し手前に、右の石組みを奥に置きます。中央の砂地を奥に向かって細くすると、正面から見たときに小道のような奥行きが生まれます。
+
+</details>
+
+## 海藻の森から大水槽へ、光で変わる水中世界
+
+| [▶ 黄金の海藻林 · 0:24 (EN)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [▶ 大水槽の青 · 0:28](https://cyberaquarium.app/ja/?scene=bluewindow#scape) |
+| :--- | :--- |
+| [![海藻の間から差す光とツノダシ](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [![青い水面の下で向きを変えるアジの群れ](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/ja/?scene=bluewindow#scape) |
+
+「水中世界」で景色を選び、光と水流、魚が泳ぐ範囲を調整します。海藻の間から光が差す森に対して、「大水槽の青」は中央が暗めです。0:18 からは、128 匹のアジが向きを変えるたびに群れの端まで銀色の光が走ります。
+
+## キイロハギが通り抜けるサンゴ水槽
+
+| [▶ サンゴの浅瀬 · 0:24](https://cyberaquarium.app/ja/?scene=reef#hero) | [▶ サンゴの入り江 · 0:41](https://cyberaquarium.app/ja/?scene=coraltank#scape) |
+| :--- | :--- |
+| [![サンゴ礁の上を横切るキイロハギ](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/ja/?scene=reef#hero) | [![ライブロックの島の間を抜ける砂の道](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/ja/?scene=coraltank#scape) |
+
+「サンゴの浅瀬」でキイロハギを探してみましょう。自分でサンゴを置くときは「水槽」で新規作成します。「サンゴの入り江」の 0:15 でライブロックを左右に分け、外側にサンゴを置きます。真ん中の砂地を空けると、0:33 から魚の通り道が見えてきます。
+
+## 作ったレイアウトを水槽に反映するには？
+
+「アクアスケープを書き出す」を選び、「ワークショップ」内の「マイアクアスケープ」で作品を開きます。プレビューを確認して「この水槽に適用」を押します。魚は適用後に追加できます。
 
 ## 壁紙と小窓、どの表示モードを選ぶ？
 
@@ -28,18 +63,6 @@
 ### エサを替えて泳ぐ深さを見比べる
 
 「浮上性ペレット」は水面に浮かび、「緩沈性顆粒」は水中をゆっくり沈みます。「藻類タブレット」は底砂にすぐ届きます。小さな魚の群れには、一度に何粒もまける「群れ用の微粒フード」を試してみてください。
-
-## 水草レイアウトに奥行きを出す
-
-| 底砂を敷く | 左右に石を組む | 流木の奥に水草を植える |
-| :--- | :--- | :--- |
-| ![底砂を敷く](../assets/01-sand.webp) | ![左右に石を組む](../assets/02-stones.webp) | ![流木の奥に水草を植える](../assets/03-planted-tank.webp) |
-
-「ワークショップ」の「スケープスタジオ」で、左の石組みを少し手前に、右の石組みを奥に置きます。中央の砂地を奥に向かって細くすると、正面から見たときに小道のような奥行きが生まれます。
-
-## 作ったレイアウトを水槽に反映するには？
-
-「アクアスケープを書き出す」を選び、「ワークショップ」内の「マイアクアスケープ」で作品を開きます。プレビューを確認して「この水槽に適用」を押します。魚は適用後に追加できます。
 
 ## 無料で使える範囲
 

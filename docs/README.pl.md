@@ -8,9 +8,9 @@ Wrzuć odrobinę pokarmu przy lewej krawędzi pulpitu. Najpierw zawróci ryba, k
 
 **[Pobierz na Windows](https://cyberaquarium.app/pl/download/)** · [Microsoft Store](https://apps.microsoft.com/detail/9NGBTVZLZSKR) · [Oficjalna strona](https://cyberaquarium.app/pl/)
 
-![Wrzuć odrobinę pokarmu do leśnego potoku i zobacz, jak neony czerwone zawracają i płyną w jego stronę.](../assets/feeding-cardinal-tetras.webp)
+[![Wrzuć odrobinę pokarmu do leśnego potoku i zobacz, jak neony czerwone zawracają i płyną w jego stronę.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-[Galeria akwariów](https://cyberaquarium.app/pl/gallery/) · [Obejrzyj minutowy film (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)
+**[▶ Obejrzyj minutowy film · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Galeria akwariów](https://cyberaquarium.app/pl/gallery/)
 
 ## Jak karmić ryby na animowanej tapecie w Windows?
 
@@ -18,13 +18,36 @@ Wrzuć odrobinę pokarmu przy lewej krawędzi pulpitu. Najpierw zawróci ryba, k
 2. W angielskiej wersji wybierz **Wallpaper**, aby zachować dostęp do ikon. Tryb **Floating** pozwala umieścić małe akwarium nad innymi oknami.
 3. W menu **Food** wybierz **Floating pellets** i kliknij wodę między ikonami. Następnie wybierz **Flakes** i zobacz, jak ryby płyną za opadającymi płatkami.
 
-## Akwarium roślinne z miejscem dla ławicy
+## Jak posadzić rośliny wokół korzenia w akwarium słodkowodnym
 
-| Rozsyp piasek | Ułóż dwie grupy skał | Posadź rośliny za korzeniami |
-| :--- | :--- | :--- |
-| ![Rozsyp piasek](../assets/01-sand.webp) | ![Ułóż dwie grupy skał](../assets/02-stones.webp) | ![Posadź rośliny za korzeniami](../assets/03-planted-tank.webp) |
+| [▶ Czarne wody · 0:24](https://cyberaquarium.app/pl/?scene=blackwater#hero) | [▶ Strumień w ogrodzie · 0:46](https://cyberaquarium.app/pl/?scene=plantedtank#scape) |
+| :--- | :--- |
+| [![Skalary nad jasnym piaskiem w bursztynowej wodzie](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/pl/?scene=blackwater#hero) | [![Ławica przepływa pod gałęzią](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/pl/?scene=plantedtank#scape) |
+
+W filmie **Czarne wody** spójrz na jasny piasek pod skalarami. Zatrzymaj **Strumień w ogrodzie** w 0:15 i wybierz zakręt korzenia. Przy sadzeniu roślin w 0:21 zostaw go odsłonięty, żeby widzieć ryby wypływające spod gałęzi.
+
+<details>
+<summary>Akwarium roślinne z miejscem dla ławicy</summary>
 
 W **Scape Studio** umieść największy kamień w jednej trzeciej szerokości zbiornika. Po drugiej stronie ułóż niższą grupę. Zostaw pośrodku ścieżkę z piasku, która zwęża się ku tylnej szybie i nadaje kompozycji głębię.
+
+</details>
+
+## Od lasu wodorostów po otwarte morze
+
+| [▶ Las wodorostów · 0:24 (EN)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [▶ Wielki błękit · 0:28](https://cyberaquarium.app/pl/?scene=bluewindow#scape) |
+| :--- | :--- |
+| [![Promienie słońca i ryby wśród wodorostów](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [![Ławica srebrzystych ryb zmienia kierunek](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/pl/?scene=bluewindow#scape) |
+
+W projekcie **Habitat** wybierz scenerię, ustaw światło, prąd wody i obszar pływania. W lesie światło przenika przez wodorosty. W filmie **Wielki błękit** środek pozostaje ciemny. Od 0:18 obserwuj srebrny błysk, który przebiega przez ławicę 128 ryb podczas skrętu.
+
+## Przejście dla pokolców w akwarium rafowym
+
+| [▶ Słoneczna rafa · 0:24](https://cyberaquarium.app/pl/?scene=reef#hero) | [▶ Zatoka korali · 0:41](https://cyberaquarium.app/pl/?scene=coraltank#scape) |
+| :--- | :--- |
+| [![Żółty pokolec nad rafą](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/pl/?scene=reef#hero) | [![Pas piasku między dwiema wyspami z żywej skały](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/pl/?scene=coraltank#scape) |
+
+Znajdź żółtego pokolca w filmie **Słoneczna rafa**. Aby rozmieścić koralowce, utwórz projekt **Aquarium**. Ułóż żywą skałę w dwóch grupach jak w 0:15 filmu **Zatoka korali**. Umieść koralowce na zewnętrznych krawędziach i od 0:33 śledź rybę płynącą środkiem.
 
 ## Jak przenieść gotową aranżację na pulpit?
 

@@ -8,9 +8,9 @@ Déposez quelques flocons à gauche de l’écran, puis à droite. Le premier po
 
 **[Télécharger pour Windows](https://cyberaquarium.app/fr/download/)** · [Microsoft Store](https://apps.microsoft.com/detail/9NGBTVZLZSKR) · [Site officiel](https://cyberaquarium.app/fr/)
 
-![Déposez un peu de nourriture dans le ruisseau forestier et regardez les cardinalis faire demi-tour pour la rejoindre.](../assets/feeding-cardinal-tetras.webp)
+[![Déposez un peu de nourriture dans le ruisseau forestier et regardez les cardinalis faire demi-tour pour la rejoindre.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-[Galerie de bacs](https://cyberaquarium.app/fr/gallery/) · [Voir la vidéo de 60 s (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)
+**[▶ Voir la vidéo de 60 s · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Galerie de bacs](https://cyberaquarium.app/fr/gallery/)
 
 ## Comment nourrir les poissons du fond d’écran ?
 
@@ -18,13 +18,36 @@ Déposez quelques flocons à gauche de l’écran, puis à droite. Le premier po
 2. Choisissez **Fond d'écran** pour garder vos icônes accessibles. Le mode **Flottant** place un petit aquarium au-dessus de vos fenêtres.
 3. Dans **Repas**, choisissez **Granulés flottants** et cliquez dans l’eau entre deux icônes. Passez ensuite aux **Flocons** pour voir les poissons les suivre en profondeur.
 
-## Composer un bac planté autour d’une clairière
+## Planter autour d’une racine en eau douce
 
-| Étaler le sable | Former deux îlots de pierres | Planter derrière les racines |
-| :--- | :--- | :--- |
-| ![Étaler le sable](../assets/01-sand.webp) | ![Former deux îlots de pierres](../assets/02-stones.webp) | ![Planter derrière les racines](../assets/03-planted-tank.webp) |
+| [▶ Eaux noires · 0:24](https://cyberaquarium.app/fr/?scene=blackwater#hero) | [▶ Ruisseau du jardin · 0:46](https://cyberaquarium.app/fr/?scene=plantedtank#scape) |
+| :--- | :--- |
+| [![Des scalaires au-dessus du sable clair dans une eau ambrée](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/fr/?scene=blackwater#hero) | [![Un banc de poissons passe sous une branche](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/fr/?scene=plantedtank#scape) |
+
+Dans **Eaux noires**, suivez la bande de sable clair sous les scalaires. Arrêtez **Ruisseau du jardin** à 0:15 pour repérer une belle courbe de la racine. Au moment de planter, à 0:21, laissez cette courbe dégagée pour voir les poissons surgir de dessous la branche.
+
+<details>
+<summary>Composer un bac planté autour d’une clairière</summary>
 
 Dans **Atelier → Studio de décor**, décalez la plus grosse pierre vers la gauche. Placez un second îlot, plus bas, à droite. Laissez un passage de sable qui se rétrécit vers le fond pour donner de la profondeur au décor.
+
+</details>
+
+## De la forêt d’algues au grand bleu
+
+| [▶ Forêt d’algues · 0:24 (EN)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [▶ Grand Bleu · 0:28](https://cyberaquarium.app/fr/?scene=bluewindow#scape) |
+| :--- | :--- |
+| [![Des idoles des Maures dans les rais de lumière](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [![Un banc de carangues vire sous la surface](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/fr/?scene=bluewindow#scape) |
+
+Dans un projet **Habitat**, choisissez un décor, puis réglez la lumière, le courant et la zone de nage. La lumière filtre entre les algues. Dans **Grand Bleu**, le centre reste sombre. Dès 0:18, un éclat argenté parcourt le banc de 128 carangues qui change de direction.
+
+## Un bac récifal où les chirurgiens peuvent circuler
+
+| [▶ Récif ensoleillé · 0:24](https://cyberaquarium.app/fr/?scene=reef#hero) | [▶ Baie de corail · 0:41](https://cyberaquarium.app/fr/?scene=coraltank#scape) |
+| :--- | :--- |
+| [![Un chirurgien jaune au-dessus du récif](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/fr/?scene=reef#hero) | [![Une langue de sable entre deux îlots de pierres vivantes](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/fr/?scene=coraltank#scape) |
+
+Repérez le chirurgien jaune dans **Récif ensoleillé**. Pour placer vos coraux, créez un projet **Aquarium**. Comme à 0:15 dans **Baie de corail**, formez deux îlots de pierres vivantes. Placez les coraux sur les bords extérieurs et suivez un poisson dans le passage central à 0:33.
 
 ## Comment retrouver ma composition sur le bureau ?
 

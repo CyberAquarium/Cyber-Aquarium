@@ -8,9 +8,9 @@ Rắc một ít thức ăn ở góc trái màn hình. Con cá ở gần nhất s
 
 **[Tải xuống cho Windows (EN)](https://cyberaquarium.app/download/)** · [Microsoft Store](https://apps.microsoft.com/detail/9NGBTVZLZSKR) · [Trang chính thức (EN)](https://cyberaquarium.app/)
 
-![Thả một ít thức ăn xuống con suối trong rừng và ngắm đàn cá neon vua đổi hướng bơi tới.](../assets/feeding-cardinal-tetras.webp)
+[![Thả một ít thức ăn xuống con suối trong rừng và ngắm đàn cá neon vua đổi hướng bơi tới.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-[Thư viện bể cá (EN)](https://cyberaquarium.app/gallery/) · [Xem video 60 giây (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)
+**[▶ Xem video 60 giây · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Thư viện bể cá (EN)](https://cyberaquarium.app/gallery/)
 
 ## Cách cho cá ăn trên hình nền động Windows
 
@@ -18,13 +18,36 @@ Rắc một ít thức ăn ở góc trái màn hình. Con cá ở gần nhất s
 2. Trong giao diện tiếng Anh, chọn **Wallpaper** để vẫn dùng được các biểu tượng. Chọn **Floating** nếu muốn đặt một bể cá nhỏ phía trên các cửa sổ khác.
 3. Chọn **Food → Floating pellets**, rồi nhấp vào mặt nước ở khoảng trống giữa các biểu tượng. Tiếp theo, chọn **Flakes** để xem đàn cá đuổi theo những mảnh thức ăn chìm dần.
 
-## Bố trí bể thủy sinh có lối cho cá bơi
+## Trồng cây quanh lũa trong bể nước ngọt
 
-| Trải cát nền | Xếp đá thành hai cụm | Trồng cây sau lũa |
-| :--- | :--- | :--- |
-| ![Trải cát nền](../assets/01-sand.webp) | ![Xếp đá thành hai cụm](../assets/02-stones.webp) | ![Trồng cây sau lũa](../assets/03-planted-tank.webp) |
+| [▶ Dòng nước đen · 0:24 (EN)](https://cyberaquarium.app/?scene=blackwater#hero) | [▶ Suối trong vườn · 0:46 (EN)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+| :--- | :--- |
+| [![Cá thần tiên trên nền cát sáng trong làn nước màu hổ phách](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/?scene=blackwater#hero) | [![Đàn cá bơi dưới nhánh lũa](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+
+Trong **Dòng nước đen**, hãy nhìn theo dải cát sáng bên dưới cá thần tiên. Tạm dừng **Suối trong vườn** ở 0:15 và chọn một đoạn cong đẹp trên nhánh lũa. Khi trồng cây ở 0:21, chừa đoạn ấy ra để thấy cá bơi từ dưới nhánh lũa lên.
+
+<details>
+<summary>Bố trí bể thủy sinh có lối cho cá bơi</summary>
 
 Trong **Scape Studio**, đặt viên đá lớn nhất cách mép trái khoảng một phần ba chiều rộng bể. Đặt cụm đá thấp hơn ở bên phải, lùi về phía sau một chút. Chừa lối cát ở giữa và thu hẹp dần về phía sau để tạo chiều sâu.
+
+</details>
+
+## Từ rừng tảo bẹ ra biển khơi
+
+| [▶ Rừng tảo bẹ vàng · 0:24 (EN)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [▶ Biển xanh thẳm · 0:28 (EN)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+| :--- | :--- |
+| [![Nắng xuyên qua rừng tảo bẹ và những chú cá sọc](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [![Đàn cá ánh bạc đổi hướng dưới mặt nước](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+
+Trong dự án **Habitat**, chọn khung cảnh rồi chỉnh ánh sáng, dòng chảy và phạm vi bơi. Nắng lọt qua từng lá tảo bẹ. Ở **Biển xanh thẳm**, vùng giữa tối hơn. Từ 0:18, hãy nhìn theo ánh bạc lan khắp đàn 128 con cá khi chúng đổi hướng.
+
+## Chừa lối cho cá bơi giữa hai rạn san hô
+
+| [▶ Rạn san hô ngập nắng · 0:24 (EN)](https://cyberaquarium.app/?scene=reef#hero) | [▶ Vịnh san hô · 0:41 (EN)](https://cyberaquarium.app/?scene=coraltank#scape) |
+| :--- | :--- |
+| [![Cá đuôi gai vàng bơi trên rạn san hô](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/?scene=reef#hero) | [![Lối cát giữa hai cụm đá sống](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/?scene=coraltank#scape) |
+
+Tìm cá đuôi gai vàng trong **Rạn san hô ngập nắng**. Để tự xếp san hô, hãy tạo dự án **Aquarium**. Chia đá sống thành hai cụm như ở 0:15 trong **Vịnh san hô**. Đặt san hô ở rìa ngoài rồi theo dõi một chú cá bơi qua lối giữa từ 0:33.
 
 ## Làm sao đưa bố cục vừa tạo lên màn hình nền?
 

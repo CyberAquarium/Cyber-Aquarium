@@ -8,9 +8,9 @@
 
 **[Windows के लिए डाउनलोड करें (EN)](https://cyberaquarium.app/download/)** · [Microsoft Store](https://apps.microsoft.com/detail/9NGBTVZLZSKR) · [आधिकारिक वेबसाइट (EN)](https://cyberaquarium.app/)
 
-![जंगल की धारा में थोड़ा सा दाना डालें और कार्डिनल टेट्रा मछलियों को मुड़कर उसकी ओर तैरते देखें।](../assets/feeding-cardinal-tetras.webp)
+[![जंगल की धारा में थोड़ा सा दाना डालें और कार्डिनल टेट्रा मछलियों को मुड़कर उसकी ओर तैरते देखें।](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-[एक्वेरियम गैलरी (EN)](https://cyberaquarium.app/gallery/) · [एक मिनट का वीडियो देखें (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)
+**[▶ एक मिनट का वीडियो देखें · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [एक्वेरियम गैलरी (EN)](https://cyberaquarium.app/gallery/)
 
 ## Windows के लाइव वॉलपेपर पर मछलियों को दाना कैसे दें?
 
@@ -18,13 +18,36 @@
 2. अंग्रेज़ी मेन्यू में **Wallpaper** चुनें ताकि डेस्कटॉप आइकन दिखाई दें। काम करते समय दूसरी विंडो के ऊपर छोटा एक्वेरियम रखने के लिए **Floating** चुनें।
 3. **Food** में **Floating pellets** चुनें और आइकन के बीच पानी पर क्लिक करें। फिर **Flakes** चुनकर देखें कि मछलियाँ धीरे-धीरे नीचे जाते दाने के पीछे कैसे तैरती हैं।
 
-## पौधों के बीच मछलियों के लिए जगह कैसे छोड़ें
+## मीठे पानी के एक्वेरियम में लकड़ी के आसपास पौधे कैसे लगाएँ
 
-| रेत बिछाएँ | पत्थरों के दो समूह बनाएँ | लकड़ी के पीछे पौधे लगाएँ |
-| :--- | :--- | :--- |
-| ![रेत बिछाएँ](../assets/01-sand.webp) | ![पत्थरों के दो समूह बनाएँ](../assets/02-stones.webp) | ![लकड़ी के पीछे पौधे लगाएँ](../assets/03-planted-tank.webp) |
+| [▶ काला पानी · 0:24 (EN)](https://cyberaquarium.app/?scene=blackwater#hero) | [▶ बगीचे की धारा · 0:46 (EN)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+| :--- | :--- |
+| [![अंबर रंग के पानी में हल्की रेत के ऊपर एंजेलफ़िश](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/?scene=blackwater#hero) | [![एक डाल के नीचे से गुज़रती मछलियाँ](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+
+‘काला पानी’ में एंजेलफ़िश के नीचे हल्के रंग की रेत पर नज़र डालें। ‘बगीचे की धारा’ को 0:15 पर रोकें और लकड़ी का कोई सुन्दर मोड़ चुनें। 0:21 पर पौधे लगाते समय उस मोड़ को खुला रखें ताकि डाल के नीचे से निकलती मछलियाँ दिखाई दें।
+
+<details>
+<summary>पौधों के बीच मछलियों के लिए जगह कैसे छोड़ें</summary>
 
 **Scape Studio** में सबसे बड़ा पत्थर बीच से थोड़ा बाईं ओर रखें। दाईं ओर छोटे पत्थरों का समूह थोड़ा पीछे रखें। दोनों के बीच रेत की पगडंडी को पीछे की तरफ़ सँकरा रखें। इससे एक्वेरियम में गहराई दिखेगी।
+
+</details>
+
+## केल्प के जंगल से खुले समुद्र तक
+
+| [▶ सुनहरा केल्प वन · 0:24 (EN)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [▶ गहरा नीला सागर · 0:28 (EN)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+| :--- | :--- |
+| [![केल्प के पत्तों के बीच धूप में तैरती धारीदार मछलियाँ](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [![सतह के नीचे मुड़ता चाँदी सी चमकती मछलियों का झुंड](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+
+**Habitat** प्रोजेक्ट में दृश्य चुनें और रोशनी, पानी का बहाव और तैरने की जगह तय करें। केल्प के पत्तों से धूप छनकर आती है। ‘गहरा नीला सागर’ में बीच का हिस्सा गहरा रहता है। 0:18 से देखें कि जब 128 मछलियाँ एक साथ मुड़ती हैं तो चमक पूरे झुंड में कैसे फैलती है।
+
+## समुद्री एक्वेरियम में मूंगों के बीच मछलियों के लिए रास्ता
+
+| [▶ धूप में नहाई रीफ़ · 0:24 (EN)](https://cyberaquarium.app/?scene=reef#hero) | [▶ मूंगे की खाड़ी · 0:41 (EN)](https://cyberaquarium.app/?scene=coraltank#scape) |
+| :--- | :--- |
+| [![मूंगे के ऊपर तैरती पीली टैंग](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/?scene=reef#hero) | [![लाइव रॉक के दो टापुओं के बीच रेत का रास्ता](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/?scene=coraltank#scape) |
+
+‘धूप में नहाई रीफ़’ में पीली टैंग को ढूँढें। अपने मूंगे सजाने के लिए **Aquarium** प्रोजेक्ट बनाएँ। ‘मूंगे की खाड़ी’ में 0:15 पर दिखाए गए तरीके से लाइव रॉक के दो टापू बनाएँ। मूंगे बाहरी किनारों पर रखें और 0:33 से बीच के रास्ते से निकलती किसी एक मछली को देखें।
 
 ## अगर एक दिन दाना देना भूल जाएँ तो क्या होगा?
 

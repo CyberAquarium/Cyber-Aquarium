@@ -8,15 +8,50 @@ Cyber Aquarium turns your Windows desktop into a real-time 3D aquarium. Drop a f
 
 **[Download for Windows](https://cyberaquarium.app/download/)** · [Microsoft Store](https://apps.microsoft.com/detail/9NGBTVZLZSKR) · [Official website](https://cyberaquarium.app/)
 
-![A school of cardinal tetras turns toward food beneath a moss-covered branch in a forest stream.](assets/feeding-cardinal-tetras.webp)
+[![A school of cardinal tetras turns toward food beneath a moss-covered branch in a forest stream.](assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-[Tank gallery](https://cyberaquarium.app/gallery/) · [Watch the 60-second film](https://www.youtube.com/watch?v=78jFmkQEP1E)
+**[▶ Watch the 60-second film · YouTube](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Tank gallery](https://cyberaquarium.app/gallery/)
 
 ## How to feed the fish on your desktop
 
 1. Open the free starter tank. You can try it without creating an account. Pause the pointer at the bottom center of the tank to reveal the menu.
 2. In **Display mode**, choose **Wallpaper** to keep your shortcuts in reach. Choose **Floating** to keep a small tank above your windows while you work.
 3. Open **Food**, select **Floating pellets** and click the water away from any icon. Try **Flakes** next and follow them as they flutter down.
+
+## Freshwater aquascaping around driftwood
+
+| [▶ Blackwater · 0:24](https://cyberaquarium.app/?scene=blackwater#hero) | [▶ Courtyard Creek · 0:46](https://cyberaquarium.app/?scene=plantedtank#scape) |
+| :--- | :--- |
+| [![Angelfish above pale sand in amber water](assets/blackwater-angelfish.webp)](https://cyberaquarium.app/?scene=blackwater#hero) | [![A school passing the tip of a planted branch](assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+
+Follow the pale sand under the angelfish in **Blackwater**. For a planted version, pause **Courtyard Creek** at 0:15 and pick out the bend in the driftwood. When the plants go in at 0:21, keep that bend visible so you can see the fish slip under it.
+
+<details>
+<summary>A planted tank with room to swim</summary>
+
+In **Workshop → Scape Studio**, put the largest rock a third of the way across the tank. Add a smaller group on the other side and tuck plants behind both. Leave a strip of bare sand through the middle so you can see the fish turn.
+
+</details>
+
+## Underwater worlds, from kelp to open water
+
+| [▶ Golden Kelp · 0:24](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [▶ Deep Blue · 0:28](https://cyberaquarium.app/?scene=bluewindow#scape) |
+| :--- | :--- |
+| [![Moorish idols under sunbeams in a kelp forest](assets/golden-kelp-forest.webp)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [![Silver jacks turning beneath a bright blue surface](assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+
+In a **Habitat** project, choose a scene and adjust the light, current and swimming space. Look for the light between the kelp fronds. In **Deep Blue**, the middle stays dark. At 0:18, watch the flash of silver travel through a school of 128 jacks.
+
+## A reef tank with a channel for tangs
+
+| [▶ Sunlit Reef · 0:24](https://cyberaquarium.app/?scene=reef#hero) | [▶ Coral Bay · 0:41](https://cyberaquarium.app/?scene=coraltank#scape) |
+| :--- | :--- |
+| [![A yellow tang above a coral shelf](assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/?scene=reef#hero) | [![Two live-rock islands separated by pale sand](assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/?scene=coraltank#scape) |
+
+Follow the yellow tang as it clears the reef. To build your own, start an **Aquarium** project. In **Coral Bay**, two groups of live rock go in at 0:15. Add coral along the outer edges and leave the sand between them clear. At 0:33, follow a fish all the way across.
+
+## How do I get my design onto the desktop?
+
+Choose **Export scape**, then open **Workshop → My scapes**, preview your layout and click **Apply to this tank**. The studio uses temporary fish to help you check the layout. To stock the finished tank, open **My fish** and click the **+** on a fish card.
 
 ## Which display mode fits your desk?
 
@@ -28,18 +63,6 @@ Cyber Aquarium turns your Windows desktop into a real-time 3D aquarium. Drop a f
 ### Try three depths with the same fish
 
 Start with **Floating pellets** near the surface. Switch to **Slow-sinking granules** for a longer chase through midwater. **Algae wafers** settle quickly on the sand. For a large school, try **Micro pellets** to scatter several small pieces at once.
-
-## A planted tank with room to swim
-
-| Lay a sand bed | Group the rocks | Frame the open water |
-| :--- | :--- | :--- |
-| ![Lay a sand bed](assets/01-sand.webp) | ![Group the rocks](assets/02-stones.webp) | ![Frame the open water](assets/03-planted-tank.webp) |
-
-In **Workshop → Scape Studio**, put the largest rock a third of the way across the tank. Add a smaller group on the other side and tuck plants behind both. Leave a strip of bare sand through the middle so you can see the fish turn.
-
-## How do I get my design onto the desktop?
-
-Choose **Export scape**, then open **Workshop → My scapes**, preview your layout and click **Apply to this tank**. The studio uses temporary fish to help you check the layout. To stock the finished tank, open **My fish** and click the **+** on a fish card.
 
 ## What’s included?
 

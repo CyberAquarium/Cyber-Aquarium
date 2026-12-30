@@ -8,9 +8,9 @@ Slipp litt fôr på venstre side av skrivebordet. Fisken som er nærmest, snur f
 
 **[Last ned for Windows (EN)](https://cyberaquarium.app/download/)** · [Microsoft Store](https://apps.microsoft.com/detail/9NGBTVZLZSKR) · [Offisielt nettsted (EN)](https://cyberaquarium.app/)
 
-![Dryss litt fôr i skogsbekken og se kardinaltetraene snu og svømme mot maten.](../assets/feeding-cardinal-tetras.webp)
+[![Dryss litt fôr i skogsbekken og se kardinaltetraene snu og svømme mot maten.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-[Akvariegalleri (EN)](https://cyberaquarium.app/gallery/) · [Se filmen på 60 sekunder (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)
+**[▶ Se filmen på 60 sekunder · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Akvariegalleri (EN)](https://cyberaquarium.app/gallery/)
 
 ## Slik mater du fiskene på Windows-skrivebordet
 
@@ -18,13 +18,36 @@ Slipp litt fôr på venstre side av skrivebordet. Fisken som er nærmest, snur f
 2. Velg **Wallpaper** i den engelske menyen for å beholde ikonene foran akvariet. Med **Floating** kan du ha et lite akvarium over de andre vinduene.
 3. Velg **Food → Floating pellets** og klikk i vannet mellom ikonene. Prøv **Flakes** etterpå og se fiskene følge flakene nedover.
 
-## Lag et åpent parti mellom plantene
+## Planter rundt en rot i et ferskvannsakvarium
 
-| Fordel sanden | Samle steinene i to grupper | Plant bak røttene |
-| :--- | :--- | :--- |
-| ![Fordel sanden](../assets/01-sand.webp) | ![Samle steinene i to grupper](../assets/02-stones.webp) | ![Plant bak røttene](../assets/03-planted-tank.webp) |
+| [▶ Svartvann · 0:24 (EN)](https://cyberaquarium.app/?scene=blackwater#hero) | [▶ Hagebekken · 0:46 (EN)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+| :--- | :--- |
+| [![Skalarer over lys sand i ravfarget vann](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/?scene=blackwater#hero) | [![En stim svømmer under en gren](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+
+Følg den lyse sandstripen under skalarene i **Svartvann**. Sett **Hagebekken** på pause ved 0:15 og finn en fin bue på roten. La buen være synlig når du planter ved 0:21. Da ser du fiskene komme fram under grenen.
+
+<details>
+<summary>Lag et åpent parti mellom plantene</summary>
 
 Sett den største steinen en tredjedel inn fra venstre i **Scape Studio**. Plasser noen mindre steiner lenger bak på høyre side. La en stripe sand være synlig mellom gruppene, slik at du ser fiskene når de snur.
+
+</details>
+
+## Fra tareskog til åpent hav
+
+| [▶ Gylden tareskog · 0:24 (EN)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [▶ Dypblått · 0:28 (EN)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+| :--- | :--- |
+| [![Stripete fisk i solstrålene mellom tarebladene](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [![En sølvblank stim snur under overflaten](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+
+Velg en scene i et **Habitat**-prosjekt og juster lyset, strømmen og området fisken kan svømme i. I tareskogen siler lyset mellom bladene. I **Dypblått** er midten mørk. Se fra 0:18 hvordan det blinker i sølv gjennom stimen når de 128 fiskene snur.
+
+## Et revakvarium med en passasje for kirurgfisk
+
+| [▶ Solbelyst rev · 0:24 (EN)](https://cyberaquarium.app/?scene=reef#hero) | [▶ Korallbukta · 0:41 (EN)](https://cyberaquarium.app/?scene=coraltank#scape) |
+| :--- | :--- |
+| [![En gul kirurgfisk over revet](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/?scene=reef#hero) | [![En sandstripe mellom to øyer av levende stein](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/?scene=coraltank#scape) |
+
+Finn den gule kirurgfisken i **Solbelyst rev**. Opprett et **Aquarium**-prosjekt for å plassere koraller. Bygg to øyer av levende stein som ved 0:15 i **Korallbukta**. Sett korallene langs ytterkantene og følg en fisk gjennom passasjen fra 0:33.
 
 ## Hvordan tar jeg i bruk oppsettet på skrivebordet?
 

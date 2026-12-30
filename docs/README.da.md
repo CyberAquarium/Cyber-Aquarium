@@ -8,9 +8,9 @@ Lad et lille akvarium stå ved siden af dit dokument. Når du holder pause, kan 
 
 **[Hent til Windows (EN)](https://cyberaquarium.app/download/)** · [Microsoft Store](https://apps.microsoft.com/detail/9NGBTVZLZSKR) · [Officielt websted (EN)](https://cyberaquarium.app/)
 
-![Drys lidt foder i skovbækken, og se de røde neonfisk vende om og svømme hen til maden.](../assets/feeding-cardinal-tetras.webp)
+[![Drys lidt foder i skovbækken, og se de røde neonfisk vende om og svømme hen til maden.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-[Akvariegalleri (EN)](https://cyberaquarium.app/gallery/) · [Se filmen på 60 sekunder (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)
+**[▶ Se filmen på 60 sekunder · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Akvariegalleri (EN)](https://cyberaquarium.app/gallery/)
 
 ## Sådan får du et lille akvarium på skrivebordet
 
@@ -18,13 +18,36 @@ Lad et lille akvarium stå ved siden af dit dokument. Når du holder pause, kan 
 2. Vælg **Floating** i den engelske menu, og træk akvariet hen i et hjørne. Vælg **Wallpaper**, hvis fiskene skal svømme bag ikonerne på skrivebordet.
 3. Vælg **Food → Flakes**, og klik i vandet mellem ikonerne. Giv den næste portion i modsatte side, og se, hvordan stimen skifter retning.
 
-## Indret et planteakvarium med plads til fiskene
+## Plant omkring en rod i et ferskvandsakvarium
 
-| Fordel sandet | Saml stenene i grupper | Plant bag trærødderne |
-| :--- | :--- | :--- |
-| ![Fordel sandet](../assets/01-sand.webp) | ![Saml stenene i grupper](../assets/02-stones.webp) | ![Plant bag trærødderne](../assets/03-planted-tank.webp) |
+| [▶ Sortvand · 0:24 (EN)](https://cyberaquarium.app/?scene=blackwater#hero) | [▶ Bækken i haven · 0:46 (EN)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+| :--- | :--- |
+| [![Skalarer over lyst sand i ravfarvet vand](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/?scene=blackwater#hero) | [![En stime svømmer under en gren](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+
+Følg den lyse sandstribe under skalarerne i **Sortvand**. Sæt **Bækken i haven** på pause ved 0:15, og find en flot bue på roden. Lad buen være fri, når du planter ved 0:21, så du kan se fiskene komme frem under grenen.
+
+<details>
+<summary>Indret et planteakvarium med plads til fiskene</summary>
 
 Anbring den højeste gruppe sten til venstre i **Scape Studio**. Ryk den mindre gruppe til højre lidt tilbage, og lad sandet stå frit i midten. Se resultatet i det lille vindue, før du tilføjer flere planter.
+
+</details>
+
+## Fra tangskov til åbent hav
+
+| [▶ Gylden tangskov · 0:24 (EN)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [▶ Dybt blå · 0:28 (EN)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+| :--- | :--- |
+| [![Stribede fisk i solstrålerne mellem tangbladene](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [![En sølvblank stime vender under overfladen](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+
+Vælg en scene i et **Habitat**-projekt, og tilpas lys, strøm og svømmeplads. I tangskoven falder sollyset ind mellem bladene. I **Dybt blå** er midten mørk. Følg fra 0:18 det sølvglimt, der løber gennem stimen, når de 128 fisk vender.
+
+## Et revakvarium med en passage til kirurgfisk
+
+| [▶ Solbeskinnet rev · 0:24 (EN)](https://cyberaquarium.app/?scene=reef#hero) | [▶ Koralbugten · 0:41 (EN)](https://cyberaquarium.app/?scene=coraltank#scape) |
+| :--- | :--- |
+| [![En gul kirurgfisk over revet](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/?scene=reef#hero) | [![En sandstribe mellem to øer af levende sten](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/?scene=coraltank#scape) |
+
+Find den gule kirurgfisk i **Solbeskinnet rev**. Opret et **Aquarium**-projekt for at placere koraller. Del de levende sten i to grupper som ved 0:15 i **Koralbugten**. Sæt korallerne langs yderkanterne, og følg fra 0:33 en fisk gennem passagen i midten.
 
 ## Hvordan mindsker jeg belastningen på grafikkortet?
 

@@ -8,9 +8,9 @@ Coloque um aquário pequeno ao lado do documento em que está a trabalhar. Quand
 
 **[Transferir para Windows (BR)](https://cyberaquarium.app/pt/download/)** · [Microsoft Store](https://apps.microsoft.com/detail/9NGBTVZLZSKR) · [Site oficial (BR)](https://cyberaquarium.app/pt/)
 
-![Deite um pouco de comida no ribeiro da floresta e veja os tetras-cardinais darem meia-volta para a apanhar.](../assets/feeding-cardinal-tetras.webp)
+[![Deite um pouco de comida no ribeiro da floresta e veja os tetras-cardinais darem meia-volta para a apanhar.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-[Galeria de aquários (BR)](https://cyberaquarium.app/pt/gallery/) · [Ver o vídeo de 60 s (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)
+**[▶ Ver o vídeo de 60 s · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Galeria de aquários (BR)](https://cyberaquarium.app/pt/gallery/)
 
 ## Como manter o aquário à vista no Windows
 
@@ -18,13 +18,36 @@ Coloque um aquário pequeno ao lado do documento em que está a trabalhar. Quand
 2. Escolha o modo **Flutuante** e arraste a janela para um canto. Para ver os peixes atrás dos ícones do ambiente de trabalho, escolha **Papel de parede**.
 3. No menu **Ração**, escolha **Flocos** e clique na água. Deite a porção seguinte no lado oposto para ver o cardume mudar de direção.
 
-## Um caminho de areia entre dois maciços de plantas
+## Plantar à volta de um tronco num aquário de água doce
 
-| Distribua a areia | Disponha as rochas | Plante junto aos troncos |
-| :--- | :--- | :--- |
-| ![Distribua a areia](../assets/01-sand.webp) | ![Disponha as rochas](../assets/02-stones.webp) | ![Plante junto aos troncos](../assets/03-planted-tank.webp) |
+| [▶ Águas negras · 0:24 (BR)](https://cyberaquarium.app/pt/?scene=blackwater#hero) | [▶ Riacho do jardim · 0:46 (BR)](https://cyberaquarium.app/pt/?scene=plantedtank#scape) |
+| :--- | :--- |
+| [![Escalares sobre areia clara em água cor de âmbar](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/pt/?scene=blackwater#hero) | [![Um cardume passa por baixo de um ramo](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/pt/?scene=plantedtank#scape) |
+
+Em **Águas negras**, acompanhe a faixa de areia clara sob os escalares. Faça uma pausa aos 0:15 de **Riacho do jardim** e escolha uma curva do tronco. Ao plantar, aos 0:21, deixe a curva à vista para ver os peixes a sair debaixo do ramo.
+
+<details>
+<summary>Um caminho de areia entre dois maciços de plantas</summary>
 
 Na oficina, coloque a rocha maior de um lado e recue o grupo mais pequeno do outro. Deixe o caminho de areia mais estreito junto ao vidro de trás. Volte à janela flutuante para confirmar que ainda consegue distinguir os peixes.
+
+</details>
+
+## Da floresta de algas ao mar alto
+
+| [▶ Floresta de algas · 0:24 (EN)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [▶ Azul profundo · 0:28 (BR)](https://cyberaquarium.app/pt/?scene=bluewindow#scape) |
+| :--- | :--- |
+| [![Ídolos-mouros entre as algas e os raios de sol](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [![Xaréus prateados a mudar de direção](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/pt/?scene=bluewindow#scape) |
+
+Num projeto do tipo **Habitat**, escolha o cenário e ajuste a luz, a corrente e a zona de natação. O sol passa por entre as algas. Em **Azul profundo**, o centro fica na sombra. A partir dos 0:18, siga o reflexo prateado que atravessa o cardume de 128 xaréus quando mudam de direção.
+
+## Um aquário de recife com espaço para os peixes-cirurgião
+
+| [▶ Recife ensolarado · 0:24 (BR)](https://cyberaquarium.app/pt/?scene=reef#hero) | [▶ Baía de corais · 0:41 (BR)](https://cyberaquarium.app/pt/?scene=coraltank#scape) |
+| :--- | :--- |
+| [![Um cirurgião-amarelo sobre o recife](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/pt/?scene=reef#hero) | [![Uma passagem de areia entre duas ilhas de rocha viva](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/pt/?scene=coraltank#scape) |
+
+Procure o cirurgião-amarelo em **Recife ensolarado**. Para colocar os corais, crie um projeto do tipo **Aquário**. Disponha a rocha viva em dois grupos, como aos 0:15 de **Baía de corais**. Coloque os corais nas margens exteriores e siga um peixe pela passagem central aos 0:33.
 
 ## Como posso reduzir o esforço da placa gráfica?
 

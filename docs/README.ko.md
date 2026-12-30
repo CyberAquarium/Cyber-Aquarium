@@ -8,15 +8,50 @@
 
 **[Windows용 다운로드](https://cyberaquarium.app/ko/download/)** · [Microsoft Store](https://apps.microsoft.com/detail/9NGBTVZLZSKR) · [공식 사이트](https://cyberaquarium.app/ko/)
 
-![숲속 개울에 먹이를 뿌리면 카디널테트라 무리가 방향을 틀어 다가와요.](../assets/feeding-cardinal-tetras.webp)
+[![숲속 개울에 먹이를 뿌리면 카디널테트라 무리가 방향을 틀어 다가와요.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-[수조 갤러리](https://cyberaquarium.app/ko/gallery/) · [60초 소개 영상 (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)
+**[▶ 60초 소개 영상 · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [수조 갤러리](https://cyberaquarium.app/ko/gallery/)
 
 ## Windows 바탕 화면에서 물고기에게 먹이 주기
 
 1. 회원 가입 없이 무료 기본 수조를 여세요. 수조 아래쪽 가장자리의 한가운데에 마우스 포인터를 잠시 두면 메뉴가 나타납니다.
 2. 아이콘을 그대로 쓰려면 **배경 화면 모드**를 선택하세요. 문서 옆에 작은 수조를 띄우고 싶을 때는 **플로팅 모드**로 바꾸세요.
 3. **먹이**에서 **부상성 사료**를 선택하고 아이콘이 없는 수면을 클릭하세요. 다음에는 **플레이크**를 골라 천천히 가라앉는 먹이를 따라가는 물고기를 관찰해 보세요.
+
+## 유목의 곡선을 살리는 수초 어항
+
+| [▶ 남미 흑수 · 0:24](https://cyberaquarium.app/ko/?scene=blackwater#hero) | [▶ 뜰 안의 개울 · 0:46](https://cyberaquarium.app/ko/?scene=plantedtank#scape) |
+| :--- | :--- |
+| [![호박빛 물속 밝은 모래 위를 헤엄치는 엔젤피시](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/ko/?scene=blackwater#hero) | [![유목 가지 아래로 빠져나오는 물고기 떼](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/ko/?scene=plantedtank#scape) |
+
+‘남미 흑수’에서 엔젤피시 아래로 난 밝은 모랫길을 따라가 보세요. 수초를 심고 싶다면 ‘뜰 안의 개울’을 0:15에 멈춰 유목에서 가장 마음에 드는 굽이를 골라 보세요. 0:21부터 수초를 심을 때 그 자리를 비워 두면 가지 아래로 빠져나오는 물고기가 잘 보입니다.
+
+<details>
+<summary>물고기가 지나갈 길을 남긴 수초 어항</summary>
+
+**워크숍 → 아쿠아스케이프 스튜디오**에서 왼쪽 돌무더기를 오른쪽보다 조금 높게 쌓으세요. 키가 큰 수초는 돌 뒤에 심고 가운데 모래밭을 비워 두면 물고기가 방향을 바꾸는 모습이 잘 보입니다.
+
+</details>
+
+## 해조 숲과 깊고 푸른 바다의 빛
+
+| [▶ 황금 해조 숲 · 0:24 (EN)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [▶ 푸른 대수조 · 0:28](https://cyberaquarium.app/ko/?scene=bluewindow#scape) |
+| :--- | :--- |
+| [![해조 숲 사이로 비치는 햇살과 깃대돔](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [![푸른 수면 아래서 방향을 바꾸는 전갱이 떼](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/ko/?scene=bluewindow#scape) |
+
+‘수중 세계’ 프로젝트에서 장면을 고르고 조명과 물살, 물고기가 헤엄칠 범위를 조절하세요. 해조 숲에는 잎 사이로 햇살이 비치고, ‘푸른 대수조’는 가운데가 어둡습니다. 0:18부터 전갱이 128마리가 방향을 틀 때 은빛이 무리 끝까지 번지는 모습을 따라가 보세요.
+
+## 옐로탱이 지나다닐 길을 남긴 산호 수조
+
+| [▶ 얕은 산호초 · 0:24](https://cyberaquarium.app/ko/?scene=reef#hero) | [▶ 산호 만 · 0:41](https://cyberaquarium.app/ko/?scene=coraltank#scape) |
+| :--- | :--- |
+| [![산호초 위를 가로지르는 옐로탱](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/ko/?scene=reef#hero) | [![두 무리의 라이브록 사이로 난 모랫길](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/ko/?scene=coraltank#scape) |
+
+‘얕은 산호초’에서 옐로탱을 찾아보세요. 직접 산호를 놓으려면 ‘수조’ 프로젝트를 만드세요. ‘산호 만’의 0:15에서 라이브록을 두 무리로 쌓고 바깥쪽에 산호를 놓습니다. 가운데 모랫길을 비워 둔 뒤 0:33부터 물고기가 두 바위 사이를 지나는 모습을 확인하세요.
+
+## 직접 만든 수조를 바탕 화면에 적용하려면?
+
+**아쿠아스케이프 내보내기**를 누른 뒤 워크숍의 **내 아쿠아스케이프**에서 작품을 여세요. 미리 보기를 확인하고 **이 수조에 적용**을 누른 다음 원하는 물고기를 추가하세요.
 
 ## 내 작업 환경에 맞는 표시 모드 고르기
 
@@ -28,18 +63,6 @@
 ### 먹이를 바꾸면 어느 깊이까지 따라올까요?
 
 **부상성 사료**는 수면에 뜨고 **완만 침강 사료**는 천천히 가라앉습니다. **조류 웨이퍼**는 바닥에 금방 닿습니다. 작은 물고기가 많다면 **작은 물고기용 미세 사료**로 여러 알을 한 번에 뿌려 보세요.
-
-## 물고기가 지나갈 길을 남긴 수초 어항
-
-| 바닥에 모래 깔기 | 양쪽에 돌 놓기 | 유목 뒤에 수초 심기 |
-| :--- | :--- | :--- |
-| ![바닥에 모래 깔기](../assets/01-sand.webp) | ![양쪽에 돌 놓기](../assets/02-stones.webp) | ![유목 뒤에 수초 심기](../assets/03-planted-tank.webp) |
-
-**워크숍 → 아쿠아스케이프 스튜디오**에서 왼쪽 돌무더기를 오른쪽보다 조금 높게 쌓으세요. 키가 큰 수초는 돌 뒤에 심고 가운데 모래밭을 비워 두면 물고기가 방향을 바꾸는 모습이 잘 보입니다.
-
-## 직접 만든 수조를 바탕 화면에 적용하려면?
-
-**아쿠아스케이프 내보내기**를 누른 뒤 워크숍의 **내 아쿠아스케이프**에서 작품을 여세요. 미리 보기를 확인하고 **이 수조에 적용**을 누른 다음 원하는 물고기를 추가하세요.
 
 ## 무료로 어디까지 쓸 수 있나요?
 

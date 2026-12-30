@@ -8,9 +8,9 @@ Letakkan akuarium kecil di sebelah dokumen semasa bekerja. Apabila berehat, papa
 
 **[Muat turun untuk Windows (EN)](https://cyberaquarium.app/download/)** · [Microsoft Store](https://apps.microsoft.com/detail/9NGBTVZLZSKR) · [Laman rasmi (EN)](https://cyberaquarium.app/)
 
-![Taburkan sedikit makanan ke dalam anak sungai di hutan dan lihat kawanan tetra kardinal berpatah balik ke arah makanan.](../assets/feeding-cardinal-tetras.webp)
+[![Taburkan sedikit makanan ke dalam anak sungai di hutan dan lihat kawanan tetra kardinal berpatah balik ke arah makanan.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-[Galeri akuarium (EN)](https://cyberaquarium.app/gallery/) · [Tonton video 60 saat (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)
+**[▶ Tonton video 60 saat · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Galeri akuarium (EN)](https://cyberaquarium.app/gallery/)
 
 ## Cara memaparkan akuarium kecil pada desktop Windows
 
@@ -18,13 +18,36 @@ Letakkan akuarium kecil di sebelah dokumen semasa bekerja. Apabila berehat, papa
 2. Dalam menu bahasa Inggeris, pilih **Floating** dan seret akuarium ke penjuru skrin. Pilih **Wallpaper** untuk melihat ikan berenang di belakang ikon desktop.
 3. Pilih **Food → Flakes**, kemudian klik pada air di antara ikon. Taburkan sedikit makanan di sebelah bertentangan untuk melihat kumpulan ikan itu bertukar arah.
 
-## Mengatur tumbuhan supaya ikan mudah dilihat
+## Menanam pokok di sekeliling kayu dalam akuarium air tawar
 
-| Ratakan pasir | Susun batu di kedua-dua sisi | Tanam tumbuhan di belakang kayu |
-| :--- | :--- | :--- |
-| ![Ratakan pasir](../assets/01-sand.webp) | ![Susun batu di kedua-dua sisi](../assets/02-stones.webp) | ![Tanam tumbuhan di belakang kayu](../assets/03-planted-tank.webp) |
+| [▶ Air hitam · 0:24 (EN)](https://cyberaquarium.app/?scene=blackwater#hero) | [▶ Anak sungai di taman · 0:46 (EN)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+| :--- | :--- |
+| [![Ikan bidadari di atas pasir cerah dalam air berwarna madu](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/?scene=blackwater#hero) | [![Sekawan ikan berenang di bawah dahan](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+
+Dalam **Air hitam**, perhatikan jalur pasir cerah di bawah ikan bidadari. Jeda **Anak sungai di taman** pada 0:15 dan pilih satu lengkung pada kayu. Semasa mula menanam pada 0:21, biarkan lengkung itu terbuka supaya ikan yang keluar dari bawah dahan jelas kelihatan.
+
+<details>
+<summary>Mengatur tumbuhan supaya ikan mudah dilihat</summary>
 
 Dalam **Scape Studio**, susun batu yang lebih tinggi di sebelah kiri dan letakkan kumpulan yang lebih rendah di sebelah kanan. Biarkan bahagian tengah lapang. Semak susun atur dalam tetingkap kecil sebelum menambah tumbuhan.
+
+</details>
+
+## Dari hutan kelp ke laut lepas
+
+| [▶ Hutan kelp keemasan · 0:24 (EN)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [▶ Laut biru dalam · 0:28 (EN)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+| :--- | :--- |
+| [![Cahaya matahari menyinari ikan berjalur di celah kelp](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [![Sekawan ikan berkilau perak menukar arah](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+
+Dalam projek **Habitat**, pilih pemandangan dan laraskan cahaya, arus serta ruang renang. Sinar matahari menembusi celah daun kelp. Bahagian tengah **Laut biru dalam** kekal gelap. Mulai 0:18, perhatikan kilauan perak yang merentasi kawanan 128 ekor ikan apabila semuanya membelok.
+
+## Laluan ikan di celah terumbu dalam akuarium laut
+
+| [▶ Terumbu disinari mentari · 0:24 (EN)](https://cyberaquarium.app/?scene=reef#hero) | [▶ Teluk karang · 0:41 (EN)](https://cyberaquarium.app/?scene=coraltank#scape) |
+| :--- | :--- |
+| [![Ikan tang kuning di atas terumbu](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/?scene=reef#hero) | [![Laluan berpasir antara dua pulau batu hidup](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/?scene=coraltank#scape) |
+
+Cari ikan tang kuning dalam **Terumbu disinari mentari**. Untuk menyusun karang sendiri, cipta projek **Aquarium**. Susun batu hidup dalam dua kumpulan seperti pada 0:15 dalam **Teluk karang**. Letakkan karang di bahagian luar dan ikuti seekor ikan yang melalui ruang tengah mulai 0:33.
 
 ## Bagaimana jika saya terlupa memberi makan ikan?
 

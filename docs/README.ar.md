@@ -10,9 +10,9 @@
 
 **[تنزيل لنظام Windows (EN)](https://cyberaquarium.app/download/)** · [Microsoft Store](https://apps.microsoft.com/detail/9NGBTVZLZSKR) · [الموقع الرسمي (EN)](https://cyberaquarium.app/)
 
-![انثر قليلًا من الطعام في جدول الغابة وراقب أسماك تترا الكاردينال وهي تستدير وتتجه نحوه.](../assets/feeding-cardinal-tetras.webp)
+[![انثر قليلًا من الطعام في جدول الغابة وراقب أسماك تترا الكاردينال وهي تستدير وتتجه نحوه.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-[معرض الأحواض (EN)](https://cyberaquarium.app/gallery/) · [شاهد العرض في دقيقة (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)
+**[▶ شاهد العرض في دقيقة · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [معرض الأحواض (EN)](https://cyberaquarium.app/gallery/)
 
 ## كيف تطعم الأسماك على سطح مكتب Windows؟
 
@@ -20,13 +20,36 @@
 2. اختر **Wallpaper** في الواجهة الإنجليزية لتبقى أيقونات سطح المكتب ظاهرة. يتيح لك وضع **Floating** إبقاء حوض صغير فوق النوافذ الأخرى.
 3. افتح **Food** واختر **Floating pellets** ثم انقر على الماء بين الأيقونات. جرّب **Flakes** بعدها وشاهد الأسماك وهي تتبع الرقائق نحو القاع.
 
-## حوض مزروع بممرّ مفتوح للسباحة
+## زراعة النباتات حول جذع في حوض مياه عذبة
 
-| افرد الرمل | وزّع الصخور على مجموعتين | ازرع خلف الأخشاب |
-| :--- | :--- | :--- |
-| ![افرد الرمل](../assets/01-sand.webp) | ![وزّع الصخور على مجموعتين](../assets/02-stones.webp) | ![ازرع خلف الأخشاب](../assets/03-planted-tank.webp) |
+| [▶ المياه السوداء · 0:24 (EN)](https://cyberaquarium.app/?scene=blackwater#hero) | [▶ جدول الحديقة · 0:46 (EN)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+| :--- | :--- |
+| [![أسماك الملاك فوق رمل فاتح في مياه كهرمانية](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/?scene=blackwater#hero) | [![سرب من الأسماك يمر تحت غصن](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+
+تتبّع شريط الرمل الفاتح تحت أسماك الملاك في «المياه السوداء». أوقف فيديو «جدول الحديقة» عند 0:15 واختر انحناءة في الغصن. عند بدء الزراعة في 0:21 اتركها مكشوفة لترى الأسماك وهي تخرج من تحت الغصن.
+
+<details>
+<summary>حوض مزروع بممرّ مفتوح للسباحة</summary>
 
 في **Scape Studio** ضع أكبر صخرة إلى يسار المنتصف، واجعل مجموعة الصخور الأصغر على اليمين وأبعد قليلًا عن الزجاج الأمامي. اترك ممرًا رمليًا يضيق باتجاه الخلف ليبدو الحوض أعمق.
+
+</details>
+
+## من غابة عشب البحر إلى عرض المحيط
+
+| [▶ غابة عشب البحر الذهبي · 0:24 (EN)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [▶ الأزرق العميق · 0:28 (EN)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+| :--- | :--- |
+| [![أشعة الشمس تتخلل الأعشاب البحرية بين الأسماك المخططة](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [![سرب فضي يغيّر اتجاهه تحت سطح الماء](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+
+في مشروع **Habitat** اختر المشهد واضبط الإضاءة والتيار ومساحة السباحة. تتسلل أشعة الشمس بين أوراق عشب البحر، بينما يبقى وسط مشهد «الأزرق العميق» داكنًا. من 0:18 راقب اللمعة الفضية التي تسري بين أسماك السرب البالغ عددها 128 حين تغيّر اتجاهها.
+
+## ممر لأسماك الجراح بين الشعاب المرجانية
+
+| [▶ شعاب تحت الشمس · 0:24 (EN)](https://cyberaquarium.app/?scene=reef#hero) | [▶ خليج المرجان · 0:41 (EN)](https://cyberaquarium.app/?scene=coraltank#scape) |
+| :--- | :--- |
+| [![سمكة جراح صفراء فوق الشعاب](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/?scene=reef#hero) | [![ممر رملي بين جزيرتين من الصخور الحية](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/?scene=coraltank#scape) |
+
+ابحث عن سمكة الجراح الصفراء في «شعاب تحت الشمس». لوضع المرجان بنفسك، أنشئ مشروع **Aquarium**. وزّع الصخور الحية على مجموعتين كما في «خليج المرجان» عند 0:15. ضع المرجان على الأطراف الخارجية ثم تتبّع سمكة وهي تعبر الممر الرملي عند 0:33.
 
 ## كيف أستخدم التصميم على سطح المكتب؟
 

@@ -8,9 +8,9 @@ En plein travail, gardez un petit aquarium à côté de vos notes. Quand vous li
 
 **[Télécharger pour Windows (FR)](https://cyberaquarium.app/fr/download/)** · [Microsoft Store](https://apps.microsoft.com/detail/9NGBTVZLZSKR) · [Site officiel (FR)](https://cyberaquarium.app/fr/)
 
-![Laissez tomber un peu de nourriture dans le ruisseau forestier et regardez les tétras cardinaux se retourner pour la saisir.](../assets/feeding-cardinal-tetras.webp)
+[![Laissez tomber un peu de nourriture dans le ruisseau forestier et regardez les tétras cardinaux se retourner pour la saisir.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-[Galerie d’aquariums (FR)](https://cyberaquarium.app/fr/gallery/) · [Vidéo de 60 s (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)
+**[▶ Vidéo de 60 s · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Galerie d’aquariums (FR)](https://cyberaquarium.app/fr/gallery/)
 
 ## Comment garder l’aquarium visible pendant qu’on travaille ?
 
@@ -18,13 +18,36 @@ En plein travail, gardez un petit aquarium à côté de vos notes. Quand vous li
 2. En mode **Flottant**, glissez l’aquarium près de votre document et ajustez sa taille en tirant un coin. Le mode **Fond d'écran** le place derrière les icônes du bureau.
 3. Sous **Repas**, sélectionnez **Flocons**, puis cliquez dans l’eau. Déposez la prochaine pincée à l’autre bout pour regarder le banc changer de direction.
 
-## Un aménagement lisible dans une petite fenêtre
+## Aménager un aquarium d’eau douce autour d’une souche
 
-| Couvrir le fond de sable | Décaler les roches | Ajouter les plantes à l’arrière |
-| :--- | :--- | :--- |
-| ![Couvrir le fond de sable](../assets/01-sand.webp) | ![Décaler les roches](../assets/02-stones.webp) | ![Ajouter les plantes à l’arrière](../assets/03-planted-tank.webp) |
+| [▶ Eaux noires · 0:24 (FR)](https://cyberaquarium.app/fr/?scene=blackwater#hero) | [▶ Ruisseau du jardin · 0:46 (FR)](https://cyberaquarium.app/fr/?scene=plantedtank#scape) |
+| :--- | :--- |
+| [![Des scalaires sur fond de sable pâle dans une eau ambrée](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/fr/?scene=blackwater#hero) | [![Des poissons sous une branche entourée de plantes](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/fr/?scene=plantedtank#scape) |
+
+Dans **Eaux noires**, suivez le ruban de sable pâle sous les scalaires. Mettez **Ruisseau du jardin** sur pause à 0:15 et choisissez une courbe de la souche. Quand vous ajoutez les plantes à 0:21, laissez cette partie à découvert pour voir les poissons passer sous la branche.
+
+<details>
+<summary>Un aménagement lisible dans une petite fenêtre</summary>
 
 Dans le **Studio de décor**, regroupez les roches près des côtés. Gardez le centre dégagé et ramenez l’aquarium à la taille que vous utiliserez au quotidien. Si les poissons se confondent avec les plantes, déplacez celles-ci vers l’arrière.
+
+</details>
+
+## La lumière sous les algues et en pleine eau
+
+| [▶ Forêt d’algues · 0:24 (EN)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [▶ Grand Bleu · 0:28 (FR)](https://cyberaquarium.app/fr/?scene=bluewindow#scape) |
+| :--- | :--- |
+| [![Des idoles des Maures dans une forêt d’algues éclairée par le soleil](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [![Des carangues argentées qui changent de cap](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/fr/?scene=bluewindow#scape) |
+
+Choisissez une scène dans un projet **Habitat**, puis ajustez l’éclairage, le courant et l’espace de nage. Le soleil perce la forêt d’algues. Dans **Grand Bleu**, le centre est plus sombre. À partir de 0:18, suivez le reflet argenté qui traverse le banc de 128 carangues à chaque virage.
+
+## Un aquarium récifal traversé par un chenal
+
+| [▶ Récif ensoleillé · 0:24 (FR)](https://cyberaquarium.app/fr/?scene=reef#hero) | [▶ Baie de corail · 0:41 (FR)](https://cyberaquarium.app/fr/?scene=coraltank#scape) |
+| :--- | :--- |
+| [![Un poisson-chirurgien jaune au-dessus du récif](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/fr/?scene=reef#hero) | [![Deux îlots de pierres vivantes et un passage de sable](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/fr/?scene=coraltank#scape) |
+
+Cherchez le poisson-chirurgien jaune dans **Récif ensoleillé**. Pour aménager votre propre récif, ouvrez un projet **Aquarium**. À 0:15 dans **Baie de corail**, les pierres vivantes forment deux îlots. Gardez les coraux sur les bords extérieurs. À 0:33, suivez un poisson qui emprunte le chenal.
 
 ## Est-ce que je dois nourrir les poissons tous les jours ?
 

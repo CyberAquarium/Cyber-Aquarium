@@ -8,9 +8,9 @@
 
 **[ดาวน์โหลดสำหรับ Windows (EN)](https://cyberaquarium.app/download/)** · [Microsoft Store](https://apps.microsoft.com/detail/9NGBTVZLZSKR) · [เว็บไซต์ทางการ (EN)](https://cyberaquarium.app/)
 
-![โรยอาหารลงในลำธารกลางป่า แล้วดูฝูงปลาคาร์ดินัลเตตราหันกลับมาว่ายเข้าหาอาหาร](../assets/feeding-cardinal-tetras.webp)
+[![โรยอาหารลงในลำธารกลางป่า แล้วดูฝูงปลาคาร์ดินัลเตตราหันกลับมาว่ายเข้าหาอาหาร](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-[แกลเลอรีตู้ปลา (EN)](https://cyberaquarium.app/gallery/) · [ดูวิดีโอ 60 วินาที (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)
+**[▶ ดูวิดีโอ 60 วินาที · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [แกลเลอรีตู้ปลา (EN)](https://cyberaquarium.app/gallery/)
 
 ## วิธีให้อาหารปลาบนวอลเปเปอร์ Windows
 
@@ -18,13 +18,36 @@
 2. ในเมนูภาษาอังกฤษ ให้เลือก **Wallpaper** เพื่อใช้ไอคอนบนเดสก์ท็อปได้ตามปกติ หรือเลือก **Floating** เพื่อวางตู้ปลาเล็ก ๆ ไว้เหนือหน้าต่างอื่น
 3. เลือก **Food → Floating pellets** แล้วคลิกที่ผิวน้ำตรงที่ไม่มีไอคอน จากนั้นลองเปลี่ยนเป็น **Flakes** เพื่อดูปลาว่ายตามอาหารแผ่นที่ค่อย ๆ จมลง
 
-## จัดตู้ไม้น้ำให้มีที่ว่างสำหรับฝูงปลา
+## จัดตู้ไม้น้ำด้วยขอนไม้และพืชน้ำ
 
-| ปูพื้นด้วยทราย | จัดหินเป็นสองกลุ่ม | ปลูกไม้น้ำหลังขอนไม้ |
-| :--- | :--- | :--- |
-| ![ปูพื้นด้วยทราย](../assets/01-sand.webp) | ![จัดหินเป็นสองกลุ่ม](../assets/02-stones.webp) | ![ปลูกไม้น้ำหลังขอนไม้](../assets/03-planted-tank.webp) |
+| [▶ ธารน้ำสีชา · 0:24 (EN)](https://cyberaquarium.app/?scene=blackwater#hero) | [▶ ลำธารในสวน · 0:46 (EN)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+| :--- | :--- |
+| [![ปลาเทวดาเหนือทรายสีอ่อนในน้ำสีอำพัน](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/?scene=blackwater#hero) | [![ฝูงปลาว่ายลอดกิ่งไม้](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+
+ในวิดีโอ **ธารน้ำสีชา** ลองมองตามแนวทรายสีอ่อนใต้ฝูงปลาเทวดา หยุด **ลำธารในสวน** ที่ 0:15 แล้วเลือกส่วนโค้งของขอนไม้ที่ชอบ เมื่อเริ่มปลูกไม้น้ำที่ 0:21 ให้เว้นส่วนนั้นไว้ จะได้เห็นปลาว่ายออกมาจากใต้กิ่งไม้
+
+<details>
+<summary>จัดตู้ไม้น้ำให้มีที่ว่างสำหรับฝูงปลา</summary>
 
 ใน **Scape Studio** ให้วางหินก้อนใหญ่ห่างจากขอบซ้ายประมาณหนึ่งในสามของความกว้างตู้ วางกลุ่มหินเล็กทางขวาให้ลึกเข้าไปอีกนิด เว้นทางทรายตรงกลางให้แคบลงทางด้านหลัง ตู้จะดูมีมิติมากขึ้น
+
+</details>
+
+## จากป่าเคลป์สู่ทะเลเปิด
+
+| [▶ ป่าเคลป์สีทอง · 0:24 (EN)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [▶ ทะเลสีน้ำเงินลึก · 0:28 (EN)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+| :--- | :--- |
+| [![แสงแดดส่องผ่านป่าเคลป์ลงมาที่ปลาลายทาง](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [![ฝูงปลาสีเงินเลี้ยวพร้อมกันใต้ผิวน้ำ](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+
+สร้างโปรเจกต์ **Habitat** เลือกฉากแล้วปรับแสง กระแสน้ำ และพื้นที่ว่ายน้ำ แสงแดดลอดผ่านใบเคลป์ลงมา ส่วนตรงกลางของฉาก **ทะเลสีน้ำเงินลึก** จะมืดกว่า ลองดูตั้งแต่ 0:18 ว่าแสงสีเงินไล่ไปตามฝูงปลา 128 ตัวอย่างไรเมื่อพวกมันเลี้ยวพร้อมกัน
+
+## เว้นช่องให้ปลาว่ายผ่านแนวปะการังในตู้ทะเล
+
+| [▶ แนวปะการังกลางแดด · 0:24 (EN)](https://cyberaquarium.app/?scene=reef#hero) | [▶ อ่าวปะการัง · 0:41 (EN)](https://cyberaquarium.app/?scene=coraltank#scape) |
+| :--- | :--- |
+| [![ปลาขี้ตังเบ็ดเหลืองเหนือแนวปะการัง](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/?scene=reef#hero) | [![ทางทรายระหว่างเกาะหินเป็นสองเกาะ](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/?scene=coraltank#scape) |
+
+ลองหาปลาขี้ตังเบ็ดเหลืองใน **แนวปะการังกลางแดด** หากอยากวางปะการังเอง ให้สร้างโปรเจกต์ **Aquarium** จัดหินเป็นสองกลุ่มตามวิดีโอ **อ่าวปะการัง** ที่ 0:15 วางปะการังไว้ริมด้านนอก แล้วมองตามปลาที่ว่ายลอดช่องกลางตั้งแต่ 0:33
 
 ## จะนำตู้ที่จัดเสร็จแล้วไปใช้บนเดสก์ท็อปได้อย่างไร
 

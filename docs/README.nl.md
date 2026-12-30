@@ -8,9 +8,9 @@ Strooi wat voer links op je bureaublad. De dichtstbijzijnde vis keert als eerste
 
 **[Downloaden voor Windows (EN)](https://cyberaquarium.app/download/)** · [Microsoft Store](https://apps.microsoft.com/detail/9NGBTVZLZSKR) · [Officiële website (EN)](https://cyberaquarium.app/)
 
-![Strooi wat voer in de bosbeek en kijk hoe de kardinaaltetra’s omkeren en eropaf zwemmen.](../assets/feeding-cardinal-tetras.webp)
+[![Strooi wat voer in de bosbeek en kijk hoe de kardinaaltetra’s omkeren en eropaf zwemmen.](../assets/feeding-cardinal-tetras.webp)](https://www.youtube.com/watch?v=78jFmkQEP1E)
 
-[Aquaria bekijken (EN)](https://cyberaquarium.app/gallery/) · [Bekijk de video van 60 seconden (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)
+**[▶ Bekijk de video van 60 seconden · YouTube (EN)](https://www.youtube.com/watch?v=78jFmkQEP1E)** · [Aquaria bekijken (EN)](https://cyberaquarium.app/gallery/)
 
 ## Zo voer je de vissen op je Windows-bureaublad
 
@@ -18,13 +18,36 @@ Strooi wat voer links op je bureaublad. De dichtstbijzijnde vis keert als eerste
 2. Kies in het Engelse menu **Wallpaper** als je de pictogrammen zichtbaar wilt houden. Met **Floating** blijft er een klein aquarium boven je andere vensters staan.
 3. Kies bij **Food** eerst **Floating pellets** en klik tussen de pictogrammen in het water. Probeer daarna **Flakes** en kijk hoe de vissen achter de zinkende vlokken aan zwemmen.
 
-## Een beplant aquarium met een open zwemroute
+## Een zoetwateraquarium met planten rond kienhout
 
-| Verdeel het zand | Groepeer de stenen | Zet planten achter het hout |
-| :--- | :--- | :--- |
-| ![Verdeel het zand](../assets/01-sand.webp) | ![Groepeer de stenen](../assets/02-stones.webp) | ![Zet planten achter het hout](../assets/03-planted-tank.webp) |
+| [▶ Zwartwater · 0:24 (EN)](https://cyberaquarium.app/?scene=blackwater#hero) | [▶ Tuinbeek · 0:46 (EN)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+| :--- | :--- |
+| [![Maanvissen boven licht zand in amberkleurig water](../assets/blackwater-angelfish.webp)](https://cyberaquarium.app/?scene=blackwater#hero) | [![Een school vissen zwemt onder een tak door](../assets/planted-creek-driftwood.webp)](https://cyberaquarium.app/?scene=plantedtank#scape) |
+
+Volg in **Zwartwater** de lichte zandstrook onder de maanvissen. Zet **Tuinbeek** stil op 0:15 en zoek een mooie bocht in het hout. Laat die bij het planten vanaf 0:21 vrij. Zo zie je de vissen onder de tak vandaan komen.
+
+<details>
+<summary>Een beplant aquarium met een open zwemroute</summary>
 
 Zet in **Scape Studio** de grootste steen links van het midden en een lager groepje iets verder naar achteren aan de rechterkant. Laat het zandpad naar achteren toe smaller worden. Dat geeft de bak diepte.
+
+</details>
+
+## Van het kelpwoud naar de open zee
+
+| [▶ Gouden kelpwoud · 0:24 (EN)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [▶ Diepblauw · 0:28 (EN)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+| :--- | :--- |
+| [![Wimpelvissen in de lichtbundels tussen de kelpbladeren](../assets/golden-kelp-forest.webp)](https://cyberaquarium.app/community/posts/57278775-b324-5069-b13a-7c69079045d7/) | [![Een school zilverkleurige vissen keert onder het oppervlak](../assets/deep-blue-silver-jacks.webp)](https://cyberaquarium.app/?scene=bluewindow#scape) |
+
+Kies in een **Habitat**-project een omgeving en stel licht, stroming en zwemruimte in. In het kelpwoud valt de zon tussen de bladeren door. In **Diepblauw** blijft het midden donker. Kijk vanaf 0:18 hoe een zilveren flits door de school van 128 vissen trekt wanneer ze keren.
+
+## Een doorgang voor doktersvissen in een rifaquarium
+
+| [▶ Zonovergoten rif · 0:24 (EN)](https://cyberaquarium.app/?scene=reef#hero) | [▶ Koraalbaai · 0:41 (EN)](https://cyberaquarium.app/?scene=coraltank#scape) |
+| :--- | :--- |
+| [![Een gele doktersvis boven het rif](../assets/sunlit-coral-reef.webp)](https://cyberaquarium.app/?scene=reef#hero) | [![Een strook zand tussen twee eilanden van levend steen](../assets/coral-bay-aquascape.webp)](https://cyberaquarium.app/?scene=coraltank#scape) |
+
+Zoek in **Zonovergoten rif** de gele doktersvis. Maak een **Aquarium**-project om zelf koraal te plaatsen. Verdeel het levend steen zoals op 0:15 in **Koraalbaai** over twee eilanden. Zet het koraal aan de buitenranden en volg vanaf 0:33 een vis door de doorgang.
 
 ## Hoe krijg ik mijn ontwerp op het bureaublad?
 
