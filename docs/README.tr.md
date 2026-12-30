@@ -83,6 +83,6 @@ Uygulamayla birlikte gelen akvaryumla başlayın. Görsellerdeki bazı balıklar
 
 ---
 
-**[Sorun bildir](https://github.com/channingxiao18/Cyber-Aquarium/issues/new/choose)**
+**[Sorun bildir](https://github.com/CyberAquarium/Cyber-Aquarium/issues/new/choose)**
 
 Bu depo kapalı kaynaklı uygulamanın kılavuzlarını ve hata bildirimlerini içerir. Windows sürümünü, görüntüleme modunu ve sorunu tekrarlamak için gereken adımları yazın. Kişisel bilgileri paylaşmayın.

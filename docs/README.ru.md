@@ -83,6 +83,6 @@
 
 ---
 
-**[Сообщить о проблеме](https://github.com/channingxiao18/Cyber-Aquarium/issues/new/choose)**
+**[Сообщить о проблеме](https://github.com/CyberAquarium/Cyber-Aquarium/issues/new/choose)**
 
 Здесь собраны инструкции и сообщения об ошибках приложения с закрытым исходным кодом. Укажите версию Windows, режим отображения и шаги для воспроизведения ошибки. Не указывайте личные данные.

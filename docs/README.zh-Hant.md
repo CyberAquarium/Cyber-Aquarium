@@ -83,6 +83,6 @@
 
 ---
 
-**[回報問題](https://github.com/channingxiao18/Cyber-Aquarium/issues/new/choose)**
+**[回報問題](https://github.com/CyberAquarium/Cyber-Aquarium/issues/new/choose)**
 
 這裡提供使用指南並收集問題回報。應用程式為閉源軟體。請註明 Windows 版本、顯示模式與重現步驟，並遮住個人資料。

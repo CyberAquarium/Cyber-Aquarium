@@ -94,6 +94,6 @@
 
 ---
 
-**[反馈问题](https://github.com/channingxiao18/Cyber-Aquarium/issues/new/choose)**
+**[反馈问题](https://github.com/CyberAquarium/Cyber-Aquarium/issues/new/choose)**
 
 赛博鱼缸是闭源软件。这个仓库用于分享使用指南和收集问题反馈。请写明 Windows 版本、显示模式和复现步骤，截图时记得遮住个人信息。

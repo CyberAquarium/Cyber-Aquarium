@@ -83,6 +83,6 @@ Inizia con la vasca inclusa. Alcuni pesci e arredi mostrati sono facoltativi e s
 
 ---
 
-**[Segnala un problema](https://github.com/channingxiao18/Cyber-Aquarium/issues/new/choose)**
+**[Segnala un problema](https://github.com/CyberAquarium/Cyber-Aquarium/issues/new/choose)**
 
 Qui trovi le guide e le segnalazioni per l’applicazione a codice chiuso. Indica la versione di Windows, la modalità di visualizzazione e i passaggi per riprodurre il problema. Evita i dati personali.

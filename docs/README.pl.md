@@ -83,6 +83,6 @@ Zacznij od gotowego akwarium. Niektóre z pokazanych ryb i dekoracji to dodatki 
 
 ---
 
-**[Zgłoś problem](https://github.com/channingxiao18/Cyber-Aquarium/issues/new/choose)**
+**[Zgłoś problem](https://github.com/CyberAquarium/Cyber-Aquarium/issues/new/choose)**
 
 Repozytorium zawiera poradniki i zgłoszenia dotyczące aplikacji o zamkniętym kodzie źródłowym. Podaj wersję Windows, tryb wyświetlania i kroki pozwalające odtworzyć problem. Pomiń dane osobowe.

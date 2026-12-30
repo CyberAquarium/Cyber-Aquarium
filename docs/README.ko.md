@@ -94,6 +94,6 @@
 
 ---
 
-**[문제 신고](https://github.com/channingxiao18/Cyber-Aquarium/issues/new/choose)**
+**[문제 신고](https://github.com/CyberAquarium/Cyber-Aquarium/issues/new/choose)**
 
 이 저장소는 비공개 소스 앱의 사용 안내와 문제 신고를 위한 공간입니다. 개인정보를 제외하고 Windows 버전, 표시 모드, 재현 순서를 적어 주세요.

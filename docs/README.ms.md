@@ -83,6 +83,6 @@ Anda boleh bermula dengan akuarium yang disertakan. Sesetengah ikan dan hiasan y
 
 ---
 
-**[Laporkan masalah](https://github.com/channingxiao18/Cyber-Aquarium/issues/new/choose)**
+**[Laporkan masalah](https://github.com/CyberAquarium/Cyber-Aquarium/issues/new/choose)**
 
 Repositori ini mengandungi panduan dan laporan masalah bagi aplikasi sumber tertutup. Nyatakan versi Windows, mod paparan dan langkah untuk mengulangi masalah. Jangan sertakan maklumat peribadi.

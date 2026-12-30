@@ -94,7 +94,7 @@ The starter tank, an editable tank slot and all four display modes are free. Som
 
 ---
 
-**[Report a problem](https://github.com/channingxiao18/Cyber-Aquarium/issues/new/choose)**
+**[Report a problem](https://github.com/CyberAquarium/Cyber-Aquarium/issues/new/choose)**
 
 This repository contains guides and tracks issues for the closed-source app. Include your Windows version, display mode and steps to reproduce. Keep personal information out of reports.
 

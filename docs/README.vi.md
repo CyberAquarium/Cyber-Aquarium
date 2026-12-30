@@ -83,6 +83,6 @@ Bạn có thể bắt đầu với bể cá có sẵn. Một số loài cá và 
 
 ---
 
-**[Báo lỗi](https://github.com/channingxiao18/Cyber-Aquarium/issues/new/choose)**
+**[Báo lỗi](https://github.com/CyberAquarium/Cyber-Aquarium/issues/new/choose)**
 
 Kho lưu trữ này chứa hướng dẫn và báo cáo lỗi của ứng dụng mã nguồn đóng. Hãy ghi phiên bản Windows, chế độ hiển thị và các bước tái hiện lỗi. Vui lòng bỏ thông tin cá nhân.

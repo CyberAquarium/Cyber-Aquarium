@@ -83,6 +83,6 @@ Ein Aquarium ist enthalten. Einige der gezeigten Fische und Dekorationen sind op
 
 ---
 
-**[Problem melden](https://github.com/channingxiao18/Cyber-Aquarium/issues/new/choose)**
+**[Problem melden](https://github.com/CyberAquarium/Cyber-Aquarium/issues/new/choose)**
 
 Hier findest du Anleitungen und die Fehlerverwaltung für die proprietäre App. Nenne bei Problemen deine Windows-Version, den Anzeigemodus und die Schritte zum Nachstellen. Lass persönliche Daten weg.

@@ -83,6 +83,6 @@ Součástí aplikace je připravené akvárium. Některé rybky a dekorace na sn
 
 ---
 
-**[Nahlásit problém](https://github.com/channingxiao18/Cyber-Aquarium/issues/new/choose)**
+**[Nahlásit problém](https://github.com/CyberAquarium/Cyber-Aquarium/issues/new/choose)**
 
 Tento repozitář slouží k dokumentaci a hlášení chyb aplikace s uzavřeným zdrojovým kódem. Uveďte verzi Windows, režim zobrazení a postup, jak problém zopakovat. Vynechte osobní údaje.

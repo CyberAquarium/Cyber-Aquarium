@@ -83,6 +83,6 @@ Poți începe cu acvariul inclus. Unii pești și unele decorațiuni din imagini
 
 ---
 
-**[Raportează o problemă](https://github.com/channingxiao18/Cyber-Aquarium/issues/new/choose)**
+**[Raportează o problemă](https://github.com/CyberAquarium/Cyber-Aquarium/issues/new/choose)**
 
 Acest depozit conține ghiduri și sesizări pentru aplicația cu sursă închisă. Precizează versiunea de Windows, modul de afișare și pașii pentru reproducerea problemei. Omite datele personale.

@@ -83,6 +83,6 @@ Comece pelo aquário que acompanha o aplicativo. Alguns peixes e itens de decora
 
 ---
 
-**[Relatar um problema](https://github.com/channingxiao18/Cyber-Aquarium/issues/new/choose)**
+**[Relatar um problema](https://github.com/CyberAquarium/Cyber-Aquarium/issues/new/choose)**
 
 Este repositório reúne guias e relatos de problemas do aplicativo de código fechado. Informe a versão do Windows, o modo de exibição e os passos para reproduzir o problema. Não inclua dados pessoais.

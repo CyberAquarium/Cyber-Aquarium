@@ -83,6 +83,6 @@ Az alkalmazás egy berendezett akváriumot is tartalmaz. A képeken látható ha
 
 ---
 
-**[Hiba bejelentése](https://github.com/channingxiao18/Cyber-Aquarium/issues/new/choose)**
+**[Hiba bejelentése](https://github.com/CyberAquarium/Cyber-Aquarium/issues/new/choose)**
 
 Ebben a tárolóban a zárt forráskódú alkalmazás útmutatói és hibajegyei találhatók. Írd meg a Windows verzióját, a megjelenítési módot és a hiba előidézésének lépéseit. Személyes adatokat ne adj meg.

@@ -83,6 +83,6 @@ Sovelluksen mukana tulee valmiiksi sisustettu akvaario. Osa kuvissa näkyvistä 
 
 ---
 
-**[Ilmoita ongelmasta](https://github.com/channingxiao18/Cyber-Aquarium/issues/new/choose)**
+**[Ilmoita ongelmasta](https://github.com/CyberAquarium/Cyber-Aquarium/issues/new/choose)**
 
 Tässä tietovarastossa on ohjeita ja virheraportteja suljetun lähdekoodin sovellukselle. Kerro Windows-versio, näyttötila ja ongelman toistovaiheet. Jätä henkilötiedot pois.

@@ -83,6 +83,6 @@ Et ferdig innredet akvarium følger med. Noen av fiskene og dekorasjonene på bi
 
 ---
 
-**[Meld fra om en feil](https://github.com/channingxiao18/Cyber-Aquarium/issues/new/choose)**
+**[Meld fra om en feil](https://github.com/CyberAquarium/Cyber-Aquarium/issues/new/choose)**
 
 Her finner du veiledninger og feilmeldinger for appen med lukket kildekode. Oppgi Windows-versjon, visningsmodus og fremgangsmåten som utløser feilen. Utelat personopplysninger.

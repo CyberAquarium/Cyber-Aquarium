@@ -83,6 +83,6 @@ Un aquarium est compris. Certains poissons et décors illustrés sont offerts en
 
 ---
 
-**[Signaler un bogue](https://github.com/channingxiao18/Cyber-Aquarium/issues/new/choose)**
+**[Signaler un bogue](https://github.com/CyberAquarium/Cyber-Aquarium/issues/new/choose)**
 
 Ce dépôt contient les guides et le suivi des bogues de l’application propriétaire. Précisez la version de Windows, le mode d’affichage et la marche à suivre pour reproduire le problème. Retirez vos renseignements personnels.

@@ -83,6 +83,6 @@ Ett färdigt akvarium ingår. Vissa fiskar och dekorationer på bilderna är val
 
 ---
 
-**[Rapportera ett problem](https://github.com/channingxiao18/Cyber-Aquarium/issues/new/choose)**
+**[Rapportera ett problem](https://github.com/CyberAquarium/Cyber-Aquarium/issues/new/choose)**
 
 Här finns guider och felrapporter för appen med sluten källkod. Ange Windows-version, visningsläge och hur du återskapar problemet. Utelämna personuppgifter.

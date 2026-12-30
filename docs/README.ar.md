@@ -85,6 +85,6 @@
 
 ---
 
-**[الإبلاغ عن مشكلة](https://github.com/channingxiao18/Cyber-Aquarium/issues/new/choose)**
+**[الإبلاغ عن مشكلة](https://github.com/CyberAquarium/Cyber-Aquarium/issues/new/choose)**
 
 يضم هذا المستودع أدلة الاستخدام وبلاغات المشكلات لتطبيق مغلق المصدر. اذكر إصدار Windows ووضع العرض وخطوات تكرار المشكلة، وتجنّب نشر أي معلومات شخصية.

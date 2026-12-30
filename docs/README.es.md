@@ -83,6 +83,6 @@ Empieza con el acuario incluido. Algunos peces y elementos decorativos de las im
 
 ---
 
-**[Informar de un problema](https://github.com/channingxiao18/Cyber-Aquarium/issues/new/choose)**
+**[Informar de un problema](https://github.com/CyberAquarium/Cyber-Aquarium/issues/new/choose)**
 
 Este repositorio reúne las guías y las incidencias de la aplicación de código cerrado. Indica tu versión de Windows, el modo de visualización y los pasos para reproducir el problema. Omite los datos personales.

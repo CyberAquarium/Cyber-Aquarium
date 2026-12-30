@@ -83,6 +83,6 @@ Puedes empezar con la pecera incluida. Algunos peces y adornos que aparecen en l
 
 ---
 
-**[Reportar un problema](https://github.com/channingxiao18/Cyber-Aquarium/issues/new/choose)**
+**[Reportar un problema](https://github.com/CyberAquarium/Cyber-Aquarium/issues/new/choose)**
 
 Aquí encontrarás guías y podrás reportar fallas de la aplicación de código cerrado. Incluye la versión de Windows, el modo de pantalla y los pasos para reproducir la falla. Evita compartir datos personales.

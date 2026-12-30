@@ -83,6 +83,6 @@ Der følger et færdigt akvarium med. Nogle af fiskene og dekorationerne på bil
 
 ---
 
-**[Rapportér en fejl](https://github.com/channingxiao18/Cyber-Aquarium/issues/new/choose)**
+**[Rapportér en fejl](https://github.com/CyberAquarium/Cyber-Aquarium/issues/new/choose)**
 
 Her finder du vejledninger og fejlrapporter til appen med lukket kildekode. Angiv Windows-version, visningstilstand og trin til at genskabe fejlen. Undlad personlige oplysninger.

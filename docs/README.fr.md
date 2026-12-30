@@ -83,6 +83,6 @@ Un aquarium est inclus. Certains poissons et décors présentés sont proposés 
 
 ---
 
-**[Signaler un problème](https://github.com/channingxiao18/Cyber-Aquarium/issues/new/choose)**
+**[Signaler un problème](https://github.com/CyberAquarium/Cyber-Aquarium/issues/new/choose)**
 
 Ce dépôt rassemble les guides et les signalements de l’application propriétaire. Indiquez votre version de Windows, le mode d’affichage et les étapes à reproduire. Omettez toute donnée personnelle.

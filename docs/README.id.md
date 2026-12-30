@@ -83,6 +83,6 @@ Mulai dengan akuarium bawaan. Beberapa ikan dan dekorasi yang ditampilkan merupa
 
 ---
 
-**[Laporkan masalah](https://github.com/channingxiao18/Cyber-Aquarium/issues/new/choose)**
+**[Laporkan masalah](https://github.com/CyberAquarium/Cyber-Aquarium/issues/new/choose)**
 
 Repositori ini berisi panduan dan laporan masalah untuk aplikasi bersumber tertutup. Cantumkan versi Windows, mode tampilan, dan langkah untuk mengulangi masalah. Jangan sertakan data pribadi.

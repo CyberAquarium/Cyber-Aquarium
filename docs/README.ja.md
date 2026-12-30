@@ -94,6 +94,6 @@
 
 ---
 
-**[不具合を報告](https://github.com/channingxiao18/Cyber-Aquarium/issues/new/choose)**
+**[不具合を報告](https://github.com/CyberAquarium/Cyber-Aquarium/issues/new/choose)**
 
 このリポジトリはクローズドソースのアプリの使い方と不具合報告をまとめています。報告には Windows のバージョン、表示モード、再現手順を記載し、個人情報は除いてください。

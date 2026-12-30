@@ -83,6 +83,6 @@
 
 ---
 
-**[समस्या की रिपोर्ट करें](https://github.com/channingxiao18/Cyber-Aquarium/issues/new/choose)**
+**[समस्या की रिपोर्ट करें](https://github.com/CyberAquarium/Cyber-Aquarium/issues/new/choose)**
 
 यहाँ बंद स्रोत वाले ऐप की उपयोग गाइड और समस्याओं की रिपोर्ट मिलती हैं। रिपोर्ट में Windows का संस्करण, डिस्प्ले मोड और समस्या दोहराने के चरण लिखें। निजी जानकारी साझा न करें।

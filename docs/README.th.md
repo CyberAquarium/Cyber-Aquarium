@@ -83,6 +83,6 @@
 
 ---
 
-**[รายงานปัญหา](https://github.com/channingxiao18/Cyber-Aquarium/issues/new/choose)**
+**[รายงานปัญหา](https://github.com/CyberAquarium/Cyber-Aquarium/issues/new/choose)**
 
 ที่นี่รวบรวมคู่มือและรายงานปัญหาของแอปซึ่งไม่ได้เปิดเผยซอร์สโค้ด กรุณาระบุเวอร์ชัน Windows โหมดแสดงผล และขั้นตอนที่ทำให้เกิดปัญหา โดยไม่ใส่ข้อมูลส่วนตัว

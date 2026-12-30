@@ -83,6 +83,6 @@ Begin met het meegeleverde aquarium. Sommige afgebeelde vissen en decoraties zij
 
 ---
 
-**[Een probleem melden](https://github.com/channingxiao18/Cyber-Aquarium/issues/new/choose)**
+**[Een probleem melden](https://github.com/CyberAquarium/Cyber-Aquarium/issues/new/choose)**
 
 Deze repository bevat handleidingen en meldingen voor de toepassing met gesloten broncode. Vermeld je Windows-versie, de weergavemodus en de stappen om het probleem na te bootsen. Laat persoonsgegevens weg.
